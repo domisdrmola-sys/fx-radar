@@ -1,8 +1,26 @@
 {
  "news": {
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "pairs": {
    "EUR/CZK": [
+    {
+     "source": "Newsquawk",
+     "currency": "EUR",
+     "title": "Volby ve Španělsku vyhrála PP, euro nereagovalo",
+     "url": "https://www.newsquawk.com/headlines/review-spains-far-right-wins-the-general-election-ibex-35-futures-point-higher-with-banking-names-set-for-a-strong-open",
+     "summary": "Lidová strana získala 132 ze 350 křesel a k většině potřebuje Vox (spolu 184 mandátů); formální jednání o vládě začnou až 23. 12. Euro se téměř nepohnulo, výsledek odpovídal průzkumům.",
+     "why": "Politické riziko pro euro zůstává malé; sledovat je třeba hlavně spready španělských dluhopisů k Bundu.",
+     "published": "2026-11-30T08:51"
+    },
+    {
+     "source": "FXstreet.cz (Citfin)",
+     "currency": "CZK",
+     "title": "Korunu tento týden prověří HDP, PMI a inflace",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-211280.html",
+     "summary": "Koruna vstupuje do týdne u 24,40 Kč/EUR a 22,30 Kč/USD. Citfin čeká EUR/CZK v pásmu 24,35–24,45; v úterý vyjde zpřesněné HDP za 3Q a PMI, v pátek předběžná listopadová inflace a mzdy.",
+     "why": "Domácí data před prosincovým zasedáním ČNB mohou korunu vychýlit z úzkého pásma; při zhoršení nálady nebo dražších energiích hrozí 24,50.",
+     "published": "2026-11-30T08:03"
+    },
     {
      "source": "FXstreet.cz (Patria, ČTK)",
      "currency": "CZK",
@@ -56,27 +74,36 @@
      "summary": "Harmonizovaná inflace ve Francii v listopadu klesla na 3,2 % z 3,7 % (konsenzus 3,6 %), ve Španělsku na 4,1 % z 4,9 %, jádro tam spadlo na 2,6 %. Eurodolar po zveřejnění mírně klesl.",
      "why": "Měkčí inflace snižuje tlak na další zvyšování sazeb ECB a může euro oslabit, pokud ji potvrdí úterní údaj za eurozónu.",
      "published": "2026-11-27"
-    },
-    {
-     "source": "FXStreet",
-     "currency": "EUR",
-     "title": "Nagel: inflace zůstane v roce 2027 trvale nad 3 %",
-     "url": "https://www.fxstreet.com/news/ecbs-nagel-inflation-to-remain-durably-above-3-in-2027-202611271325",
-     "summary": "Šéf Bundesbanky Joachim Nagel řekl, že inflace v eurozóně může příští rok zůstat trvale nad 3 % a ECB možná bude muset udělat ještě víc.",
-     "why": "Jestřábí tón posiluje očekávání prosincového zvýšení sazeb ECB a podporuje euro.",
-     "published": "2026-11-27"
-    },
-    {
-     "source": "FXstreet.cz (Patria, ČTK)",
-     "currency": "CZK",
-     "title": "Koruna k euru stagnovala, k dolaru mírně posílila",
-     "url": "https://www.fxstreet.cz/forex-koruna-dnes-stagnovala-k-euru-a-posilila-o-ctyri-halere-vuci-dolaru.html",
-     "summary": "V 17:00 se koruna obchodovala za 24,44 EUR/CZK beze změny a k dolaru zpevnila o čtyři haléře na 22,28 USD/CZK. Pohyby podle Purple Trading určoval hlavně dolar, který v posledních dnech mírně ztrácel vůči euru.",
-     "why": "Klidné obchodování o Dni díkůvzdání drží EUR/CZK v úzkém pásmu kolem 24,44.",
-     "published": "2026-11-26T17:00"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "FXstreet.cz (XTB)",
+     "currency": "USD",
+     "title": "Dolar má za sebou nejsilnější měsíc od března",
+     "url": "https://fxstreet.cz/zpravodajstvi-211282.html",
+     "summary": "Dolar v listopadu posílil zhruba o 2 %, EUR/USD v pondělí ráno klesl o 0,2 % k 1,091. XTB připomíná, že v prosinci dolar v osmi z posledních deseti let oslabil.",
+     "why": "Silný dolar drží USD/CZK u 22,30; případný prosincový obrat by korunu k dolaru zpevnil.",
+     "published": "2026-11-30T08:24"
+    },
+    {
+     "source": "FXstreet.cz (Citfin)",
+     "currency": "CZK",
+     "title": "Korunu tento týden prověří HDP, PMI a inflace",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-211280.html",
+     "summary": "Koruna vstupuje do týdne u 24,40 Kč/EUR a 22,30 Kč/USD. Citfin čeká EUR/CZK v pásmu 24,35–24,45; v úterý vyjde zpřesněné HDP za 3Q a PMI, v pátek předběžná listopadová inflace a mzdy.",
+     "why": "Domácí data před prosincovým zasedáním ČNB mohou korunu vychýlit z úzkého pásma; při zhoršení nálady nebo dražších energiích hrozí 24,50.",
+     "published": "2026-11-30T08:03"
+    },
+    {
+     "source": "Saxo Bank",
+     "currency": "USD",
+     "title": "Trh čeká zvýšení sazeb Fedu, OPEC+ odložil kvóty",
+     "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---global-risk-sentiment-kicks-off-the-week-on-strong-footing---30-november-2026-30112026",
+     "summary": "Trhy považují zvýšení sazeb Fedu 9. 12. za vysoce pravděpodobné, EUR/USD se přiblížil k 1,09. OPEC+ v neděli nedohodl kvóty na rok 2027 a rozhodnutí odložil na červen; Brent je kolem 92 USD.",
+     "why": "Jestřábí Fed podporuje dolar a tlačí EUR/USD dolů, levnější ropa naopak ulevuje koruně.",
+     "published": "2026-11-30"
+    },
     {
      "source": "FXstreet.cz (Patria, ČTK)",
      "currency": "CZK",
@@ -121,36 +148,36 @@
      "summary": "V 17:00 se koruna obchodovala za 24,44 EUR/CZK beze změny a k dolaru zpevnila o čtyři haléře na 22,28 USD/CZK. Pohyby podle Purple Trading určoval hlavně dolar, který v posledních dnech mírně ztrácel vůči euru.",
      "why": "Klidné obchodování o Dni díkůvzdání drží EUR/CZK v úzkém pásmu kolem 24,44.",
      "published": "2026-11-26T17:00"
-    },
-    {
-     "source": "kurzy.cz / ČSOB-Dealing",
-     "currency": "USD",
-     "title": "Dolar před Dnem díkůvzdání zůstává silný",
-     "url": "https://zpravy.kurzy.cz/883279-dolar-pred-dnem-dikuvzdani-zustava-silny/",
-     "summary": "EUR/USD po dalším výprodeji amerických akcií krátce kleslo pod 1,10 a vrátilo se k 1,096. Dolar podpořil růst výnosu 10letých Treasuries k 4,8 % a solidní data (jádrová PCE +0,3 % m/m, HDP 3Q 4,3 %).",
-     "why": "Silná americká data upevňují sázky na prosincové zvýšení sazeb Fedu, což drží EUR/USD pod tlakem; dnes je v USA svátek a tenký trh.",
-     "published": "2026-11-26T08:23"
-    },
-    {
-     "source": "Reuters (Kitco)",
-     "currency": "USD",
-     "title": "Rally dolaru se o Dni díkůvzdání zastavil",
-     "summary": "Euro se drží kolem 1,097 USD a míří ke třetímu dni zotavení po dubnovém minimu z roku 2025; dolarový index je na 103,76, těsně pod nejvyšší úrovní od března 2025. Analytici dolar dál podporují kvůli silné ekonomice, vyšší jádrové PCE a sázkám na zvýšení sazeb Fedu.",
-     "why": "Tenký sváteční trh zatím brzdí pohyby, výhled ale dál nahrává silnějšímu dolaru vůči euru i koruně.",
-     "url": "https://www.kitco.com/news/off-the-wire/2026-11-26/dollar-rally-takes-pause-thanksgiving",
-     "published": "2026-11-26"
-    },
-    {
-     "source": "Citfin",
-     "currency": "CZK",
-     "title": "Koruna k dolaru pod 22,30, USA slaví Den díkůvzdání",
-     "url": "https://www.citfin.cz/ranni-fx-zpravy/kurz-koruny-k-dolaru-26-11-2026/",
-     "summary": "Koruna vstupuje do čtvrtka pod 22,30 Kč/USD a 24,40 Kč/EUR, ve středu krátce oslabila až k 22,35 Kč/USD. Vůči zlotému posílila k 5,47 Kč/PLN.",
-     "why": "Svátek v USA znamená nízkou likviditu, takže pohyby USD/CZK budou spíše omezené.",
-     "published": "2026-11-26"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "Newsquawk",
+     "currency": "EUR",
+     "title": "Volby ve Španělsku vyhrála PP, euro nereagovalo",
+     "url": "https://www.newsquawk.com/headlines/review-spains-far-right-wins-the-general-election-ibex-35-futures-point-higher-with-banking-names-set-for-a-strong-open",
+     "summary": "Lidová strana získala 132 ze 350 křesel a k většině potřebuje Vox (spolu 184 mandátů); formální jednání o vládě začnou až 23. 12. Euro se téměř nepohnulo, výsledek odpovídal průzkumům.",
+     "why": "Politické riziko pro euro zůstává malé; sledovat je třeba hlavně spready španělských dluhopisů k Bundu.",
+     "published": "2026-11-30T08:51"
+    },
+    {
+     "source": "FXstreet.cz (XTB)",
+     "currency": "USD",
+     "title": "Dolar má za sebou nejsilnější měsíc od března",
+     "url": "https://fxstreet.cz/zpravodajstvi-211282.html",
+     "summary": "Dolar v listopadu posílil zhruba o 2 %, EUR/USD v pondělí ráno klesl o 0,2 % k 1,091. XTB připomíná, že v prosinci dolar v osmi z posledních deseti let oslabil.",
+     "why": "Silný dolar drží USD/CZK u 22,30; případný prosincový obrat by korunu k dolaru zpevnil.",
+     "published": "2026-11-30T08:24"
+    },
+    {
+     "source": "Saxo Bank",
+     "currency": "USD",
+     "title": "Trh čeká zvýšení sazeb Fedu, OPEC+ odložil kvóty",
+     "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take---global-risk-sentiment-kicks-off-the-week-on-strong-footing---30-november-2026-30112026",
+     "summary": "Trhy považují zvýšení sazeb Fedu 9. 12. za vysoce pravděpodobné, EUR/USD se přiblížil k 1,09. OPEC+ v neděli nedohodl kvóty na rok 2027 a rozhodnutí odložil na červen; Brent je kolem 92 USD.",
+     "why": "Jestřábí Fed podporuje dolar a tlačí EUR/USD dolů, levnější ropa naopak ulevuje koruně.",
+     "published": "2026-11-30"
+    },
     {
      "source": "ActionForex",
      "currency": "EUR",
@@ -195,36 +222,18 @@
      "summary": "Harmonizovaná inflace ve Francii v listopadu klesla na 3,2 % z 3,7 % (konsenzus 3,6 %), ve Španělsku na 4,1 % z 4,9 %, jádro tam spadlo na 2,6 %. Eurodolar po zveřejnění mírně klesl.",
      "why": "Měkčí inflace snižuje tlak na další zvyšování sazeb ECB a může euro oslabit, pokud ji potvrdí úterní údaj za eurozónu.",
      "published": "2026-11-27"
-    },
-    {
-     "source": "FXStreet",
-     "currency": "EUR",
-     "title": "Nagel: inflace zůstane v roce 2027 trvale nad 3 %",
-     "url": "https://www.fxstreet.com/news/ecbs-nagel-inflation-to-remain-durably-above-3-in-2027-202611271325",
-     "summary": "Šéf Bundesbanky Joachim Nagel řekl, že inflace v eurozóně může příští rok zůstat trvale nad 3 % a ECB možná bude muset udělat ještě víc.",
-     "why": "Jestřábí tón posiluje očekávání prosincového zvýšení sazeb ECB a podporuje euro.",
-     "published": "2026-11-27"
-    },
-    {
-     "source": "FXstreet.cz (Reuters, ČTK)",
-     "currency": "USD",
-     "title": "Dolar se drží těsně pod letošními maximy",
-     "url": "https://www.fxstreet.cz/forex-dolar-se-drzi-tesne-pod-letosnimi-maximy.html",
-     "summary": "Dolarový index přidal 0,09 % na 103,78, těsně pod nejvyšší úrovní od března 2025; EUR/USD bylo na 1,0971. Dolar podporují očekávání jestřábího Fedu a silný růst i inflace v USA, rizikem je zpomalení investic do AI.",
-     "why": "Silný dolar drží EUR/USD pod 1,10 a USD/CZK nad 22,2.",
-     "published": "2026-11-26T18:40"
-    },
-    {
-     "source": "ECB",
-     "currency": "EUR",
-     "title": "Zápis ECB: řada členů už v říjnu zvažovala zvýšení",
-     "summary": "Zápis z říjnového zasedání ukazuje, že velká část Rady guvernérů viděla v nových datech argumenty pro další utažení a mohla podpořit zvýšení už v říjnu; inflační rizika kvůli energiím a Blízkému východu označila za vyšší než v září.",
-     "why": "Potvrzuje očekávání prosincového zvýšení sazeb ECB, což podpírá euro, i když reakce EUR/USD byla minimální.",
-     "url": "https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-     "published": "2026-11-26T13:30"
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "FXstreet.cz (Citfin)",
+     "currency": "CZK",
+     "title": "Korunu tento týden prověří HDP, PMI a inflace",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-211280.html",
+     "summary": "Koruna vstupuje do týdne u 24,40 Kč/EUR a 22,30 Kč/USD. Citfin čeká EUR/CZK v pásmu 24,35–24,45; v úterý vyjde zpřesněné HDP za 3Q a PMI, v pátek předběžná listopadová inflace a mzdy.",
+     "why": "Domácí data před prosincovým zasedáním ČNB mohou korunu vychýlit z úzkého pásma; při zhoršení nálady nebo dražších energiích hrozí 24,50.",
+     "published": "2026-11-30T08:03"
+    },
     {
      "source": "FXstreet.cz (Patria, ČTK)",
      "currency": "CZK",
@@ -287,15 +296,6 @@
      "summary": "Zlotý po globálním výprodeji rizikových aktiv oslabil na tříletá minima, škodí mu i zužující se úrokový diferenciál. NBP podle ČSOB nechá sazbu 3,75 % zřejmě beze změny do začátku příštího roku a zlotému přitěžují i politické spory kolem NBP.",
      "why": "Slabý zlotý stlačuje kurz PLN/CZK níž; nezměněné sazby NBP v prosinci by tlak na zlotý ještě zvýraznily.",
      "published": "2026-11-26T08:16"
-    },
-    {
-     "source": "kurzy.cz / ČSOB-Dealing",
-     "currency": "CZK",
-     "title": "Koruna dva týdny stojí u 24,40 za euro",
-     "url": "https://zpravy.kurzy.cz/883081-koruna-zaparkovana-u-24-40-eur-czk/",
-     "summary": "Koruna zakončila úterý kolem 24,40 EUR/CZK, kde se drží zhruba dva týdny i přes globální růst chuti k riziku. Průzkumy důvěry vyšly podle očekávání a domácí kalendář je tento týden prázdný.",
-     "why": "Bez domácích impulzů může koruna dnes pohnout hlavně vývoj dolaru po amerických datech; volatilita by měla zůstat nízká.",
-     "published": "2026-11-25T08:21"
     }
    ]
   }
@@ -502,27 +502,27 @@
   ]
  },
  "risk": {
-  "asOf": "2026-11-26",
+  "asOf": "2026-11-30",
   "items": [
    {
     "id": "brent",
     "label": "Brent",
-    "value": 96.16,
+    "value": 91.51,
     "unit": "USD/bbl",
-    "chg1d": 1.64,
-    "chg1m": -12.11,
+    "chg1d": 1.56,
+    "chg1m": -12.66,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
-    "date": "2026-11-26"
+    "date": "2026-11-30"
    },
    {
     "id": "ttf",
     "label": "Plyn TTF",
-    "value": 87.09,
+    "value": 85.73,
     "unit": "EUR/MWh",
-    "chg1d": 0.03,
-    "chg1m": -9.12,
+    "chg1d": 3.29,
+    "chg1m": -9.62,
     "why": "Koruna i zlotý jsou citlivé na ceny energií; drahý plyn je oslabuje.",
-    "date": "2026-11-26"
+    "date": "2026-11-30"
    },
    {
     "id": "czbund",
@@ -565,49 +565,9 @@
   ]
  },
  "calendar": {
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "note": "Časy jsou pražské. Konsenzus podle veřejných kalendářů, orientačně.",
   "items": [
-   {
-    "at": "2026-11-25T08:00",
-    "country": "DE",
-    "event": "HDP – 2. odhad (3Q)",
-    "consensus": "",
-    "previous": "0,2 % q/q (předběžně)",
-    "actual": "0,1 % q/q",
-    "importance": 2,
-    "why": "Slabší německý růst obvykle oslabuje euro."
-   },
-   {
-    "at": "2026-11-25T14:30",
-    "country": "US",
-    "event": "PCE inflace (říjen) a HDP 3Q (2. odhad)",
-    "consensus": "jádro 3,2 % r/r; HDP 3,5 %",
-    "previous": "jádro 3,1 % r/r; HDP 3,4 %",
-    "actual": "jádro 3,3 % r/r (celk. 3,8 %); HDP 4,3 %",
-    "importance": 3,
-    "why": "Vyšší jádrová PCE inflace posílí sázky na přísnější Fed a dolar."
-   },
-   {
-    "at": "2026-11-26T08:00",
-    "country": "DE",
-    "event": "Spotřebitelská důvěra GfK (prosinec)",
-    "consensus": "",
-    "previous": "−30,9",
-    "actual": "−30,2",
-    "importance": 2,
-    "why": "Slabší spotřebitelská nálada v Německu obvykle mírně oslabuje euro."
-   },
-   {
-    "at": "2026-11-26T13:30",
-    "country": "EA",
-    "event": "ECB: zápis z říjnového zasedání",
-    "consensus": "",
-    "previous": "",
-    "actual": "řada členů byla připravena zvýšit už v říjnu",
-    "importance": 2,
-    "why": "Jestřábí tón zápisu by podpořil euro."
-   },
    {
     "at": "2026-11-30T14:00",
     "country": "DE",
@@ -617,6 +577,16 @@
     "actual": "",
     "importance": 2,
     "why": "Vyšší německá inflace posiluje sázky na zvýšení sazeb ECB a podporuje euro."
+   },
+   {
+    "at": "2026-11-30T15:30",
+    "country": "EA",
+    "event": "Projev prezidentky ECB Lagardeové",
+    "consensus": "",
+    "previous": "",
+    "actual": "",
+    "importance": 2,
+    "why": "Jestřábí tón k prosincovému zvýšení by podpořil euro vůči dolaru."
    },
    {
     "at": "2026-12-01T11:00",
@@ -732,8 +702,8 @@
   }
  },
  "summary": {
-  "asOf": "2026-11-27",
-  "text": "Koruna uzavřela týden u 24,42 Kč/EUR (fixing ECB 24,435), k dolaru oslabila na 22,33. Příští týden rozhodnou české HDP, PMI a odhad inflace; jestřábí Nagel a rostoucí inflační očekávání drží prosincové zvýšení ECB ve hře."
+  "asOf": "2026-11-30",
+  "text": "Koruna začíná týden u 24,40 Kč/EUR (páteční fixing ECB 24,435) a 22,30 Kč/USD. V úterý rozhodne HDP, PMI a inflace eurozóny, v pátek česká inflace a americký trh práce; trh čeká zvýšení Fedu i ECB."
  },
  "outlook": {
   "asOf": "2026-10-14",
