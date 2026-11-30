@@ -4,6 +4,24 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "ActionForex / ECB",
+     "currency": "EUR",
+     "title": "Lagardeová: energie se do inflace zatím propisují málo",
+     "url": "https://www.actionforex.com/live-comments/662559-ecbs-lagarde-says-profit-margins-buffer-energy-shock-wage-pressures-remain-contained/",
+     "summary": "Lagardeová v Evropském parlamentu uvedla, že marže firem tlumí energetický šok a mzdy na něj výrazně nereagují. Na příští kroky se nezavázala, růst eurozóny letos čeká nad zářijovou prognózou.",
+     "why": "Bez jasného signálu ke zvýšení sazeb v prosinci chybí euru opora a EUR/USD zůstává u ročních minim.",
+     "published": "2026-11-30T16:19"
+    },
+    {
+     "source": "Kurzy.cz / KB",
+     "currency": "CZK",
+     "title": "Koruna odpoledne posílila i přes silný dolar",
+     "url": "https://zpravy.kurzy.cz/883784-koruna-posilila-navzdory-silnejsimu-dolaru-komentar/",
+     "summary": "Koruna ráno oslabila k 24,45 Kč/EUR, odpoledne ztráty smazala a posílila k 24,40. Euro mezitím kleslo pod 1,09 USD kvůli koncoměsíčním tokům a slabším německým datům.",
+     "why": "Odolnost koruny vůči silnému dolaru brzdí růst USD/CZK; pro EUR/CZK rozhodnou páteční inflace a mzdy.",
+     "published": "2026-11-30T15:03"
+    },
+    {
      "source": "FXStreet.cz",
      "currency": "CZK",
      "title": "Koruna vyčkává na inflaci a mzdy",
@@ -56,27 +74,18 @@
      "summary": "Koruna v pátek k euru zpevnila o dva haléře na 24,42 Kč/EUR, k dolaru oslabila o pět haléřů na 22,33 Kč/USD. Podle analytiků reaguje hlavně na dolar, vůči zlotému se za týden téměř nepohnula.",
      "why": "Úterní HDP a PMI a páteční odhad inflace mohou před prosincovou ČNB korunu vychýlit z úzkého pásma.",
      "published": "2026-11-27T17:00"
-    },
-    {
-     "source": "ActionForex",
-     "currency": "EUR",
-     "title": "Inflační očekávání domácností v eurozóně prudce vzrostla",
-     "url": "https://www.actionforex.com/live-comments/662287-eurozone-inflation-expectations-rise-sharply-five-year-outlook-stays-at-record-high/",
-     "summary": "Podle říjnového šetření ECB čekají spotřebitelé za rok inflaci 3,5 % místo 3,1 %, tříletá očekávání vzrostla na 3,0 % a pětiletá zůstala na rekordních 2,5 %.",
-     "why": "Rostoucí inflační očekávání podporují prosincové zvýšení sazeb ECB, euro ale nad 1,10 k dolaru zatím nevyneslo.",
-     "published": "2026-11-27T12:22"
-    },
-    {
-     "source": "FXstreet.cz (ČSOB)",
-     "currency": "CZK",
-     "title": "Koruna přešlapuje, příští týden přinese data",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211216.html",
-     "summary": "Koruna se na konci týdne drží nad 24,40 Kč/EUR, kde stagnuje už téměř tři týdny. Příští týden přijdou domácí inflace, mzdy, PMI a HDP; nejistotou zůstávají ceny plynu s nástupem zimy.",
-     "why": "Překvapení v domácích datech nebo skok cen plynu může korunu vyvést z úzkého pásma kolem 24,40–24,50.",
-     "published": "2026-11-27T09:32"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "Kurzy.cz / KB",
+     "currency": "CZK",
+     "title": "Koruna odpoledne posílila i přes silný dolar",
+     "url": "https://zpravy.kurzy.cz/883784-koruna-posilila-navzdory-silnejsimu-dolaru-komentar/",
+     "summary": "Koruna ráno oslabila k 24,45 Kč/EUR, odpoledne ztráty smazala a posílila k 24,40. Euro mezitím kleslo pod 1,09 USD kvůli koncoměsíčním tokům a slabším německým datům.",
+     "why": "Odolnost koruny vůči silnému dolaru brzdí růst USD/CZK; pro EUR/CZK rozhodnou páteční inflace a mzdy.",
+     "published": "2026-11-30T15:03"
+    },
     {
      "source": "FXStreet.cz",
      "currency": "CZK",
@@ -139,18 +148,18 @@
      "summary": "Koruna začíná pátek kolem 24,45 za euro a 22,29 za dolar. Analytici čekají klidnou seanci s nízkou likviditou, protože americké trhy mají kvůli Black Friday zkrácený den; k zlotému koruna drží silné pozice kolem 5,46.",
      "why": "Bez amerických dat by se koruna měla držet v úzkém pásmu, pohyb mohou přinést jen evropská data o nezaměstnanosti a důvěře.",
      "published": "2026-11-27"
-    },
-    {
-     "source": "FXstreet.cz (Reuters, ČTK)",
-     "currency": "USD",
-     "title": "Dolar se drží těsně pod letošními maximy",
-     "url": "https://www.fxstreet.cz/forex-dolar-se-drzi-tesne-pod-letosnimi-maximy.html",
-     "summary": "Dolarový index přidal 0,09 % na 103,78, těsně pod nejvyšší úrovní od března 2025; EUR/USD bylo na 1,0971. Dolar podporují očekávání jestřábího Fedu a silný růst i inflace v USA, rizikem je zpomalení investic do AI.",
-     "why": "Silný dolar drží EUR/USD pod 1,10 a USD/CZK nad 22,2.",
-     "published": "2026-11-26T18:40"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "ActionForex / ECB",
+     "currency": "EUR",
+     "title": "Lagardeová: energie se do inflace zatím propisují málo",
+     "url": "https://www.actionforex.com/live-comments/662559-ecbs-lagarde-says-profit-margins-buffer-energy-shock-wage-pressures-remain-contained/",
+     "summary": "Lagardeová v Evropském parlamentu uvedla, že marže firem tlumí energetický šok a mzdy na něj výrazně nereagují. Na příští kroky se nezavázala, růst eurozóny letos čeká nad zářijovou prognózou.",
+     "why": "Bez jasného signálu ke zvýšení sazeb v prosinci chybí euru opora a EUR/USD zůstává u ročních minim.",
+     "published": "2026-11-30T16:19"
+    },
     {
      "source": "Newsquawk",
      "currency": "EUR",
@@ -213,15 +222,6 @@
      "summary": "EUR/USD se ráno drží těsně pod 1,1000. Podporou je jestřábí zápis ECB a Brent nad 95 USD, výběr Hernándeze de Cose trh nepohnul; sleduje se tenká likvidita a možná revize ratingu Francie.",
      "why": "Případné zhoršení ratingu Francie by mohlo euro vůči dolaru přibrzdit.",
      "published": "2026-11-27T09:32"
-    },
-    {
-     "source": "Reuters (The Star)",
-     "currency": "USD",
-     "title": "Dolar míří ke třetímu měsíčnímu zisku",
-     "url": "https://www.thestar.com.my/business/business-news/2026/11/27/shares-find-footing-after-bruising-month-dollar-set-for-third-monthly-gain",
-     "summary": "Dolarový index kolem 103,8 je za listopad o 1,8 % výš, futures dávají 99% šanci na zvýšení sazeb Fedu o 25 bb v prosinci. Euro stojí na 1,0964, výnos 10Y Treasury vzrostl na 4,89 %.",
-     "why": "Téměř jisté prosincové zvýšení Fedu drží dolar silný vůči euru i koruně.",
-     "published": "2026-11-27T04:12"
     }
    ],
    "PLN/CZK": [
@@ -251,6 +251,15 @@
      "summary": "Koruna vstupuje do týdne u 24,40 Kč/EUR a 22,30 Kč/USD. Citfin čeká EUR/CZK v pásmu 24,35–24,45; v úterý vyjde zpřesněné HDP za 3Q a PMI, v pátek předběžná listopadová inflace a mzdy.",
      "why": "Domácí data před prosincovým zasedáním ČNB mohou korunu vychýlit z úzkého pásma; při zhoršení nálady nebo dražších energiích hrozí 24,50.",
      "published": "2026-11-30T08:03"
+    },
+    {
+     "source": "GUS / Pollar",
+     "currency": "PLN",
+     "title": "Polská inflace nečekaně zpomalila na 3,1 %",
+     "url": "https://pollar.news/en/event/poland-inflation-falls-to-31",
+     "summary": "Rychlý odhad GUS ukázal listopadovou inflaci 3,1 % r/r po 3,5 % v říjnu, trh čekal 3,3 %. Ceny meziměsíčně klesly o 0,2 % hlavně díky levnějším pohonným hmotám.",
+     "why": "Nižší inflace snižuje tlak na NBP zvyšovat sazby, což je pro zlotý spíše negativní.",
+     "published": "2026-11-30"
     },
     {
      "source": "FXstreet.cz (Patria, ČTK)",
@@ -287,15 +296,6 @@
      "summary": "V 17:00 se koruna obchodovala za 24,44 EUR/CZK beze změny a k dolaru zpevnila o čtyři haléře na 22,28 USD/CZK. Pohyby podle Purple Trading určoval hlavně dolar, který v posledních dnech mírně ztrácel vůči euru.",
      "why": "Klidné obchodování o Dni díkůvzdání drží EUR/CZK v úzkém pásmu kolem 24,44.",
      "published": "2026-11-26T17:00"
-    },
-    {
-     "source": "Kurzy.cz / Komerční banka",
-     "currency": "CZK",
-     "title": "Koruna zůstává pod mírným tlakem",
-     "url": "https://zpravy.kurzy.cz/883419-ceska-koruna-zustava-pod-tlakem-komentar/",
-     "summary": "Bez jasného impulzu koruna oslabila přes 24,45 Kč/EUR a zlotý ztratil 0,2 %; kvůli Dni díkůvzdání v USA byl obchod tenký a EUR/USD se držel těsně pod 1,10.",
-     "why": "Slabší region a nízká likvidita drží EUR/CZK při horní hraně posledního pásma 24,40–24,50.",
-     "published": "2026-11-26T16:07"
     }
    ]
   }
@@ -703,7 +703,7 @@
  },
  "summary": {
   "asOf": "2026-11-30",
-  "text": "Koruna se drží u 24,41 Kč/EUR (kurz ČNB, v pátek 24,435), k dolaru oslabila na 22,40 Kč. Německá inflace zpomalila na 2,7 % podle čekání; v úterý rozhodne inflace eurozóny, v pátek česká inflace a mzdy."
+  "text": "Koruna posílila na 24,41 Kč/EUR (fixing ECB, v pátek 24,435) i přes silný dolar; euro kleslo k 1,089 USD. Zítra rozhodne inflace eurozóny (čeká se 3,9 %), v pátek česká inflace a mzdy."
  },
  "outlook": {
   "asOf": "2026-10-14",
