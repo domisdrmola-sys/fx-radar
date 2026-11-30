@@ -78,6 +78,24 @@
    ],
    "USD/CZK": [
     {
+     "source": "FXstreet.cz (ČTK, Reuters)",
+     "currency": "USD",
+     "title": "Dolar posiluje díky akciím a sázkám na Fed",
+     "url": "https://www.fxstreet.cz/forex-dolar-posiluje-tezi-z-rustu-akcii-a-vyhlidek-na-zvyseni-uroku-v-usa.html",
+     "summary": "Dolarový index stoupl skoro o 0,5 % k 104,5, nejvýše zhruba od března loňského roku, a EUR/USD se večer propadlo asi o 0,6 % k 1,087. Trh čeká, že Fed příští týden zvýší sazby nejméně o 0,25 bodu; v pátek vyjde listopadová zpráva z amerického trhu práce.",
+     "why": "Silný dolar zdražuje USD/CZK i přes stabilní korunu vůči euru.",
+     "published": "2026-11-30T18:00"
+    },
+    {
+     "source": "finanzen.net (dpa-AFX)",
+     "currency": "EUR",
+     "title": "Euro kleslo nejníže od dubna 2025",
+     "url": "https://finanzen.net/nachricht/devisen/devisen-eurokurs-faellt-auf-tiefsten-stand-seit-april-2025-16093810",
+     "summary": "Euro odpoledne sestoupilo na 1,0877 USD, zhruba o půl centu níže než v pátek. Německá inflace v listopadu zpomalila na 2,6 % a od zítřejšího odhadu za eurozónu se čeká pokles ze 4,0 na 3,8 %.",
+     "why": "Slábnoucí inflace v eurozóně snižuje šanci na další zvyšování sazeb ECB, zatímco Fed má zvýšení téměř jisté, a to tlačí EUR/USD dolů.",
+     "published": "2026-11-30T16:34"
+    },
+    {
      "source": "Kurzy.cz / KB",
      "currency": "CZK",
      "title": "Koruna odpoledne posílila i přes silný dolar",
@@ -130,27 +148,27 @@
      "summary": "Koruna v pátek k euru zpevnila o dva haléře na 24,42 Kč/EUR, k dolaru oslabila o pět haléřů na 22,33 Kč/USD. Podle analytiků reaguje hlavně na dolar, vůči zlotému se za týden téměř nepohnula.",
      "why": "Úterní HDP a PMI a páteční odhad inflace mohou před prosincovou ČNB korunu vychýlit z úzkého pásma.",
      "published": "2026-11-27T17:00"
-    },
-    {
-     "source": "Reuters (The Star)",
-     "currency": "USD",
-     "title": "Dolar míří ke třetímu měsíčnímu zisku",
-     "url": "https://www.thestar.com.my/business/business-news/2026/11/27/shares-find-footing-after-bruising-month-dollar-set-for-third-monthly-gain",
-     "summary": "Dolarový index kolem 103,8 je za listopad o 1,8 % výš, futures dávají 99% šanci na zvýšení sazeb Fedu o 25 bb v prosinci. Euro stojí na 1,0964, výnos 10Y Treasury vzrostl na 4,89 %.",
-     "why": "Téměř jisté prosincové zvýšení Fedu drží dolar silný vůči euru i koruně.",
-     "published": "2026-11-27T04:12"
-    },
-    {
-     "source": "Citfin",
-     "currency": "CZK",
-     "title": "Black Friday utlumí měnové trhy",
-     "url": "https://www.citfin.cz/ranni-fx-zpravy/kurz-koruny-black-friday-27-11-2026/",
-     "summary": "Koruna začíná pátek kolem 24,45 za euro a 22,29 za dolar. Analytici čekají klidnou seanci s nízkou likviditou, protože americké trhy mají kvůli Black Friday zkrácený den; k zlotému koruna drží silné pozice kolem 5,46.",
-     "why": "Bez amerických dat by se koruna měla držet v úzkém pásmu, pohyb mohou přinést jen evropská data o nezaměstnanosti a důvěře.",
-     "published": "2026-11-27"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "FXstreet.cz (ČTK, Reuters)",
+     "currency": "USD",
+     "title": "Dolar posiluje díky akciím a sázkám na Fed",
+     "url": "https://www.fxstreet.cz/forex-dolar-posiluje-tezi-z-rustu-akcii-a-vyhlidek-na-zvyseni-uroku-v-usa.html",
+     "summary": "Dolarový index stoupl skoro o 0,5 % k 104,5, nejvýše zhruba od března loňského roku, a EUR/USD se večer propadlo asi o 0,6 % k 1,087. Trh čeká, že Fed příští týden zvýší sazby nejméně o 0,25 bodu; v pátek vyjde listopadová zpráva z amerického trhu práce.",
+     "why": "Silný dolar zdražuje USD/CZK i přes stabilní korunu vůči euru.",
+     "published": "2026-11-30T18:00"
+    },
+    {
+     "source": "finanzen.net (dpa-AFX)",
+     "currency": "EUR",
+     "title": "Euro kleslo nejníže od dubna 2025",
+     "url": "https://finanzen.net/nachricht/devisen/devisen-eurokurs-faellt-auf-tiefsten-stand-seit-april-2025-16093810",
+     "summary": "Euro odpoledne sestoupilo na 1,0877 USD, zhruba o půl centu níže než v pátek. Německá inflace v listopadu zpomalila na 2,6 % a od zítřejšího odhadu za eurozónu se čeká pokles ze 4,0 na 3,8 %.",
+     "why": "Slábnoucí inflace v eurozóně snižuje šanci na další zvyšování sazeb ECB, zatímco Fed má zvýšení téměř jisté, a to tlačí EUR/USD dolů.",
+     "published": "2026-11-30T16:34"
+    },
     {
      "source": "ActionForex / ECB",
      "currency": "EUR",
@@ -159,6 +177,15 @@
      "summary": "Lagardeová v Evropském parlamentu uvedla, že marže firem tlumí energetický šok a mzdy na něj výrazně nereagují. Na příští kroky se nezavázala, růst eurozóny letos čeká nad zářijovou prognózou.",
      "why": "Bez jasného signálu ke zvýšení sazeb v prosinci chybí euru opora a EUR/USD zůstává u ročních minim.",
      "published": "2026-11-30T16:19"
+    },
+    {
+     "source": "FXstreet.cz (ČSOB)",
+     "currency": "EUR",
+     "title": "Slabší inflace ve Francii a Španělsku srazila euro",
+     "url": "https://fxstreet.cz/zpravodajstvi-211287.html",
+     "summary": "Harmonizovaná inflace ve Francii (3,2 %) a ve Španělsku (4,1 %) vyšla pod odhady 3,6 % a 4,7 %, což poslalo EUR/USD pod 1,094. Trh omezil sázky na další zvyšování sazeb ECB a jestřábí poznámku šéfa Bundesbanky Nagela přešel.",
+     "why": "Nižší inflace v eurozóně ubírá euru podporu ze sazeb a nahrává poklesu EUR/USD.",
+     "published": "2026-11-30T09:23"
     },
     {
      "source": "Newsquawk",
@@ -195,33 +222,6 @@
      "summary": "Předběžná německá inflace CPI klesla na 2,6 % r/r (čekalo se 2,7 %), harmonizovaná HICP na 2,7 % podle odhadů. Jádrová inflace naopak vzrostla na 2,2 %.",
      "why": "Mírně slabší inflace nemění očekávané prosincové zvýšení sazeb ECB, euru ale nepomáhá.",
      "published": "2026-11-30"
-    },
-    {
-     "source": "Euronews",
-     "currency": "EUR",
-     "title": "S&P zhoršila výhled Francie na negativní",
-     "url": "https://finance.yahoo.com/economy/policy/articles/frances-credit-outlook-cut-negative-132422115.html",
-     "summary": "S&P ponechala Francii rating A+, ale výhled změnila ze stabilního na negativní kvůli schodku a růstu dluhu. Na rok 2027 čeká deficit 5,3 % HDP bez dalších opatření.",
-     "why": "Fiskální riziko Francie tlačí na euro a může rozšiřovat spread OAT–Bund.",
-     "published": "2026-11-28T14:24"
-    },
-    {
-     "source": "ActionForex",
-     "currency": "EUR",
-     "title": "Inflační očekávání domácností v eurozóně prudce vzrostla",
-     "url": "https://www.actionforex.com/live-comments/662287-eurozone-inflation-expectations-rise-sharply-five-year-outlook-stays-at-record-high/",
-     "summary": "Podle říjnového šetření ECB čekají spotřebitelé za rok inflaci 3,5 % místo 3,1 %, tříletá očekávání vzrostla na 3,0 % a pětiletá zůstala na rekordních 2,5 %.",
-     "why": "Rostoucí inflační očekávání podporují prosincové zvýšení sazeb ECB, euro ale nad 1,10 k dolaru zatím nevyneslo.",
-     "published": "2026-11-27T12:22"
-    },
-    {
-     "source": "FXstreet.cz (ČSOB)",
-     "currency": "EUR",
-     "title": "Eurodolar těsně pod 1,10, volba šéfa ECB trh nezajímá",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211215.html",
-     "summary": "EUR/USD se ráno drží těsně pod 1,1000. Podporou je jestřábí zápis ECB a Brent nad 95 USD, výběr Hernándeze de Cose trh nepohnul; sleduje se tenká likvidita a možná revize ratingu Francie.",
-     "why": "Případné zhoršení ratingu Francie by mohlo euro vůči dolaru přibrzdit.",
-     "published": "2026-11-27T09:32"
     }
    ],
    "PLN/CZK": [
@@ -592,7 +592,7 @@
     "at": "2026-12-01T11:00",
     "country": "EA",
     "event": "Inflace HICP – rychlý odhad (listopad)",
-    "consensus": "",
+    "consensus": "3,8 % r/r",
     "previous": "4,0 % r/r",
     "actual": "",
     "importance": 3,
@@ -703,7 +703,7 @@
  },
  "summary": {
   "asOf": "2026-11-30",
-  "text": "Koruna posílila na 24,41 Kč/EUR (fixing ECB, v pátek 24,435) i přes silný dolar; euro kleslo k 1,089 USD. Zítra rozhodne inflace eurozóny (čeká se 3,9 %), v pátek česká inflace a mzdy."
+  "text": "Koruna drží 24,41 Kč/EUR (fixing ECB, v pátek 24,435), dolar ale večer posílil a euro kleslo k 1,087 USD, nejníže od dubna 2025. Zítra inflace eurozóny (čeká se 3,8 %); nižší číslo by euro dál oslabilo."
  },
  "outlook": {
   "asOf": "2026-10-14",
