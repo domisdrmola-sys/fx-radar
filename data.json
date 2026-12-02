@@ -13,6 +13,15 @@
      "published": "2026-12-02T13:57"
     },
     {
+     "source": "FXStreet.cz (Komerční banka)",
+     "currency": "CZK",
+     "title": "KB: vyřazení z indexu GBI-EM může zlevnit české dluhopisy",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-211463.html",
+     "summary": "Podle Komerční banky Česko splňuje kritéria pro vyřazení z indexu J.P. Morgan GBI-EM, oznámení lze čekat po lednové aktualizaci dat Světové banky. Prodeje pasivních fondů by mohly rozšířit 10letý spread o zhruba 20–25 bb.",
+     "why": "Odliv zahraničních investorů z korunových dluhopisů by mohl korunu dočasně oslabit.",
+     "published": "2026-12-02T13:34"
+    },
+    {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "CZK",
      "title": "Koruna stabilní u 24,35, zlotý posílil před NBP",
@@ -65,18 +74,18 @@
      "summary": "Podle rychlého odhadu klesla listopadová inflace eurozóny ze 4,0 % na 3,7 % (trh čekal 3,8 %), jádrová na 2,4 % z 2,6 %. Hlavně zpomalil růst cen energií (18,1 % po 21,0 %).",
      "why": "Nižší inflace před prosincovým zasedáním ECB ubírá argumenty pro zvýšení sazeb, což euro spíše tlumí.",
      "published": "2026-12-01T11:00"
-    },
-    {
-     "source": "FXstreet.cz (Citfin)",
-     "currency": "CZK",
-     "title": "Český průmysl na nejlepší úrovni od roku 2022",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211380.html",
-     "summary": "Index PMI ve zpracovatelském průmyslu vzrostl v listopadu na 55,7 bodu z 55,0, ačkoli trh čekal 54,7. Exportní zakázky rostou nejrychleji za více než pět let, sílí ale nákladové tlaky.",
-     "why": "Lepší vyhlídky průmyslu a rostoucí ceny vstupů podporují korunu i jestřábí tón ČNB.",
-     "published": "2026-12-01T10:58"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "FXStreet.cz (XTB)",
+     "currency": "USD",
+     "title": "Po ADP euro drží 1,085, nejníž od jara 2025",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-211480.html",
+     "summary": "Listopadový ADP (76 tis.) zaostal za odhadem a říjen byl revidován dolů na 67 tis. EUR/USD přesto zůstává u nejnižší úrovně od přelomu dubna a května 2025, protože trh dál čeká zvýšení sazeb Fedu 9. prosince.",
+     "why": "Sázky na jestřábí Fed převažují nad slabším ADP a drží dolar silný vůči euru i koruně.",
+     "published": "2026-12-02T15:02"
+    },
     {
      "source": "FXstreet.cz (Fio banka / Bloomberg)",
      "currency": "USD",
@@ -139,18 +148,18 @@
      "summary": "Koruna se odpoledne držela kolem 24,35 Kč/EUR, o 0,1 % silnější než v pondělí, zlotý zpevnil o 0,4 % na 4,45 PLN/EUR. EUR/USD kleslo k 1,0870 poté, co počet volných míst JOLTS (7,74 mil.) výrazně předčil odhady.",
      "why": "Silná americká data podporují dolar vůči euru i koruně, zatímco domácí data drží korunu vůči euru pevnou.",
      "published": "2026-12-01T16:45"
-    },
-    {
-     "source": "ISM (PR Newswire)",
-     "currency": "USD",
-     "title": "Americký průmysl roste už 11. měsíc",
-     "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
-     "summary": "Index ISM ve zpracovatelském průmyslu klesl v listopadu jen nepatrně na 55,4 z 55,5 a překonal odhad 55,0. Nové zakázky vzrostly na 56,9 a zaměstnanost na 54,2, cenová složka klesla o 5 bodů na 70,2.",
-     "why": "Solidní průmysl a zaměstnanost podporují sázky na prosincové zvýšení sazeb Fedu a tím dolar; nižší cenové tlaky jeho růst tlumí.",
-     "published": "2026-12-01T16:00"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "FXStreet.cz (XTB)",
+     "currency": "USD",
+     "title": "Po ADP euro drží 1,085, nejníž od jara 2025",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-211480.html",
+     "summary": "Listopadový ADP (76 tis.) zaostal za odhadem a říjen byl revidován dolů na 67 tis. EUR/USD přesto zůstává u nejnižší úrovně od přelomu dubna a května 2025, protože trh dál čeká zvýšení sazeb Fedu 9. prosince.",
+     "why": "Sázky na jestřábí Fed převažují nad slabším ADP a drží dolar silný vůči euru i koruně.",
+     "published": "2026-12-02T15:02"
+    },
     {
      "source": "FXstreet.cz (Fio banka / Bloomberg)",
      "currency": "USD",
@@ -213,18 +222,18 @@
      "summary": "Koruna se odpoledne držela kolem 24,35 Kč/EUR, o 0,1 % silnější než v pondělí, zlotý zpevnil o 0,4 % na 4,45 PLN/EUR. EUR/USD kleslo k 1,0870 poté, co počet volných míst JOLTS (7,74 mil.) výrazně předčil odhady.",
      "why": "Silná americká data podporují dolar vůči euru i koruně, zatímco domácí data drží korunu vůči euru pevnou.",
      "published": "2026-12-01T16:45"
-    },
-    {
-     "source": "ISM (PR Newswire)",
-     "currency": "USD",
-     "title": "Americký průmysl roste už 11. měsíc",
-     "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
-     "summary": "Index ISM ve zpracovatelském průmyslu klesl v listopadu jen nepatrně na 55,4 z 55,5 a překonal odhad 55,0. Nové zakázky vzrostly na 56,9 a zaměstnanost na 54,2, cenová složka klesla o 5 bodů na 70,2.",
-     "why": "Solidní průmysl a zaměstnanost podporují sázky na prosincové zvýšení sazeb Fedu a tím dolar; nižší cenové tlaky jeho růst tlumí.",
-     "published": "2026-12-01T16:00"
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "finwire.pl",
+     "currency": "PLN",
+     "title": "NBP podle očekávání ponechala sazby na 3,75 %",
+     "url": "https://finwire.pl/artykuly/decyzja-rpp-2-grudzien-2026-stopy-bez-zmian",
+     "summary": "Rada měnové politiky NBP na prosincovém zasedání ponechala referenční sazbu na 3,75 %, lombardní na 4,25 % a depozitní na 3,25 %. Sazby jsou beze změny od března; další rozhodnutí je 13. ledna 2027.",
+     "why": "Očekávaná pauza zlotý nepřekvapila; jeho oporou zůstává vyšší sazební diferenciál vůči koruně.",
+     "published": "2026-12-02T15:38"
+    },
     {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "CZK",
@@ -287,21 +296,12 @@
      "summary": "Koruna se včera dostala těsně pod 24,40 za euro. ČSÚ dnes zpřesní HDP za 3. čtvrtletí, kde se čeká potvrzení růstu o 0,5 % q/q; přijde i listopadový PMI a výsledek státního rozpočtu.",
      "why": "Potvrzení solidního růstu tažené spotřebou drží ČNB opatrnou, což korunu spíše podporuje.",
      "published": "2026-12-01T08:56"
-    },
-    {
-     "source": "FinScans (ING)",
-     "currency": "PLN",
-     "title": "ING: holubičí NBP může zlotý oslabit",
-     "url": "https://finscans.com/news/2026/12/01/polish-zloty-faces-pressure-as-ing-cuts-rate-hike-forecast",
-     "summary": "NBP má ve středu ponechat sazbu na 3,75 %. ING po nižší listopadové inflaci (3,1 %) snížil očekávané zvýšení sazeb v 1Q27 na 25 bb z 50 bb.",
-     "why": "Holubičí tón NBP by oslabil zlotý a snížil kurz PLN/CZK.",
-     "published": "2026-12-01"
     }
    ]
   }
  },
  "banks": {
-  "asOf": "2026-11-25",
+  "asOf": "2026-12-02",
   "banks": [
    {
     "id": "CNB",
@@ -351,13 +351,13 @@
     "currency": "PLN",
     "rate": "3,75 %",
     "rateLabel": "Referenční sazba",
-    "next": "2026-12-02",
-    "bias": "stabilita; zvýšení sazeb analytici nevylučují začátkem roku 2027",
-    "outlook6m": "RPP 4. 11. 2026 ponechala referenční sazbu na 3,75 % (lombardní 4,25 %, depozitní 3,25 %); rozhodnutí bylo očekávané. Říjnová inflace klesla na 3,5 %, část poklesu ale plyne z dočasného programu CPN, který končí s rokem.",
-    "expect": "Většina ekonomistů čeká sazby beze změny do konce roku 2026; příští rozhodovací zasedání RPP proběhne 1.–2. 12. 2026.",
+    "next": "2027-01-13",
+    "bias": "stabilita; prostor pro zvýšení sazeb se podle analytiků zmenšil",
+    "outlook6m": "RPP 2. 12. 2026 ponechala referenční sazbu na 3,75 % (lombardní 4,25 %, depozitní 3,25 %), v souladu s očekáváním všech analytiků v anketě PAP Biznes. Sazby jsou beze změny od 5. 3. 2026.",
+    "expect": "Příští rozhodovací zasedání RPP je naplánováno na 13. 1. 2027; komentátoři (Bankier.pl, Bank BPS) čekají sazby beze změny i v nejbližších měsících.",
     "drivers": "Inflace a její jádrová složka, regulované ceny energií, mzdy, fiskální politika, růst HDP, sentiment vůči CEE a sazební diferenciál vůči ČNB a ECB.",
     "url": "https://nbp.pl/en/monetary-policy/schedule-of-mpc-meetings/",
-    "source": "RPP/NBP – rozhodnutí 4. 11. 2026 (Stockwatch.pl, PAP)"
+    "source": "RPP/NBP – rozhodnutí 2. 12. 2026 (finwire.pl, Bankier.pl, Bank BPS)"
    }
   ]
  },
@@ -502,27 +502,27 @@
   ]
  },
  "risk": {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "items": [
    {
     "id": "brent",
     "label": "Brent",
-    "value": 93.75,
+    "value": 95.41,
     "unit": "USD/bbl",
-    "chg1d": 3.66,
-    "chg1m": -10.52,
+    "chg1d": 0.65,
+    "chg1m": -7.91,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
-    "date": "2026-12-01"
+    "date": "2026-12-02"
    },
    {
     "id": "ttf",
     "label": "Plyn TTF",
-    "value": 84.13,
+    "value": 87.31,
     "unit": "EUR/MWh",
-    "chg1d": -1.99,
-    "chg1m": -11.32,
+    "chg1d": 4.27,
+    "chg1m": -4.69,
     "why": "Koruna i zlotý jsou citlivé na ceny energií; drahý plyn je oslabuje.",
-    "date": "2026-12-01"
+    "date": "2026-12-02"
    },
    {
     "id": "czbund",
@@ -713,7 +713,7 @@
  },
  "summary": {
   "asOf": "2026-12-02",
-  "text": "Koruna drží zisky, ČNB dnes stanovila 24,335 Kč/EUR (nejsilnější za tři týdny). ADP za listopad zaostal (76 tis. vs. 80 tis.), dolar ale zůstává u 21měsíčního maxima; rozhodnou páteční payrolls."
+  "text": "Koruna se drží u třítýdenních maxim, fixing ECB 24,337 Kč/EUR. NBP podle čekání nechala sazby na 3,75 %, euro je u 1,085 USD na 20měsíčním minimu; klíčové budou páteční payrolls."
  },
  "outlook": {
   "asOf": "2026-12-01",
