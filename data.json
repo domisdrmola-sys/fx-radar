@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "FXstreet.cz (XTB)",
+     "currency": "EUR",
+     "title": "Kocher z ECB otevírá dveře zvýšení sazeb, nezaměstnanost v eurozóně roste",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-211475.html",
+     "summary": "Člen Rady guvernérů ECB Martin Kocher řekl, že při nezměněném výhledu bude nutné zvýšit sazby, a čeká vyšší inflační prognózy. Nezaměstnanost v eurozóně v říjnu nečekaně stoupla na 6,6 %.",
+     "why": "Jestřábí signály z ECB drží euro nad 1,085 USD, slabší trh práce v eurozóně je ale tlumí.",
+     "published": "2026-12-02T13:57"
+    },
+    {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "CZK",
      "title": "Koruna stabilní u 24,35, zlotý posílil před NBP",
@@ -65,18 +74,18 @@
      "summary": "Index PMI ve zpracovatelském průmyslu vzrostl v listopadu na 55,7 bodu z 55,0, ačkoli trh čekal 54,7. Exportní zakázky rostou nejrychleji za více než pět let, sílí ale nákladové tlaky.",
      "why": "Lepší vyhlídky průmyslu a rostoucí ceny vstupů podporují korunu i jestřábí tón ČNB.",
      "published": "2026-12-01T10:58"
-    },
-    {
-     "source": "FXstreet.cz (ČSOB)",
-     "currency": "CZK",
-     "title": "Koruna čeká na zpřesněné HDP a PMI",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211359.html",
-     "summary": "Koruna se včera dostala těsně pod 24,40 za euro. ČSÚ dnes zpřesní HDP za 3. čtvrtletí, kde se čeká potvrzení růstu o 0,5 % q/q; přijde i listopadový PMI a výsledek státního rozpočtu.",
-     "why": "Potvrzení solidního růstu tažené spotřebou drží ČNB opatrnou, což korunu spíše podporuje.",
-     "published": "2026-12-01T08:56"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "FXstreet.cz (Fio banka / Bloomberg)",
+     "currency": "USD",
+     "title": "ADP: americké firmy přidaly méně míst, než se čekalo",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-211477.html",
+     "summary": "Soukromý sektor v USA podle ADP vytvořil v listopadu 76 tis. pracovních míst proti očekávaným 80 tis.; říjen byl revidován z 86 na 67 tis.",
+     "why": "Mírně slabší trh práce brzdí další posilování dolaru před pátečními payrolls, reakce trhu byla zatím vlažná.",
+     "published": "2026-12-02T14:46"
+    },
     {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "CZK",
@@ -139,18 +148,27 @@
      "summary": "Index ISM ve zpracovatelském průmyslu klesl v listopadu jen nepatrně na 55,4 z 55,5 a překonal odhad 55,0. Nové zakázky vzrostly na 56,9 a zaměstnanost na 54,2, cenová složka klesla o 5 bodů na 70,2.",
      "why": "Solidní průmysl a zaměstnanost podporují sázky na prosincové zvýšení sazeb Fedu a tím dolar; nižší cenové tlaky jeho růst tlumí.",
      "published": "2026-12-01T16:00"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "CZK",
-     "title": "Česká ekonomika ve 3. čtvrtletí rostla rychleji",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211385.html",
-     "summary": "ČSÚ zpřesnil růst HDP za 3. čtvrtletí na 0,6 % q/q a 1,7 % r/r, o 0,1 b. nad předběžným odhadem. Táhla spotřeba domácností a čistý export, investice klesly.",
-     "why": "Solidní růst drží ČNB v opatrném jestřábím režimu, což korunu podporuje.",
-     "published": "2026-12-01T11:13"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "FXstreet.cz (Fio banka / Bloomberg)",
+     "currency": "USD",
+     "title": "ADP: americké firmy přidaly méně míst, než se čekalo",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-211477.html",
+     "summary": "Soukromý sektor v USA podle ADP vytvořil v listopadu 76 tis. pracovních míst proti očekávaným 80 tis.; říjen byl revidován z 86 na 67 tis.",
+     "why": "Mírně slabší trh práce brzdí další posilování dolaru před pátečními payrolls, reakce trhu byla zatím vlažná.",
+     "published": "2026-12-02T14:46"
+    },
+    {
+     "source": "FXstreet.cz (XTB)",
+     "currency": "EUR",
+     "title": "Kocher z ECB otevírá dveře zvýšení sazeb, nezaměstnanost v eurozóně roste",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-211475.html",
+     "summary": "Člen Rady guvernérů ECB Martin Kocher řekl, že při nezměněném výhledu bude nutné zvýšit sazby, a čeká vyšší inflační prognózy. Nezaměstnanost v eurozóně v říjnu nečekaně stoupla na 6,6 %.",
+     "why": "Jestřábí signály z ECB drží euro nad 1,085 USD, slabší trh práce v eurozóně je ale tlumí.",
+     "published": "2026-12-02T13:57"
+    },
     {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "CZK",
@@ -204,24 +222,6 @@
      "summary": "Index ISM ve zpracovatelském průmyslu klesl v listopadu jen nepatrně na 55,4 z 55,5 a překonal odhad 55,0. Nové zakázky vzrostly na 56,9 a zaměstnanost na 54,2, cenová složka klesla o 5 bodů na 70,2.",
      "why": "Solidní průmysl a zaměstnanost podporují sázky na prosincové zvýšení sazeb Fedu a tím dolar; nižší cenové tlaky jeho růst tlumí.",
      "published": "2026-12-01T16:00"
-    },
-    {
-     "source": "Eurostat",
-     "currency": "EUR",
-     "title": "Inflace v eurozóně zpomalila na 3,7 %",
-     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
-     "summary": "Podle rychlého odhadu klesla listopadová inflace eurozóny ze 4,0 % na 3,7 % (trh čekal 3,8 %), jádrová na 2,4 % z 2,6 %. Hlavně zpomalil růst cen energií (18,1 % po 21,0 %).",
-     "why": "Nižší inflace před prosincovým zasedáním ECB ubírá argumenty pro zvýšení sazeb, což euro spíše tlumí.",
-     "published": "2026-12-01T11:00"
-    },
-    {
-     "source": "FXstreet.cz (ČSOB)",
-     "currency": "EUR",
-     "title": "Nízká inflace v Itálii a Německu stlačila euro pod 1,09",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211358.html",
-     "summary": "Slabší italská a německá inflace snížila eurové sazby a EUR/USD kleslo pod 1,0900. Pro dnešní rychlý odhad inflace eurozóny se čeká pokles ze 4 % na 3,8 %, národní data naznačují i nižší číslo.",
-     "why": "Nižší inflace oslabuje argumenty pro prosincové zvýšení sazeb ECB a tlačí euro dolů.",
-     "published": "2026-12-01T08:55"
     }
    ],
    "PLN/CZK": [
@@ -233,6 +233,15 @@
      "summary": "Koruna se v úterý držela kolem 24,35 Kč/EUR, zlotý posílil o 0,4 % na 4,45 EUR/PLN. EUR/USD po lepších datech JOLTS kleslo k 1,087; dnes zasedá NBP (beze změny se čeká) a ADP má ukázat zhruba 80 tis. nových míst.",
      "why": "Slabší euro brzdí další zisky koruny, takže KB čeká u EUR/CZK spíše klidný den a mírné riziko pro euro vůči dolaru.",
      "published": "2026-12-02T08:59"
+    },
+    {
+     "source": "BBH (via TMGM)",
+     "currency": "PLN",
+     "title": "BBH: zlotý je nejsilnější v regionu před NBP",
+     "url": "https://www.tmgm.com/en/analysis/market-news/article/polish-zloty-hawkish-nbp-outlook-supports-pln-bbh-202612021329",
+     "summary": "Podle BBH zlotý posiluje napříč trhem; banka čeká, že NBP ponechá sazbu na 3,75 % a guvernér Glapiński zopakuje jestřábí tón, trh přitom počítá s 50–75 bb zvýšení během roku.",
+     "why": "Jestřábí NBP by podpořil zlotý a zvedl kurz PLN/CZK.",
+     "published": "2026-12-02"
     },
     {
      "source": "ČTK / České noviny",
@@ -287,15 +296,6 @@
      "summary": "NBP má ve středu ponechat sazbu na 3,75 %. ING po nižší listopadové inflaci (3,1 %) snížil očekávané zvýšení sazeb v 1Q27 na 25 bb z 50 bb.",
      "why": "Holubičí tón NBP by oslabil zlotý a snížil kurz PLN/CZK.",
      "published": "2026-12-01"
-    },
-    {
-     "source": "Parkiet",
-     "currency": "PLN",
-     "title": "Zlotý zůstává slabý, USD/PLN u maxim",
-     "url": "https://www.parkiet.com/waluty/art45562341-komentarz-z-30-listopada-usd-pln-blisko-szczytow",
-     "summary": "EUR/PLN se drží těsně pod 4,47 a USD/PLN kolem 4,09 blízko minulotýdenního vrcholu 4,1015. Zlotý brzdí slabší eurodolar a obavy z evropských dluhopisů po zhoršení výhledu Francie.",
-     "why": "Slabý zlotý drží PLN/CZK níž, koruna je vůči zlotému relativně silná.",
-     "published": "2026-11-30T10:06"
     }
    ]
   }
@@ -362,38 +362,38 @@
   ]
  },
  "cnb": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "source": "ČNB – kurzy devizového trhu",
   "rates": {
-   "EUR": 24.36,
-   "USD": 22.33,
-   "PLN": 5.484,
-   "HUF100": 6.608
+   "EUR": 24.335,
+   "USD": 22.4,
+   "PLN": 5.502,
+   "HUF100": 6.599
   }
  },
  "mm": {
-  "asOf": "2026-12-01",
+  "asOf": "2026-12-02",
   "note": "Mezibankové sazby p.a. v %, pro orientační výpočet forwardů.",
   "CZK": {
    "src": "PRIBOR",
-   "date": "2026-11-24",
+   "date": "2026-11-25",
    "basis": 360,
    "r": {
     "1M": 4.07,
-    "3M": 4.1,
-    "6M": 4.18,
-    "12M": 4.36
+    "3M": 4.09,
+    "6M": 4.17,
+    "12M": 4.35
    }
   },
   "EUR": {
    "src": "EURIBOR",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "basis": 360,
    "r": {
-    "1M": 2.45,
-    "3M": 2.789,
-    "6M": 3.057,
-    "12M": 3.331
+    "1M": 2.491,
+    "3M": 2.783,
+    "6M": 3.05,
+    "12M": 3.324
    }
   },
   "USD": {
@@ -624,7 +624,7 @@
     "event": "Zaměstnanost ADP (listopad)",
     "consensus": "80 tis.",
     "previous": "86 tis.",
-    "actual": "",
+    "actual": "76 tis.",
     "importance": 2,
     "why": "Silnější data o zaměstnanosti obvykle podpoří dolar."
    },
@@ -713,7 +713,7 @@
  },
  "summary": {
   "asOf": "2026-12-02",
-  "text": "Koruna se ráno drží u 24,35 Kč/EUR (včerejší fixing ECB 24,36, nejsilnější za tři týdny). Dnes rozhoduje NBP (čeká se beze změny) a ve 14:15 ADP; silný trh práce USA by dál podpořil dolar."
+  "text": "Koruna drží zisky, ČNB dnes stanovila 24,335 Kč/EUR (nejsilnější za tři týdny). ADP za listopad zaostal (76 tis. vs. 80 tis.), dolar ale zůstává u 21měsíčního maxima; rozhodnou páteční payrolls."
  },
  "outlook": {
   "asOf": "2026-12-01",
