@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "ČTK / České noviny",
+     "currency": "CZK",
+     "title": "Koruna večer zpevnila k 24,32 za euro",
+     "summary": "Koruna ve středu kolem 17:00 posílila o 3 haléře na 24,32 Kč/EUR, k dolaru stála na 22,39 Kč. Podle Purple Trading jí pomohlo zpřesněné HDP a lepší nálada na trzích, vyšší domácí sazby ji mohou dál podpořit.",
+     "why": "Koruna se odpoutala od pásma 24,40–24,50, dolar ale vůči ní drží zisky.",
+     "url": "https://www.ceskenoviny.cz/zpravy/prazska-burza-mirne-oslabila-px-tahly-dolu-vig-a-cez-erste-a-kb-rostly/2909911",
+     "published": "2026-12-02T17:34"
+    },
+    {
      "source": "FXstreet.cz (XTB)",
      "currency": "EUR",
      "title": "Kocher z ECB otevírá dveře zvýšení sazeb, nezaměstnanost v eurozóně roste",
@@ -31,6 +40,15 @@
      "published": "2026-12-02T08:59"
     },
     {
+     "source": "Reuters / Investing.com",
+     "currency": "EUR",
+     "title": "Lane z ECB: zvýšení sazeb v prosinci je rozumné",
+     "summary": "Hlavní ekonom ECB Philip Lane podpořil zvýšení depozitní sazby z 2,50 na 2,75 % 17. 12., větší krok nevidí jako nutný. Vrchol inflace čeká začátkem příštího roku, růst výnosů přičítá vyšší rizikové prémii, ne ztrátě ukotvení očekávání.",
+     "why": "Potvrzení prosincového zvýšení ECB eurem moc nehýbe, protože je již plně v cenách; vůči dolaru rozhoduje Fed.",
+     "url": "https://investing.com/news/economy-news/ecbs-lane-sees-no-sign-of-unmoored-inflation-expectations-5062098",
+     "published": "2026-12-02"
+    },
+    {
      "source": "ČTK / České noviny",
      "currency": "CZK",
      "title": "Koruna k euru nejsilnější za víc než tři týdny",
@@ -56,27 +74,18 @@
      "summary": "Meziroční růst 1,7 % ve 3. čtvrtletí byl nad listopadovou prognózou ČNB (1,5 %), táhl hlavně export, spotřeba domácností naopak zaostala. Ředitel sekce měnové Sklenář označil spotřebu i přes drahé pohonné hmoty za velmi robustní.",
      "why": "Odolná domácí poptávka podporuje opatrně jestřábí postoj ČNB, což korunu drží.",
      "published": "2026-12-01T13:59"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "CZK",
-     "title": "Česká ekonomika ve 3. čtvrtletí rostla rychleji",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211385.html",
-     "summary": "ČSÚ zpřesnil růst HDP za 3. čtvrtletí na 0,6 % q/q a 1,7 % r/r, o 0,1 b. nad předběžným odhadem. Táhla spotřeba domácností a čistý export, investice klesly.",
-     "why": "Solidní růst drží ČNB v opatrném jestřábím režimu, což korunu podporuje.",
-     "published": "2026-12-01T11:13"
-    },
-    {
-     "source": "Eurostat",
-     "currency": "EUR",
-     "title": "Inflace v eurozóně zpomalila na 3,7 %",
-     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
-     "summary": "Podle rychlého odhadu klesla listopadová inflace eurozóny ze 4,0 % na 3,7 % (trh čekal 3,8 %), jádrová na 2,4 % z 2,6 %. Hlavně zpomalil růst cen energií (18,1 % po 21,0 %).",
-     "why": "Nižší inflace před prosincovým zasedáním ECB ubírá argumenty pro zvýšení sazeb, což euro spíše tlumí.",
-     "published": "2026-12-01T11:00"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "ČTK / České noviny",
+     "currency": "CZK",
+     "title": "Koruna večer zpevnila k 24,32 za euro",
+     "summary": "Koruna ve středu kolem 17:00 posílila o 3 haléře na 24,32 Kč/EUR, k dolaru stála na 22,39 Kč. Podle Purple Trading jí pomohlo zpřesněné HDP a lepší nálada na trzích, vyšší domácí sazby ji mohou dál podpořit.",
+     "why": "Koruna se odpoutala od pásma 24,40–24,50, dolar ale vůči ní drží zisky.",
+     "url": "https://www.ceskenoviny.cz/zpravy/prazska-burza-mirne-oslabila-px-tahly-dolu-vig-a-cez-erste-a-kb-rostly/2909911",
+     "published": "2026-12-02T17:34"
+    },
     {
      "source": "FXStreet.cz (XTB)",
      "currency": "USD",
@@ -139,15 +148,6 @@
      "summary": "Koruna uzavřela na 24,35 Kč/EUR, o dva haléře silnější než v pondělí, a krátce se blížila 24,30. K dolaru zůstala kolem 22,39 Kč/USD; podobně posílil i zlotý.",
      "why": "Domácí data podporují korunu k euru, silný dolar ale brání jejímu posílení vůči USD.",
      "published": "2026-12-01T17:27"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "CZK",
-     "title": "Region v plusu, euro oslabuje po datech z USA",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211407.html",
-     "summary": "Koruna se odpoledne držela kolem 24,35 Kč/EUR, o 0,1 % silnější než v pondělí, zlotý zpevnil o 0,4 % na 4,45 PLN/EUR. EUR/USD kleslo k 1,0870 poté, co počet volných míst JOLTS (7,74 mil.) výrazně předčil odhady.",
-     "why": "Silná americká data podporují dolar vůči euru i koruně, zatímco domácí data drží korunu vůči euru pevnou.",
-     "published": "2026-12-01T16:45"
     }
    ],
    "EUR/USD": [
@@ -206,6 +206,15 @@
      "published": "2026-12-02"
     },
     {
+     "source": "Reuters / Investing.com",
+     "currency": "EUR",
+     "title": "Lane z ECB: zvýšení sazeb v prosinci je rozumné",
+     "summary": "Hlavní ekonom ECB Philip Lane podpořil zvýšení depozitní sazby z 2,50 na 2,75 % 17. 12., větší krok nevidí jako nutný. Vrchol inflace čeká začátkem příštího roku, růst výnosů přičítá vyšší rizikové prémii, ne ztrátě ukotvení očekávání.",
+     "why": "Potvrzení prosincového zvýšení ECB eurem moc nehýbe, protože je již plně v cenách; vůči dolaru rozhoduje Fed.",
+     "url": "https://investing.com/news/economy-news/ecbs-lane-sees-no-sign-of-unmoored-inflation-expectations-5062098",
+     "published": "2026-12-02"
+    },
+    {
      "source": "FXStreet.cz",
      "currency": "USD",
      "title": "Výnosy v USA nad 5 %, euro míří k 1,086",
@@ -213,15 +222,6 @@
      "summary": "Po silném ISM a JOLTS trhy plně oceňují prosincové zvýšení sazeb Fedu; desetiletý výnos USA překonal 5 % a EUR/USD ztrácelo kolem 0,6 % k 1,0860.",
      "why": "Vyšší americké výnosy posilují dolar vůči euru i koruně.",
      "published": "2026-12-01T19:38"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "CZK",
-     "title": "Region v plusu, euro oslabuje po datech z USA",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211407.html",
-     "summary": "Koruna se odpoledne držela kolem 24,35 Kč/EUR, o 0,1 % silnější než v pondělí, zlotý zpevnil o 0,4 % na 4,45 PLN/EUR. EUR/USD kleslo k 1,0870 poté, co počet volných míst JOLTS (7,74 mil.) výrazně předčil odhady.",
-     "why": "Silná americká data podporují dolar vůči euru i koruně, zatímco domácí data drží korunu vůči euru pevnou.",
-     "published": "2026-12-01T16:45"
     }
    ],
    "PLN/CZK": [
@@ -713,7 +713,7 @@
  },
  "summary": {
   "asOf": "2026-12-02",
-  "text": "Koruna se drží u třítýdenních maxim, fixing ECB 24,337 Kč/EUR. NBP podle čekání nechala sazby na 3,75 %, euro je u 1,085 USD na 20měsíčním minimu; klíčové budou páteční payrolls."
+  "text": "Koruna večer zpevnila k 24,32 Kč/EUR (fixing ECB 24,337), nejsilněji za tři týdny. Lane z ECB podpořil prosincové zvýšení sazeb, euro ale tíží sázky na zvýšení Fedu (1,085 USD); v pátek payrolls."
  },
  "outlook": {
   "asOf": "2026-12-01",
