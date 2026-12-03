@@ -78,6 +78,15 @@
    ],
    "USD/CZK": [
     {
+     "source": "ActionForex (ISM)",
+     "currency": "USD",
+     "title": "ISM ve službách nad očekáváním, nové objednávky prudce rostou",
+     "url": "https://www.actionforex.com/live-comments/662993-us-ism-services-rises-to-55-8-as-new-orders-surge-but-employment-contracts/",
+     "summary": "Index ISM ve službách za listopad stoupl na 55,8 bodu z 54,5 (konsenzus 54,5), nové objednávky vyskočily na 61,9, složka zaměstnanosti ale klesla pod 50 na 48,9. Žádosti o podporu v nezaměstnanosti klesly na 181 tis. (očekávání 195 tis.).",
+     "why": "Silná americká data podporují sázky na prosincové zvýšení sazeb Fedu a drží dolar silný vůči euru i koruně.",
+     "published": "2026-12-03T16:08"
+    },
+    {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "CZK",
      "title": "Riziková aktiva pod tlakem, koruna drží 24,34",
@@ -139,18 +148,18 @@
      "summary": "Soukromý sektor v USA podle ADP vytvořil v listopadu 76 tis. pracovních míst proti očekávaným 80 tis.; říjen byl revidován z 86 na 67 tis.",
      "why": "Mírně slabší trh práce brzdí další posilování dolaru před pátečními payrolls, reakce trhu byla zatím vlažná.",
      "published": "2026-12-02T14:46"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "CZK",
-     "title": "Koruna stabilní u 24,35, zlotý posílil před NBP",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211439.html",
-     "summary": "Koruna se v úterý držela kolem 24,35 Kč/EUR, zlotý posílil o 0,4 % na 4,45 EUR/PLN. EUR/USD po lepších datech JOLTS kleslo k 1,087; dnes zasedá NBP (beze změny se čeká) a ADP má ukázat zhruba 80 tis. nových míst.",
-     "why": "Slabší euro brzdí další zisky koruny, takže KB čeká u EUR/CZK spíše klidný den a mírné riziko pro euro vůči dolaru.",
-     "published": "2026-12-02T08:59"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "ActionForex (ISM)",
+     "currency": "USD",
+     "title": "ISM ve službách nad očekáváním, nové objednávky prudce rostou",
+     "url": "https://www.actionforex.com/live-comments/662993-us-ism-services-rises-to-55-8-as-new-orders-surge-but-employment-contracts/",
+     "summary": "Index ISM ve službách za listopad stoupl na 55,8 bodu z 54,5 (konsenzus 54,5), nové objednávky vyskočily na 61,9, složka zaměstnanosti ale klesla pod 50 na 48,9. Žádosti o podporu v nezaměstnanosti klesly na 181 tis. (očekávání 195 tis.).",
+     "why": "Silná americká data podporují sázky na prosincové zvýšení sazeb Fedu a drží dolar silný vůči euru i koruně.",
+     "published": "2026-12-03T16:08"
+    },
     {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "CZK",
@@ -213,18 +222,18 @@
      "summary": "Člen Rady guvernérů ECB Martin Kocher řekl, že při nezměněném výhledu bude nutné zvýšit sazby, a čeká vyšší inflační prognózy. Nezaměstnanost v eurozóně v říjnu nečekaně stoupla na 6,6 %.",
      "why": "Jestřábí signály z ECB drží euro nad 1,085 USD, slabší trh práce v eurozóně je ale tlumí.",
      "published": "2026-12-02T13:57"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "CZK",
-     "title": "Koruna stabilní u 24,35, zlotý posílil před NBP",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211439.html",
-     "summary": "Koruna se v úterý držela kolem 24,35 Kč/EUR, zlotý posílil o 0,4 % na 4,45 EUR/PLN. EUR/USD po lepších datech JOLTS kleslo k 1,087; dnes zasedá NBP (beze změny se čeká) a ADP má ukázat zhruba 80 tis. nových míst.",
-     "why": "Slabší euro brzdí další zisky koruny, takže KB čeká u EUR/CZK spíše klidný den a mírné riziko pro euro vůči dolaru.",
-     "published": "2026-12-02T08:59"
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "Strefa Inwestorów (NBP)",
+     "currency": "PLN",
+     "title": "Glapiński: rada je opatrná, zvýšení sazeb nevylučuje",
+     "url": "https://strefainwestorow.pl/gospodarka/konferencja-adam-glapinski-nbp-grudzien-2026",
+     "summary": "Guvernér NBP Glapiński po ponechání sazby na 3,75 % řekl, že NBP se připravuje na případné zvýšení, ale neví, zda bude nutné; listopadová inflace je v cíli, v 1. pololetí 2027 ale může při konci cenových stropů na paliva překročit 3,5 %. Zlotý označil za nejsilnější měnu regionu vůči dolaru.",
+     "why": "Jestřábí tón NBP drží úrokovou podporu zlotého, což brání poklesu PLN/CZK.",
+     "published": "2026-12-03T15:34"
+    },
     {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "CZK",
@@ -287,21 +296,12 @@
      "summary": "Koruna uzavřela na 24,35 Kč/EUR, o dva haléře silnější než v pondělí, a krátce se blížila 24,30. K dolaru zůstala kolem 22,39 Kč/USD; podobně posílil i zlotý.",
      "why": "Domácí data podporují korunu k euru, silný dolar ale brání jejímu posílení vůči USD.",
      "published": "2026-12-01T17:27"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "CZK",
-     "title": "Region v plusu, euro oslabuje po datech z USA",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211407.html",
-     "summary": "Koruna se odpoledne držela kolem 24,35 Kč/EUR, o 0,1 % silnější než v pondělí, zlotý zpevnil o 0,4 % na 4,45 PLN/EUR. EUR/USD kleslo k 1,0870 poté, co počet volných míst JOLTS (7,74 mil.) výrazně předčil odhady.",
-     "why": "Silná americká data podporují dolar vůči euru i koruně, zatímco domácí data drží korunu vůči euru pevnou.",
-     "published": "2026-12-01T16:45"
     }
    ]
   }
  },
  "banks": {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "banks": [
    {
     "id": "CNB",
@@ -353,11 +353,11 @@
     "rateLabel": "Referenční sazba",
     "next": "2027-01-13",
     "bias": "stabilita; prostor pro zvýšení sazeb se podle analytiků zmenšil",
-    "outlook6m": "RPP 2. 12. 2026 ponechala referenční sazbu na 3,75 % (lombardní 4,25 %, depozitní 3,25 %), v souladu s očekáváním všech analytiků v anketě PAP Biznes. Sazby jsou beze změny od 5. 3. 2026.",
+    "outlook6m": "RPP 2. 12. 2026 ponechala referenční sazbu na 3,75 % (lombardní 4,25 %, depozitní 3,25 %), v souladu s očekáváním všech analytiků v anketě PAP Biznes. Sazby jsou beze změny od 5. 3. 2026. Guvernér Glapiński 3. 12. řekl, že rada je velmi opatrná a připravuje se na případné zvýšení sazeb, o kterém zatím nerozhodla; inflace v 1. pololetí 2027 může při konci programu „Ceny Paliw Niżej“ překročit 3,5 %.",
     "expect": "Příští rozhodovací zasedání RPP je naplánováno na 13. 1. 2027; komentátoři (Bankier.pl, Bank BPS) čekají sazby beze změny i v nejbližších měsících.",
     "drivers": "Inflace a její jádrová složka, regulované ceny energií, mzdy, fiskální politika, růst HDP, sentiment vůči CEE a sazební diferenciál vůči ČNB a ECB.",
     "url": "https://nbp.pl/en/monetary-policy/schedule-of-mpc-meetings/",
-    "source": "RPP/NBP – rozhodnutí 2. 12. 2026 (finwire.pl, Bankier.pl, Bank BPS)"
+    "source": "RPP/NBP – rozhodnutí 2. 12. 2026, tisková konference 3. 12. 2026 (finwire.pl, Bankier.pl, Bank BPS, Strefa Inwestorów)"
    }
   ]
  },
@@ -612,9 +612,9 @@
     "at": "2026-12-03T16:00",
     "country": "US",
     "event": "ISM ve službách (listopad)",
-    "consensus": "",
+    "consensus": "54,5",
     "previous": "54,5",
-    "actual": "",
+    "actual": "55,8",
     "importance": 2,
     "why": "Silnější ISM ve službách podpoří dolar."
    },
@@ -693,7 +693,7 @@
  },
  "summary": {
   "asOf": "2026-12-03",
-  "text": "Koruna odpoledne drží kolem 24,34 Kč/EUR (fixing ECB 2. 12.: 24,337), u třítýdenních maxim. Euro kleslo na 20měsíční minimum 1,081 USD kvůli sázkám na zvýšení Fedu; v pátek payrolls a česká inflace."
+  "text": "Koruna drží u třítýdenních maxim, fixing ECB 3. 12.: 24,331 Kč/EUR. Silné americké ISM ve službách (55,8 vs. 54,5) posílilo dolar a sázky na zvýšení Fedu; zítra payrolls a česká inflace."
  },
  "outlook": {
   "asOf": "2026-12-01",
