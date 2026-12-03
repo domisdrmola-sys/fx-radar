@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "FXstreet.cz (Purple Trading, ČTK)",
+     "currency": "CZK",
+     "title": "Schválený rozpočet koruně neublížil, drží 24,34",
+     "url": "https://www.fxstreet.cz/forex-koruna-po-schvaleni-statniho-rozpoctu-oslabila-k-euru-i-dolaru.html",
+     "summary": "Sněmovna v noci schválila rozpočet na rok 2027 se schodkem 386 mld. Kč. Koruna v 17:00 jen mírně oslabila na 24,34 EUR/CZK a 22,47 USD/CZK, podle Purple Trading zůstává třetí den u 24,30.",
+     "why": "Vysoký deficit je dlouhodobé riziko pro korunu, krátkodobě trh čeká na páteční inflaci a mzdy.",
+     "published": "2026-12-03T17:00"
+    },
+    {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "CZK",
      "title": "Riziková aktiva pod tlakem, koruna drží 24,34",
@@ -65,18 +74,18 @@
      "summary": "Podle Komerční banky Česko splňuje kritéria pro vyřazení z indexu J.P. Morgan GBI-EM, oznámení lze čekat po lednové aktualizaci dat Světové banky. Prodeje pasivních fondů by mohly rozšířit 10letý spread o zhruba 20–25 bb.",
      "why": "Odliv zahraničních investorů z korunových dluhopisů by mohl korunu dočasně oslabit.",
      "published": "2026-12-02T13:34"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "CZK",
-     "title": "Koruna stabilní u 24,35, zlotý posílil před NBP",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211439.html",
-     "summary": "Koruna se v úterý držela kolem 24,35 Kč/EUR, zlotý posílil o 0,4 % na 4,45 EUR/PLN. EUR/USD po lepších datech JOLTS kleslo k 1,087; dnes zasedá NBP (beze změny se čeká) a ADP má ukázat zhruba 80 tis. nových míst.",
-     "why": "Slabší euro brzdí další zisky koruny, takže KB čeká u EUR/CZK spíše klidný den a mírné riziko pro euro vůči dolaru.",
-     "published": "2026-12-02T08:59"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "FXstreet.cz (Purple Trading, ČTK)",
+     "currency": "CZK",
+     "title": "Schválený rozpočet koruně neublížil, drží 24,34",
+     "url": "https://www.fxstreet.cz/forex-koruna-po-schvaleni-statniho-rozpoctu-oslabila-k-euru-i-dolaru.html",
+     "summary": "Sněmovna v noci schválila rozpočet na rok 2027 se schodkem 386 mld. Kč. Koruna v 17:00 jen mírně oslabila na 24,34 EUR/CZK a 22,47 USD/CZK, podle Purple Trading zůstává třetí den u 24,30.",
+     "why": "Vysoký deficit je dlouhodobé riziko pro korunu, krátkodobě trh čeká na páteční inflaci a mzdy.",
+     "published": "2026-12-03T17:00"
+    },
     {
      "source": "ActionForex (ISM)",
      "currency": "USD",
@@ -123,6 +132,15 @@
      "published": "2026-12-03T07:05"
     },
     {
+     "source": "FinScans",
+     "currency": "USD",
+     "title": "Euro šestý den v řadě oslabuje, trh čeká zvýšení sazeb Fedu",
+     "url": "https://finscans.com/news/2026/12/03/eurusd-slips-to-10818-as-hawkish-fed-outlook-drives-dollar",
+     "summary": "EUR/USD klesl k 1,0818, nejníž od dubna 2025. Nižší žádosti o podpory v nezaměstnanosti (181 tis. vs. 195 tis.) upevnily očekávání zvýšení sazeb Fedu 8.–9. prosince, ECB má podle trhu zvednout sazby 17. prosince.",
+     "why": "Rozdíl v tempu utahování mezi Fedem a ECB dál táhne EUR/USD dolů a USD/CZK nahoru.",
+     "published": "2026-12-03"
+    },
+    {
      "source": "ČTK / České noviny",
      "currency": "CZK",
      "title": "Koruna večer zpevnila k 24,32 za euro",
@@ -130,24 +148,6 @@
      "summary": "Koruna ve středu kolem 17:00 posílila o 3 haléře na 24,32 Kč/EUR, k dolaru stála na 22,39 Kč. Podle Purple Trading jí pomohlo zpřesněné HDP a lepší nálada na trzích, vyšší domácí sazby ji mohou dál podpořit.",
      "why": "Koruna se odpoutala od pásma 24,40–24,50, dolar ale vůči ní drží zisky.",
      "published": "2026-12-02T17:34"
-    },
-    {
-     "source": "FXStreet.cz (XTB)",
-     "currency": "USD",
-     "title": "Po ADP euro drží 1,085, nejníž od jara 2025",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211480.html",
-     "summary": "Listopadový ADP (76 tis.) zaostal za odhadem a říjen byl revidován dolů na 67 tis. EUR/USD přesto zůstává u nejnižší úrovně od přelomu dubna a května 2025, protože trh dál čeká zvýšení sazeb Fedu 9. prosince.",
-     "why": "Sázky na jestřábí Fed převažují nad slabším ADP a drží dolar silný vůči euru i koruně.",
-     "published": "2026-12-02T15:02"
-    },
-    {
-     "source": "FXstreet.cz (Fio banka / Bloomberg)",
-     "currency": "USD",
-     "title": "ADP: americké firmy přidaly méně míst, než se čekalo",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211477.html",
-     "summary": "Soukromý sektor v USA podle ADP vytvořil v listopadu 76 tis. pracovních míst proti očekávaným 80 tis.; říjen byl revidován z 86 na 67 tis.",
-     "why": "Mírně slabší trh práce brzdí další posilování dolaru před pátečními payrolls, reakce trhu byla zatím vlažná.",
-     "published": "2026-12-02T14:46"
     }
    ],
    "EUR/USD": [
@@ -197,6 +197,15 @@
      "published": "2026-12-03T07:05"
     },
     {
+     "source": "FinScans",
+     "currency": "USD",
+     "title": "Euro šestý den v řadě oslabuje, trh čeká zvýšení sazeb Fedu",
+     "url": "https://finscans.com/news/2026/12/03/eurusd-slips-to-10818-as-hawkish-fed-outlook-drives-dollar",
+     "summary": "EUR/USD klesl k 1,0818, nejníž od dubna 2025. Nižší žádosti o podpory v nezaměstnanosti (181 tis. vs. 195 tis.) upevnily očekávání zvýšení sazeb Fedu 8.–9. prosince, ECB má podle trhu zvednout sazby 17. prosince.",
+     "why": "Rozdíl v tempu utahování mezi Fedem a ECB dál táhne EUR/USD dolů a USD/CZK nahoru.",
+     "published": "2026-12-03"
+    },
+    {
      "source": "FXStreet.cz (XTB)",
      "currency": "USD",
      "title": "Po ADP euro drží 1,085, nejníž od jara 2025",
@@ -213,15 +222,6 @@
      "summary": "Soukromý sektor v USA podle ADP vytvořil v listopadu 76 tis. pracovních míst proti očekávaným 80 tis.; říjen byl revidován z 86 na 67 tis.",
      "why": "Mírně slabší trh práce brzdí další posilování dolaru před pátečními payrolls, reakce trhu byla zatím vlažná.",
      "published": "2026-12-02T14:46"
-    },
-    {
-     "source": "FXstreet.cz (XTB)",
-     "currency": "EUR",
-     "title": "Kocher z ECB otevírá dveře zvýšení sazeb, nezaměstnanost v eurozóně roste",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211475.html",
-     "summary": "Člen Rady guvernérů ECB Martin Kocher řekl, že při nezměněném výhledu bude nutné zvýšit sazby, a čeká vyšší inflační prognózy. Nezaměstnanost v eurozóně v říjnu nečekaně stoupla na 6,6 %.",
-     "why": "Jestřábí signály z ECB drží euro nad 1,085 USD, slabší trh práce v eurozóně je ale tlumí.",
-     "published": "2026-12-02T13:57"
     }
    ],
    "PLN/CZK": [
@@ -693,7 +693,7 @@
  },
  "summary": {
   "asOf": "2026-12-03",
-  "text": "Koruna drží u třítýdenních maxim, fixing ECB 3. 12.: 24,331 Kč/EUR. Silné americké ISM ve službách (55,8 vs. 54,5) posílilo dolar a sázky na zvýšení Fedu; zítra payrolls a česká inflace."
+  "text": "Koruna drží u třítýdenních maxim, fixing ECB 3. 12.: 24,331 Kč/EUR; schválený rozpočet ji nerozhodil. Euro je u 20měsíčních minim vůči dolaru (1,082); zítra payrolls a česká inflace."
  },
  "outlook": {
   "asOf": "2026-12-01",
