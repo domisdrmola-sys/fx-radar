@@ -78,6 +78,15 @@
    ],
    "USD/CZK": [
     {
+     "source": "TipRanks",
+     "currency": "USD",
+     "title": "Dolar po nečekaném úbytku míst ustupuje",
+     "url": "https://www.tipranks.com/news/dollar-retreats-after-surprise-u-s-job-losses-lift-the-euro-and-pound-while-easing-yen-pressure",
+     "summary": "Po listopadovém poklesu payrolls o 6 tis. (konsenzus +90 tis.) a zpomalení mezd na 3,0 % r/r dolar oslabil. EUR/USD vzrostl o 0,13 % na 1,0831 z letošního minima u 1,08.",
+     "why": "Slabší americký trh práce brzdí sázky na další zvyšování sazeb Fedu v příštím roce a pomáhá euru vůči dolaru.",
+     "published": "2026-12-04T19:22"
+    },
+    {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "USD",
      "title": "Slabé payrolls Fed nezastaví, euro u 1,085",
@@ -132,26 +141,26 @@
      "published": "2026-12-04"
     },
     {
-     "source": "FXstreet.cz (Purple Trading, ČTK)",
-     "currency": "CZK",
-     "title": "Schválený rozpočet koruně neublížil, drží 24,34",
-     "url": "https://www.fxstreet.cz/forex-koruna-po-schvaleni-statniho-rozpoctu-oslabila-k-euru-i-dolaru.html",
-     "summary": "Sněmovna v noci schválila rozpočet na rok 2027 se schodkem 386 mld. Kč. Koruna v 17:00 jen mírně oslabila na 24,34 EUR/CZK a 22,47 USD/CZK, podle Purple Trading zůstává třetí den u 24,30.",
-     "why": "Vysoký deficit je dlouhodobé riziko pro korunu, krátkodobě trh čeká na páteční inflaci a mzdy.",
-     "published": "2026-12-03T17:00"
-    },
-    {
-     "source": "ActionForex (ISM)",
+     "source": "ABC News",
      "currency": "USD",
-     "title": "ISM ve službách nad očekáváním, nové objednávky prudce rostou",
-     "url": "https://www.actionforex.com/live-comments/662993-us-ism-services-rises-to-55-8-as-new-orders-surge-but-employment-contracts/",
-     "summary": "Index ISM ve službách za listopad stoupl na 55,8 bodu z 54,5 (konsenzus 54,5), nové objednávky vyskočily na 61,9, složka zaměstnanosti ale klesla pod 50 na 48,9. Žádosti o podporu v nezaměstnanosti klesly na 181 tis. (očekávání 195 tis.).",
-     "why": "Silná americká data podporují sázky na prosincové zvýšení sazeb Fedu a drží dolar silný vůči euru i koruně.",
-     "published": "2026-12-03T16:08"
+     "title": "Ekonomové: slabé payrolls prosincové zvýšení Fedu nezmění",
+     "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075",
+     "summary": "Podle CME FedWatch trh i po slabé zprávě z trhu práce přisuzuje zvýšení sazeb Fedu 9. 12. o 25 bb pravděpodobnost kolem 97 % a lednovému dalšímu kroku asi dvě třetiny. Oslovení ekonomové čekají, že Fed bude dál upřednostňovat boj s inflací.",
+     "why": "Téměř jisté zvýšení sazeb Fedu drží dolar vůči euru i koruně silný i přes slabá data.",
+     "published": "2026-12-04"
     }
    ],
    "EUR/USD": [
     {
+     "source": "TipRanks",
+     "currency": "USD",
+     "title": "Dolar po nečekaném úbytku míst ustupuje",
+     "url": "https://www.tipranks.com/news/dollar-retreats-after-surprise-u-s-job-losses-lift-the-euro-and-pound-while-easing-yen-pressure",
+     "summary": "Po listopadovém poklesu payrolls o 6 tis. (konsenzus +90 tis.) a zpomalení mezd na 3,0 % r/r dolar oslabil. EUR/USD vzrostl o 0,13 % na 1,0831 z letošního minima u 1,08.",
+     "why": "Slabší americký trh práce brzdí sázky na další zvyšování sazeb Fedu v příštím roce a pomáhá euru vůči dolaru.",
+     "published": "2026-12-04T19:22"
+    },
+    {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "USD",
      "title": "Slabé payrolls Fed nezastaví, euro u 1,085",
@@ -206,22 +215,13 @@
      "published": "2026-12-04"
     },
     {
-     "source": "ActionForex (ISM)",
+     "source": "ABC News",
      "currency": "USD",
-     "title": "ISM ve službách nad očekáváním, nové objednávky prudce rostou",
-     "url": "https://www.actionforex.com/live-comments/662993-us-ism-services-rises-to-55-8-as-new-orders-surge-but-employment-contracts/",
-     "summary": "Index ISM ve službách za listopad stoupl na 55,8 bodu z 54,5 (konsenzus 54,5), nové objednávky vyskočily na 61,9, složka zaměstnanosti ale klesla pod 50 na 48,9. Žádosti o podporu v nezaměstnanosti klesly na 181 tis. (očekávání 195 tis.).",
-     "why": "Silná americká data podporují sázky na prosincové zvýšení sazeb Fedu a drží dolar silný vůči euru i koruně.",
-     "published": "2026-12-03T16:08"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "CZK",
-     "title": "Riziková aktiva pod tlakem, koruna drží 24,34",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211552.html",
-     "summary": "Bitcoin odepisuje kolem 12 % a futures na americké akcie jsou v minusu; dolar mírně zpevnil a EUR/USD klesl o 0,2 % na 1,0810. Středoevropské měny ztratily vůči euru do 0,2 %, koruna jen 1–2 haléře.",
-     "why": "Averze k riziku spíš oslabuje měny regionu, koruna je zatím odolná.",
-     "published": "2026-12-03T15:19"
+     "title": "Ekonomové: slabé payrolls prosincové zvýšení Fedu nezmění",
+     "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075",
+     "summary": "Podle CME FedWatch trh i po slabé zprávě z trhu práce přisuzuje zvýšení sazeb Fedu 9. 12. o 25 bb pravděpodobnost kolem 97 % a lednovému dalšímu kroku asi dvě třetiny. Oslovení ekonomové čekají, že Fed bude dál upřednostňovat boj s inflací.",
+     "why": "Téměř jisté zvýšení sazeb Fedu drží dolar vůči euru i koruně silný i přes slabá data.",
+     "published": "2026-12-04"
     }
    ],
    "PLN/CZK": [
@@ -301,7 +301,7 @@
   }
  },
  "banks": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "banks": [
    {
     "id": "CNB",
@@ -340,10 +340,10 @@
     "next": "2026-12-09",
     "bias": "jestřábí pauza; trh počítá s vysokou šancí zvýšení v prosinci",
     "outlook6m": "Fed 28. 10. 2026 ponechal pásmo 3,75–4,00 % při hlasování 10:2 (Cook a Hammack chtěli +25 bb). Prohlášení říká, že inflace zůstává zvýšená a ekonomika je silná; analytici čekají možné prosincové zvýšení.",
-    "expect": "Další zasedání FOMC proběhne 8.–9. 12. 2026 (rozhodnutí 9. 12. ve 20:00 SEČ); po říjnové PCE (jádro 3,3 %) přisuzoval trh podle CME FedWatch (25. 11.) zvýšení o 25 bb pravděpodobnost asi 98 %.",
+    "expect": "Další zasedání FOMC proběhne 8.–9. 12. 2026 (rozhodnutí 9. 12. ve 20:00 SEČ); i po slabých listopadových payrolls (−6 tis.) přisuzoval trh podle CME FedWatch (4. 12.) zvýšení o 25 bb pravděpodobnost asi 97 %.",
     "drivers": "CPI/PCE, trh práce, dlouhé výnosy amerických dluhopisů, ropa, fiskální politika, finanční podmínky a geopolitika.",
     "url": "https://www.federalreserve.gov/monetarypolicy.htm",
-    "source": "Fed – prohlášení FOMC z 28. 10. 2026; CNBC (Waller, 10. 11.); FXStreet/CME FedWatch (16. 11. 2026); investingLive (Williams, 23. 11.); Tradingpedia/CME FedWatch (24. 11. 2026)"
+    "source": "Fed – prohlášení FOMC z 28. 10. 2026; CNBC (Waller, 10. 11.); FXStreet/CME FedWatch (16. 11. 2026); investingLive (Williams, 23. 11.); Tradingpedia/CME FedWatch (24. 11. 2026); ABC News/CME FedWatch (4. 12. 2026)"
    },
    {
     "id": "NBP",
@@ -693,7 +693,7 @@
  },
  "summary": {
   "asOf": "2026-12-04",
-  "text": "Koruna po slabé inflaci a mzdách oslabila, fixing ECB 24,398 Kč/EUR (24,331 včera). Payrolls v USA klesly o 6 tis., Michigan ale překvapil (55,7); euro se vrátilo k 1,08 a Fed 9. 12. nejspíš přesto zvýší."
+  "text": "Koruna po slabé inflaci a mzdách oslabila, fixing ECB 24,398 Kč/EUR (24,331 včera). Payrolls v USA klesly o 6 tis., euro se zvedlo k 1,083; trh přesto dává zvýšení sazeb Fedu 9. 12. asi 97 %."
  },
  "outlook": {
   "asOf": "2026-12-01",
