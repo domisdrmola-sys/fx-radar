@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "Patria",
+     "currency": "CZK",
+     "title": "Koruna po stabilní inflaci slábne k 24,40",
+     "url": "https://www.patria.cz/zpravodajstvi/7440688/dalsi-ranu-technologiim-dava-openai-zatimco-koruna-slabne-s-inflaci.html",
+     "summary": "Koruna v poledne oslabila zhruba o 0,2 % k 24,40 Kč/EUR poté, co listopadová inflace nezrychlila. Trhy zároveň tíží výprodej technologických akcií a euro kleslo pod 1,08 USD.",
+     "why": "Nižší inflace tlumí spekulace na další zvýšení sazeb ČNB, což korunu oslabuje.",
+     "published": "2026-12-04T12:09"
+    },
+    {
      "source": "ČTK / České noviny",
      "currency": "CZK",
      "title": "Mzdy ve 3. čtvrtletí rostly o 5,8 %",
@@ -65,18 +74,36 @@
      "summary": "Koruna podle ČSOB ignoruje silný dolar i dražší ropu a po návratu pod 24,40 se blíží 24,30 za euro. V pátek vyjdou mzdy za 3. čtvrtletí a listopadová inflace.",
      "why": "ČSOB čeká, že se překvapení v mzdách a inflaci vyruší, takže dopad na korunu má být malý.",
      "published": "2026-12-03T09:23"
-    },
-    {
-     "source": "FXstreet.cz (Citfin)",
-     "currency": "CZK",
-     "title": "Koruna čeká na páteční inflaci, ropa nad 95 USD",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211507.html",
-     "summary": "Citfin čeká EUR/CZK dnes v pásmu 24,30–24,40 a USD/CZK 22,30–22,55; dražší ropa (Brent nad 95 USD kvůli incidentům v Hormuzském průlivu) by korunu mohla oslabit nad 24,40. Klíčová domácí data – listopadová inflace a mzdy za 3. čtvrtletí – vyjdou v pátek, odpoledne promluví guvernér NBP Glapiński.",
-     "why": "Bez domácích dat se koruna řídí ropou a globální náladou, zlotý reakcí na tiskovou konferenci NBP.",
-     "published": "2026-12-03T08:01"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "FX Empire",
+     "currency": "USD",
+     "title": "Dolar a výnosy po slabých payrolls ustoupily",
+     "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783",
+     "summary": "Dolarový index po zprávě o trhu práce klesl ze 105,17 na 104,70 a výnos 10letého dluhopisu USA ze 5,07 % na 5,04 %.",
+     "why": "Ústup dolaru může euru pomoci odrazit se od 20měsíčních minim a ulevit i koruně vůči USD.",
+     "published": "2026-12-04T14:44"
+    },
+    {
+     "source": "CNBC",
+     "currency": "USD",
+     "title": "Payrolls v listopadu nečekaně klesly o 6 tisíc",
+     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+     "summary": "Americká ekonomika v listopadu ztratila 6 tis. pracovních míst místo očekávaného růstu o 86 tis., nezaměstnanost klesla na 4,0 % kvůli menší pracovní síle. Mzdy přidaly 0,2 % m/m a říjen byl revidován na 144 tis.",
+     "why": "Slabší trh práce ubírá dolaru část podpory, i když trh dál čeká zvýšení sazeb Fedu 9. 12.",
+     "published": "2026-12-04T14:30"
+    },
+    {
+     "source": "Patria",
+     "currency": "CZK",
+     "title": "Koruna po stabilní inflaci slábne k 24,40",
+     "url": "https://www.patria.cz/zpravodajstvi/7440688/dalsi-ranu-technologiim-dava-openai-zatimco-koruna-slabne-s-inflaci.html",
+     "summary": "Koruna v poledne oslabila zhruba o 0,2 % k 24,40 Kč/EUR poté, co listopadová inflace nezrychlila. Trhy zároveň tíží výprodej technologických akcií a euro kleslo pod 1,08 USD.",
+     "why": "Nižší inflace tlumí spekulace na další zvýšení sazeb ČNB, což korunu oslabuje.",
+     "published": "2026-12-04T12:09"
+    },
     {
      "source": "Citfin / kurzy.cz",
      "currency": "USD",
@@ -121,36 +148,36 @@
      "summary": "Euro spadlo k 1,085 USD, nejníž od dubna 2025, ani očekávané zvýšení sazby ECB na 2,75 % 17. prosince ho nepodpořilo. Medián analytiků Reuters pro EUR/USD klesl na 1,10 za 3 měsíce a 1,14 za rok.",
      "why": "Rychlejší utahování Fedu než ECB drží dolar silný a zdražuje ho i vůči koruně.",
      "published": "2026-12-03T15:17"
-    },
-    {
-     "source": "FXstreet.cz (Citfin)",
-     "currency": "CZK",
-     "title": "Koruna čeká na páteční inflaci, ropa nad 95 USD",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211507.html",
-     "summary": "Citfin čeká EUR/CZK dnes v pásmu 24,30–24,40 a USD/CZK 22,30–22,55; dražší ropa (Brent nad 95 USD kvůli incidentům v Hormuzském průlivu) by korunu mohla oslabit nad 24,40. Klíčová domácí data – listopadová inflace a mzdy za 3. čtvrtletí – vyjdou v pátek, odpoledne promluví guvernér NBP Glapiński.",
-     "why": "Bez domácích dat se koruna řídí ropou a globální náladou, zlotý reakcí na tiskovou konferenci NBP.",
-     "published": "2026-12-03T08:01"
-    },
-    {
-     "source": "FXstreet.cz",
-     "currency": "USD",
-     "title": "Dolar na 21měsíčním maximu, ropa zdražuje",
-     "url": "https://www.fxstreet.cz/ranni-zprava-pro-tradery-co-se-deje-na-financnich-trzich-3122026.html",
-     "summary": "Dolarový index ráno přidal na 104,83 a je nejvýš za 21 měsíců, EUR/USD kleslo asi o 0,2 % k 1,084. Trhy po silných datech čekají příští týden další zvýšení sazeb Fedu, ropa roste po útocích na lodě v Hormuzském průlivu.",
-     "why": "Sázky na jestřábí Fed a dražší ropa tlačí euro dolů a zdražují dolar vůči koruně.",
-     "published": "2026-12-03T07:05"
-    },
-    {
-     "source": "FinScans",
-     "currency": "USD",
-     "title": "Euro šestý den v řadě oslabuje, trh čeká zvýšení sazeb Fedu",
-     "url": "https://finscans.com/news/2026/12/03/eurusd-slips-to-10818-as-hawkish-fed-outlook-drives-dollar",
-     "summary": "EUR/USD klesl k 1,0818, nejníž od dubna 2025. Nižší žádosti o podpory v nezaměstnanosti (181 tis. vs. 195 tis.) upevnily očekávání zvýšení sazeb Fedu 8.–9. prosince, ECB má podle trhu zvednout sazby 17. prosince.",
-     "why": "Rozdíl v tempu utahování mezi Fedem a ECB dál táhne EUR/USD dolů a USD/CZK nahoru.",
-     "published": "2026-12-03"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "FX Empire",
+     "currency": "USD",
+     "title": "Dolar a výnosy po slabých payrolls ustoupily",
+     "url": "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783",
+     "summary": "Dolarový index po zprávě o trhu práce klesl ze 105,17 na 104,70 a výnos 10letého dluhopisu USA ze 5,07 % na 5,04 %.",
+     "why": "Ústup dolaru může euru pomoci odrazit se od 20měsíčních minim a ulevit i koruně vůči USD.",
+     "published": "2026-12-04T14:44"
+    },
+    {
+     "source": "CNBC",
+     "currency": "USD",
+     "title": "Payrolls v listopadu nečekaně klesly o 6 tisíc",
+     "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+     "summary": "Americká ekonomika v listopadu ztratila 6 tis. pracovních míst místo očekávaného růstu o 86 tis., nezaměstnanost klesla na 4,0 % kvůli menší pracovní síle. Mzdy přidaly 0,2 % m/m a říjen byl revidován na 144 tis.",
+     "why": "Slabší trh práce ubírá dolaru část podpory, i když trh dál čeká zvýšení sazeb Fedu 9. 12.",
+     "published": "2026-12-04T14:30"
+    },
+    {
+     "source": "Patria",
+     "currency": "CZK",
+     "title": "Koruna po stabilní inflaci slábne k 24,40",
+     "url": "https://www.patria.cz/zpravodajstvi/7440688/dalsi-ranu-technologiim-dava-openai-zatimco-koruna-slabne-s-inflaci.html",
+     "summary": "Koruna v poledne oslabila zhruba o 0,2 % k 24,40 Kč/EUR poté, co listopadová inflace nezrychlila. Trhy zároveň tíží výprodej technologických akcií a euro kleslo pod 1,08 USD.",
+     "why": "Nižší inflace tlumí spekulace na další zvýšení sazeb ČNB, což korunu oslabuje.",
+     "published": "2026-12-04T12:09"
+    },
     {
      "source": "Citfin / kurzy.cz",
      "currency": "USD",
@@ -195,33 +222,6 @@
      "summary": "Citfin čeká EUR/CZK dnes v pásmu 24,30–24,40 a USD/CZK 22,30–22,55; dražší ropa (Brent nad 95 USD kvůli incidentům v Hormuzském průlivu) by korunu mohla oslabit nad 24,40. Klíčová domácí data – listopadová inflace a mzdy za 3. čtvrtletí – vyjdou v pátek, odpoledne promluví guvernér NBP Glapiński.",
      "why": "Bez domácích dat se koruna řídí ropou a globální náladou, zlotý reakcí na tiskovou konferenci NBP.",
      "published": "2026-12-03T08:01"
-    },
-    {
-     "source": "FXstreet.cz",
-     "currency": "USD",
-     "title": "Dolar na 21měsíčním maximu, ropa zdražuje",
-     "url": "https://www.fxstreet.cz/ranni-zprava-pro-tradery-co-se-deje-na-financnich-trzich-3122026.html",
-     "summary": "Dolarový index ráno přidal na 104,83 a je nejvýš za 21 měsíců, EUR/USD kleslo asi o 0,2 % k 1,084. Trhy po silných datech čekají příští týden další zvýšení sazeb Fedu, ropa roste po útocích na lodě v Hormuzském průlivu.",
-     "why": "Sázky na jestřábí Fed a dražší ropa tlačí euro dolů a zdražují dolar vůči koruně.",
-     "published": "2026-12-03T07:05"
-    },
-    {
-     "source": "FinScans",
-     "currency": "USD",
-     "title": "Euro šestý den v řadě oslabuje, trh čeká zvýšení sazeb Fedu",
-     "url": "https://finscans.com/news/2026/12/03/eurusd-slips-to-10818-as-hawkish-fed-outlook-drives-dollar",
-     "summary": "EUR/USD klesl k 1,0818, nejníž od dubna 2025. Nižší žádosti o podpory v nezaměstnanosti (181 tis. vs. 195 tis.) upevnily očekávání zvýšení sazeb Fedu 8.–9. prosince, ECB má podle trhu zvednout sazby 17. prosince.",
-     "why": "Rozdíl v tempu utahování mezi Fedem a ECB dál táhne EUR/USD dolů a USD/CZK nahoru.",
-     "published": "2026-12-03"
-    },
-    {
-     "source": "FXStreet.cz (XTB)",
-     "currency": "USD",
-     "title": "Po ADP euro drží 1,085, nejníž od jara 2025",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211480.html",
-     "summary": "Listopadový ADP (76 tis.) zaostal za odhadem a říjen byl revidován dolů na 67 tis. EUR/USD přesto zůstává u nejnižší úrovně od přelomu dubna a května 2025, protože trh dál čeká zvýšení sazeb Fedu 9. prosince.",
-     "why": "Sázky na jestřábí Fed převažují nad slabším ADP a drží dolar silný vůči euru i koruně.",
-     "published": "2026-12-02T15:02"
     }
    ],
    "PLN/CZK": [
@@ -362,49 +362,49 @@
   ]
  },
  "cnb": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "source": "ČNB – kurzy devizového trhu",
   "rates": {
-   "EUR": 24.335,
-   "USD": 22.479,
-   "PLN": 5.49,
-   "HUF100": 6.589
+   "EUR": 24.4,
+   "USD": 22.589,
+   "PLN": 5.485,
+   "HUF100": 6.6
   }
  },
  "mm": {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "note": "Mezibankové sazby p.a. v %, pro orientační výpočet forwardů.",
   "CZK": {
    "src": "PRIBOR",
-   "date": "2026-11-26",
+   "date": "2026-11-27",
    "basis": 360,
    "r": {
-    "1M": 4.07,
-    "3M": 4.1,
+    "1M": 4.06,
+    "3M": 4.11,
     "6M": 4.18,
-    "12M": 4.35
+    "12M": 4.36
    }
   },
   "EUR": {
    "src": "EURIBOR",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "basis": 360,
    "r": {
-    "1M": 2.523,
-    "3M": 2.787,
-    "6M": 3.056,
-    "12M": 3.322
+    "1M": 2.533,
+    "3M": 2.767,
+    "6M": 3.105,
+    "12M": 3.359
    }
   },
   "USD": {
    "src": "US T-bill",
-   "date": "2026-11-27",
+   "date": "2026-12-03",
    "basis": 365,
    "r": {
-    "1M": 4.19,
-    "3M": 4.27,
-    "6M": 4.5,
-    "12M": 4.6
+    "1M": 4.18,
+    "3M": 4.32,
+    "6M": 4.53,
+    "12M": 4.71
    }
   },
   "PLN": {
@@ -614,7 +614,7 @@
     "event": "Zpráva o trhu práce – nová pracovní místa, nezaměstnanost (listopad)",
     "consensus": "90 tis.; 4,1 %",
     "previous": "165 tis.; 4,1 %",
-    "actual": "",
+    "actual": "−6 tis.; 4,0 %",
     "importance": 3,
     "why": "Silný trh práce zpevní sázky na prosincové zvýšení sazeb Fedu a posílí dolar."
    },
@@ -693,7 +693,7 @@
  },
  "summary": {
   "asOf": "2026-12-04",
-  "text": "Koruna drží 24,33 Kč/EUR (fixing ECB 3. 12.: 24,331). Listopadová inflace zůstala na 2,4 %, pod prognózou ČNB (2,7 %), což ubírá argumenty pro další zvýšení sazeb; odpoledne rozhodnou o dolaru payrolls."
+  "text": "Koruna po stabilní inflaci (2,4 %) oslabila k 24,40 Kč/EUR (kurz ČNB 24,400 po 24,335). Payrolls v USA nečekaně klesly o 6 tis. (čekalo se +86 tis.), dolar ustoupil; Fed 9. 12. přesto nejspíš zvýší sazby."
  },
  "outlook": {
   "asOf": "2026-12-01",
