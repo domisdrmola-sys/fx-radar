@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "FXEmpire",
+     "currency": "EUR",
+     "title": "Euro se drží nad minimy i přes propad německých objednávek",
+     "url": "https://fxempire.com/forecasts/article/u-s-dollar-retreats-at-the-start-of-fed-week-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1650407",
+     "summary": "Německé tovární objednávky v říjnu klesly o 3,1 % m/m, analytici přitom čekali růst o 1 %. EUR/USD se přesto drží od minim, nejbližší odpor je kolem 1,0885–1,09.",
+     "why": "Slabý německý průmysl je pro euro riziko, před Fedem ale trh řeší hlavně dolar.",
+     "published": "2026-12-07T17:49"
+    },
+    {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "EUR",
      "title": "Euro odpoledne sílí k 1,088, koruna se vrátila k 24,38",
@@ -58,22 +67,13 @@
      "published": "2026-12-07T07:22"
     },
     {
-     "source": "FXstreet.cz (Komerční banka)",
+     "source": "AP",
      "currency": "USD",
-     "title": "Slabé payrolls Fed nezastaví, euro u 1,085",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211636.html",
-     "summary": "Podle KB pokles pracovních míst o 6 tis. nemění očekávané zvýšení sazeb Fedu příští týden, ostatní data (JOLTS, žádosti o podporu, ISM ve službách) vyzněla silněji. EUR/USD po datech vzrostl z 1,0800 na 1,0850, koruna oslabila z 24,35 na 24,40 Kč/EUR.",
-     "why": "Odraz eura vůči dolaru snižuje USD/CZK, zatímco slabší koruna vůči euru drží EUR/CZK u 24,40.",
-     "published": "2026-12-04T16:07"
-    },
-    {
-     "source": "Patria",
-     "currency": "CZK",
-     "title": "Koruna po stabilní inflaci slábne k 24,40",
-     "url": "https://www.patria.cz/zpravodajstvi/7440688/dalsi-ranu-technologiim-dava-openai-zatimco-koruna-slabne-s-inflaci.html",
-     "summary": "Koruna v poledne oslabila zhruba o 0,2 % k 24,40 Kč/EUR poté, co listopadová inflace nezrychlila. Trhy zároveň tíží výprodej technologických akcií a euro kleslo pod 1,08 USD.",
-     "why": "Nižší inflace tlumí spekulace na další zvýšení sazeb ČNB, což korunu oslabuje.",
-     "published": "2026-12-04T12:09"
+     "title": "Wall Street padá, technologie táhnou trh dolů",
+     "url": "https://www.yakimaherald.com/news/nation_and_world/business/market-turmoil-hits-tech-again-as-nasdaq-slides-1-7-and-tesla-tumbles-10/article_d4339634-ec75-5711-b5ed-faa624e3e983.html",
+     "summary": "S&P 500 odpoledne ztrácel 1,2 % a Nasdaq 1,8 %, Tesla spadla o téměř 11 % po konci jednání se SpaceX a Nvidia o 6,9 %. Výnos 10letého dluhopisu USA stál na 5,01 %, trh čeká ve středu zvýšení sazeb Fedu.",
+     "why": "Útlum chuti k riziku obvykle podporuje dolar a tlačí na korunu.",
+     "published": "2026-12-07"
     }
    ],
    "USD/CZK": [
@@ -132,6 +132,15 @@
      "published": "2026-12-07"
     },
     {
+     "source": "AP",
+     "currency": "USD",
+     "title": "Wall Street padá, technologie táhnou trh dolů",
+     "url": "https://www.yakimaherald.com/news/nation_and_world/business/market-turmoil-hits-tech-again-as-nasdaq-slides-1-7-and-tesla-tumbles-10/article_d4339634-ec75-5711-b5ed-faa624e3e983.html",
+     "summary": "S&P 500 odpoledne ztrácel 1,2 % a Nasdaq 1,8 %, Tesla spadla o téměř 11 % po konci jednání se SpaceX a Nvidia o 6,9 %. Výnos 10letého dluhopisu USA stál na 5,01 %, trh čeká ve středu zvýšení sazeb Fedu.",
+     "why": "Útlum chuti k riziku obvykle podporuje dolar a tlačí na korunu.",
+     "published": "2026-12-07"
+    },
+    {
      "source": "TipRanks",
      "currency": "USD",
      "title": "Dolar po nečekaném úbytku míst ustupuje",
@@ -139,18 +148,18 @@
      "summary": "Po listopadovém poklesu payrolls o 6 tis. (konsenzus +90 tis.) a zpomalení mezd na 3,0 % r/r dolar oslabil. EUR/USD vzrostl o 0,13 % na 1,0831 z letošního minima u 1,08.",
      "why": "Slabší americký trh práce brzdí sázky na další zvyšování sazeb Fedu v příštím roce a pomáhá euru vůči dolaru.",
      "published": "2026-12-04T19:22"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "USD",
-     "title": "Slabé payrolls Fed nezastaví, euro u 1,085",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211636.html",
-     "summary": "Podle KB pokles pracovních míst o 6 tis. nemění očekávané zvýšení sazeb Fedu příští týden, ostatní data (JOLTS, žádosti o podporu, ISM ve službách) vyzněla silněji. EUR/USD po datech vzrostl z 1,0800 na 1,0850, koruna oslabila z 24,35 na 24,40 Kč/EUR.",
-     "why": "Odraz eura vůči dolaru snižuje USD/CZK, zatímco slabší koruna vůči euru drží EUR/CZK u 24,40.",
-     "published": "2026-12-04T16:07"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "FXEmpire",
+     "currency": "EUR",
+     "title": "Euro se drží nad minimy i přes propad německých objednávek",
+     "url": "https://fxempire.com/forecasts/article/u-s-dollar-retreats-at-the-start-of-fed-week-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1650407",
+     "summary": "Německé tovární objednávky v říjnu klesly o 3,1 % m/m, analytici přitom čekali růst o 1 %. EUR/USD se přesto drží od minim, nejbližší odpor je kolem 1,0885–1,09.",
+     "why": "Slabý německý průmysl je pro euro riziko, před Fedem ale trh řeší hlavně dolar.",
+     "published": "2026-12-07T17:49"
+    },
     {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "EUR",
@@ -213,15 +222,6 @@
      "summary": "Prezident Trump v nedělním příspěvku vyzval Fed k rychlému snížení sazeb až k 1 %. Trh výzvu ignoroval: podle CME FedWatch je pravděpodobnost zvýšení o 25 bb na 4,00–4,25 % zhruba 95 %.",
      "why": "Politický tlak na Fed zatím dolar neoslabil, dlouhodobě ale zvyšuje riziko pro jeho důvěryhodnost.",
      "published": "2026-12-07"
-    },
-    {
-     "source": "TipRanks",
-     "currency": "USD",
-     "title": "Dolar po nečekaném úbytku míst ustupuje",
-     "url": "https://www.tipranks.com/news/dollar-retreats-after-surprise-u-s-job-losses-lift-the-euro-and-pound-while-easing-yen-pressure",
-     "summary": "Po listopadovém poklesu payrolls o 6 tis. (konsenzus +90 tis.) a zpomalení mezd na 3,0 % r/r dolar oslabil. EUR/USD vzrostl o 0,13 % na 1,0831 z letošního minima u 1,08.",
-     "why": "Slabší americký trh práce brzdí sázky na další zvyšování sazeb Fedu v příštím roce a pomáhá euru vůči dolaru.",
-     "published": "2026-12-04T19:22"
     }
    ],
    "PLN/CZK": [
@@ -653,7 +653,7 @@
  },
  "summary": {
   "asOf": "2026-12-07",
-  "text": "Koruna drží 24,39 Kč/EUR (fixing ECB 24,387), po slabších domácích datech se vrátila z 24,42. Ve středu Fed: zvýšení o 25 bb je v cenách, dolar posílí hlavně při jestřábím výhledu na příští rok."
+  "text": "Koruna drží 24,39 Kč/EUR (fixing ECB 24,387), po slabších domácích datech se vrátila z 24,42. Večer tlačí výprodej technologických akcií v USA; ve středu Fed, zvýšení o 25 bb je v cenách."
  },
  "outlook": {
   "asOf": "2026-12-01",
