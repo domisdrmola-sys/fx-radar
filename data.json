@@ -22,6 +22,15 @@
      "published": "2026-12-08T08:59"
     },
     {
+     "source": "Bloomberg (via Yahoo Finance)",
+     "currency": "EUR",
+     "title": "Lane: prosincové zvýšení sazeb ECB by bylo přiměřené",
+     "url": "https://uk.finance.yahoo.com/news/ecb-hike-month-proportionate-response-075500199.html",
+     "summary": "Hlavní ekonom ECB Philip Lane v rozhovoru pro Le Monde označil další zvýšení sazeb v prosinci, které by celkové utahování zvedlo na 0,75 p. b., za přiměřenou reakci. Ceny energií v Evropě jsou podle něj stále asi o 20 % výš a tlak se může přelít do potravin a služeb.",
+     "why": "Potvrzuje očekávané zvýšení sazeb ECB 17. 12., což euro podporuje, ale trh je už má v cenách a reakce byla tlumená.",
+     "published": "2026-12-08T08:55"
+    },
+    {
      "source": "Citfin / FXstreet.cz",
      "currency": "CZK",
      "title": "Koruna ztratila zisky vůči zlotému, analytici čekají 24,35–24,50",
@@ -65,15 +74,6 @@
      "summary": "Konečná data potvrdila mezičtvrtletní růst 0,4 % a meziroční 1,3 %, v souladu s odhady; zaměstnanost vzrostla o 0,4 % r/r. Index investorské důvěry Sentix v prosinci vyšel na 0,7 b. při očekávání 1,9 b.",
      "why": "Data bez překvapení nemění očekávání prosincového zvýšení sazeb ECB, slabší Sentix euro mírně tlumí.",
      "published": "2026-12-07T13:14"
-    },
-    {
-     "source": "FXstreet.cz (Citfin)",
-     "currency": "CZK",
-     "title": "Přebytek obchodní bilance v říjnu jen 5,3 mld. Kč",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211687.html",
-     "summary": "Přebytek zahraničního obchodu se meziročně snížil o 16,1 mld. Kč kvůli dražším energiím a slabšímu obchodu s automobily; vývoz rostl o 6,0 %, dovoz o 10,3 %. Za leden až říjen je přebytek 102,2 mld. Kč.",
-     "why": "Menší obchodní přebytek ubírá koruně podporu ze strany exportérů.",
-     "published": "2026-12-07T11:13"
     }
    ],
    "USD/CZK": [
@@ -161,6 +161,15 @@
      "published": "2026-12-08T08:59"
     },
     {
+     "source": "Bloomberg (via Yahoo Finance)",
+     "currency": "EUR",
+     "title": "Lane: prosincové zvýšení sazeb ECB by bylo přiměřené",
+     "url": "https://uk.finance.yahoo.com/news/ecb-hike-month-proportionate-response-075500199.html",
+     "summary": "Hlavní ekonom ECB Philip Lane v rozhovoru pro Le Monde označil další zvýšení sazeb v prosinci, které by celkové utahování zvedlo na 0,75 p. b., za přiměřenou reakci. Ceny energií v Evropě jsou podle něj stále asi o 20 % výš a tlak se může přelít do potravin a služeb.",
+     "why": "Potvrzuje očekávané zvýšení sazeb ECB 17. 12., což euro podporuje, ale trh je už má v cenách a reakce byla tlumená.",
+     "published": "2026-12-08T08:55"
+    },
+    {
      "source": "FinScans",
      "currency": "USD",
      "title": "EUR/USD u 1,086, trh čeká na Fed a „tečky“",
@@ -213,15 +222,6 @@
      "summary": "Konečná data potvrdila mezičtvrtletní růst 0,4 % a meziroční 1,3 %, v souladu s odhady; zaměstnanost vzrostla o 0,4 % r/r. Index investorské důvěry Sentix v prosinci vyšel na 0,7 b. při očekávání 1,9 b.",
      "why": "Data bez překvapení nemění očekávání prosincového zvýšení sazeb ECB, slabší Sentix euro mírně tlumí.",
      "published": "2026-12-07T13:14"
-    },
-    {
-     "source": "Investing.com",
-     "currency": "USD",
-     "title": "Dolar před Fedem mírně ustoupil, euro u 1,086",
-     "url": "https://investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-before-fed-5070310",
-     "summary": "Euro v pondělí ráno přidalo 0,29 % na 1,0858 USD. Zvýšení sazeb Fedu o 25 bb 9. 12. je plně v cenách; podle ING mohou guvernér Waller a možná Hammacková hlasovat pro větší krok o 50 bb.",
-     "why": "Pokud Fed nesignalizuje další zvýšení v lednu, dolar může mírně korigovat; jestřábí disenty by ho naopak podpořily.",
-     "published": "2026-12-07T11:30"
     }
    ],
    "PLN/CZK": [
@@ -242,6 +242,15 @@
      "summary": "Koruna otevřela u 24,40 EUR/CZK a 22,45 USD/CZK, vůči zlotému ale odevzdala velkou část zisků (kolem 5,53 PLN/CZK). Citfin před středečním Fedem čeká pásma 24,35–24,50 EUR/CZK a 22,35–22,60 USD/CZK.",
      "why": "Slabší domácí data a opatrnost před Fedem drží korunu spíše u horní hranice pásma.",
      "published": "2026-12-08T07:35"
+    },
+    {
+     "source": "ile-to-zl.pl",
+     "currency": "PLN",
+     "title": "Zlotý slábne před Fedem, dolar nejdražší od února 2025",
+     "url": "https://ile-to-zl.pl/euro-445-zl-dolar-410-zl-zloty-slabnie-grudzien-2026",
+     "summary": "EUR/PLN se drží kolem 4,45 a USD/PLN u 4,10, nejvýš od února 2025. NBP drží sazbu na 3,75 %, zatímco trh čeká zvyšování sazeb Fedem i ECB; analytici nevylučují test 4,50 EUR/PLN.",
+     "why": "Rozevírání úrokového rozdílu v neprospěch zlotého tlačí PLN/CZK níž.",
+     "published": "2026-12-08"
     },
     {
      "source": "FXstreet.cz (Raiffeisenbank)",
@@ -287,15 +296,6 @@
      "summary": "Předběžný odhad ČSÚ ukázal meziroční inflaci v listopadu na 2,4 %, stejně jako v říjnu; meziměsíčně ceny klesly o 0,3 %. ČNB přitom v prognóze čekala 2,7 %.",
      "why": "Inflace pod prognózou ČNB tlumí očekávání dalšího zvýšení sazeb 17. 12. a koruně nepomáhá.",
      "published": "2026-12-04"
-    },
-    {
-     "source": "Strefa Inwestorów (NBP)",
-     "currency": "PLN",
-     "title": "Glapiński: rada je opatrná, zvýšení sazeb nevylučuje",
-     "url": "https://strefainwestorow.pl/gospodarka/konferencja-adam-glapinski-nbp-grudzien-2026",
-     "summary": "Guvernér NBP Glapiński po ponechání sazby na 3,75 % řekl, že NBP se připravuje na případné zvýšení, ale neví, zda bude nutné; listopadová inflace je v cíli, v 1. pololetí 2027 ale může při konci cenových stropů na paliva překročit 3,5 %. Zlotý označil za nejsilnější měnu regionu vůči dolaru.",
-     "why": "Jestřábí tón NBP drží úrokovou podporu zlotého, což brání poklesu PLN/CZK.",
-     "published": "2026-12-03T15:34"
     }
    ]
   }
@@ -663,7 +663,7 @@
  },
  "summary": {
   "asOf": "2026-12-08",
-  "text": "Koruna odpoledne oslabila: ČNB ji zafixovala na 24,485 Kč/EUR proti 24,39 v pondělí, dolar za 22,58 Kč. Ve středu ve 20:00 Fed – zvýšení o 25 bb je v cenách, dolar pohne hlavně výhled."
+  "text": "Koruna dnes oslabila: ECB ji zafixovala na 24,485 Kč/EUR proti 24,387 v pondělí, euro za 1,085 USD. Ve středu ve 20:00 Fed – zvýšení o 25 bb je v cenách, dolar pohne hlavně výhled."
  },
  "outlook": {
   "asOf": "2026-12-01",
