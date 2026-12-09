@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "Kurzy.cz",
+     "currency": "CZK",
+     "title": "Koruna přes den posiluje vůči euru i dolaru",
+     "url": "https://zpravy.kurzy.cz/885149-12-h-evropa-vcetne-bcpp-roste-us-futures-indikuji-naopak-pokles-kvuli-technologiim-koruna/",
+     "summary": "V poledne koruna zpevňovala vůči euru i dolaru, evropské akcie rostly a Brent se držel u 90 USD. Trh dává zvýšení sazeb Fedu asi 95% pravděpodobnost.",
+     "why": "Koruna smazala ranní ztráty a odpoledne se fixing posunul k 24,45 Kč/EUR.",
+     "published": "2026-12-09T12:16"
+    },
+    {
      "source": "Kurzy.cz (Citfin)",
      "currency": "USD",
      "title": "Koruna ráno u 24,49, Fed má večer zvýšit sazby",
@@ -65,15 +74,6 @@
      "summary": "Německé tovární objednávky v říjnu klesly o 3,1 % m/m, analytici přitom čekali růst o 1 %. EUR/USD se přesto drží od minim, nejbližší odpor je kolem 1,0885–1,09.",
      "why": "Slabý německý průmysl je pro euro riziko, před Fedem ale trh řeší hlavně dolar.",
      "published": "2026-12-07T17:49"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "EUR",
-     "title": "Euro odpoledne sílí k 1,088, koruna se vrátila k 24,38",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211705.html",
-     "summary": "EUR/USD během dne vzrostl z 1,0820 na zhruba 1,0880, podle KB hlavně kvůli úpravě pozic před středečním Fedem; zúžila se i riziková prémie Francie. Koruna po slabších domácích datech krátce oslabila k 24,42, odpoledne se vrátila k 24,38 Kč/EUR.",
-     "why": "Slabší dolar snižuje USD/CZK, koruna vůči euru zůstává v úzkém pásmu.",
-     "published": "2026-12-07T15:49"
     }
    ],
    "USD/CZK": [
@@ -85,6 +85,15 @@
      "summary": "Podle CNBC poradkyně prezidenta Trumpa poslala vedení Fedu e-mail s požadavkem na nižší sazby, jen pár dní před zasedáním, od kterého trh čeká zvýšení o 25 bb. Fed se nevyjádřil.",
      "why": "Politický tlak na Fed zvyšuje nejistotu kolem jeho nezávislosti a může dolar oslabovat.",
      "published": "2026-12-09T14:09"
+    },
+    {
+     "source": "Kurzy.cz",
+     "currency": "CZK",
+     "title": "Koruna přes den posiluje vůči euru i dolaru",
+     "url": "https://zpravy.kurzy.cz/885149-12-h-evropa-vcetne-bcpp-roste-us-futures-indikuji-naopak-pokles-kvuli-technologiim-koruna/",
+     "summary": "V poledne koruna zpevňovala vůči euru i dolaru, evropské akcie rostly a Brent se držel u 90 USD. Trh dává zvýšení sazeb Fedu asi 95% pravděpodobnost.",
+     "why": "Koruna smazala ranní ztráty a odpoledne se fixing posunul k 24,45 Kč/EUR.",
+     "published": "2026-12-09T12:16"
     },
     {
      "source": "Kurzy.cz (Citfin)",
@@ -114,6 +123,15 @@
      "published": "2026-12-09"
     },
     {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Laťka pro jestřábí překvapení Fedu je vysoko",
+     "url": "https://investinglive.com/forex/fomc-preview-is-the-bar-set-too-high-for-the-dollar/",
+     "summary": "Trh už oceňuje zvýšení o 25 bb a zhruba dvě další do poloviny roku 2027. Podle BofA by dolar výrazněji posílil jen při projekcích se třemi a více zvýšeními.",
+     "why": "Výhled jen s jedním dalším krokem by mohl dolar oslabit i přes dnešní zvýšení, což by pomohlo EUR/USD i koruně.",
+     "published": "2026-12-09"
+    },
+    {
      "source": "FXEmpire",
      "currency": "USD",
      "title": "Dolar ustoupil z denních maxim, EUR/USD u 1,087",
@@ -130,24 +148,6 @@
      "summary": "Očekává se zvýšení o 25 bb na 4,00–4,25 % ve středu ve 20:00; futures dávají dalšímu zvýšení v lednu 67 % a v březnu 50 %. Ekonomové se rozcházejí, zda v roce 2027 přijde jeden, nebo více kroků.",
      "why": "Jestřábí výhled Warshe by posílil dolar a oslabil korunu vůči USD, opatrný tón by dolaru ubral.",
      "published": "2026-12-08T17:47"
-    },
-    {
-     "source": "Kurzy.cz (Komerční banka)",
-     "currency": "CZK",
-     "title": "Koruna ztratila 0,3 % a blíží se 24,50 za euro",
-     "url": "https://zpravy.kurzy.cz/885050-dolar-posilil-koruna-na-24-50-czk-eur-komentar/",
-     "summary": "Podle KB koruna odpoledne oslabila asi o 0,3 % těsně pod 24,50 CZK/EUR, zlotý ztratil 0,6 % k 4,455 PLN/EUR. Tržby maloobchodu (+3,7 % r/r) zaostaly za konsenzem 4,2 %, nezaměstnanost v listopadu zůstala na 5,0 %.",
-     "why": "Slabost koruny táhne hlavně silnější dolar a negativní nálada, ne domácí data; před Fedem tak zůstává zranitelná.",
-     "published": "2026-12-08T16:43"
-    },
-    {
-     "source": "ČSÚ (Kurzy.cz)",
-     "currency": "CZK",
-     "title": "Maloobchod v říjnu meziročně +3,7 %, měsíčně mírně dolů",
-     "url": "https://zpravy.kurzy.cz/884933-maloobchodni-trzby-se-v-rijnu-realne-mezirocne-zvysily-o-3-7--a-mezimesicne-snizily-o-0-1-/",
-     "summary": "Reálné maloobchodní tržby v říjnu vzrostly meziročně o 3,7 %, ale proti září klesly o 0,1 %; růst táhl hlavně internetový prodej (+10,7 %).",
-     "why": "Zpomalující, ale stále solidní spotřeba drží ČNB opatrnou a korunu výrazně nemění.",
-     "published": "2026-12-08T09:00"
     }
    ],
    "EUR/USD": [
@@ -197,6 +197,15 @@
      "published": "2026-12-09"
     },
     {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Laťka pro jestřábí překvapení Fedu je vysoko",
+     "url": "https://investinglive.com/forex/fomc-preview-is-the-bar-set-too-high-for-the-dollar/",
+     "summary": "Trh už oceňuje zvýšení o 25 bb a zhruba dvě další do poloviny roku 2027. Podle BofA by dolar výrazněji posílil jen při projekcích se třemi a více zvýšeními.",
+     "why": "Výhled jen s jedním dalším krokem by mohl dolar oslabit i přes dnešní zvýšení, což by pomohlo EUR/USD i koruně.",
+     "published": "2026-12-09"
+    },
+    {
      "source": "FXEmpire",
      "currency": "USD",
      "title": "Dolar ustoupil z denních maxim, EUR/USD u 1,087",
@@ -213,18 +222,18 @@
      "summary": "Očekává se zvýšení o 25 bb na 4,00–4,25 % ve středu ve 20:00; futures dávají dalšímu zvýšení v lednu 67 % a v březnu 50 %. Ekonomové se rozcházejí, zda v roce 2027 přijde jeden, nebo více kroků.",
      "why": "Jestřábí výhled Warshe by posílil dolar a oslabil korunu vůči USD, opatrný tón by dolaru ubral.",
      "published": "2026-12-08T17:47"
-    },
-    {
-     "source": "Patria Finance (Kurzy.cz)",
-     "currency": "CZK",
-     "title": "Koruna ráno pod tlakem slabých akcií před Fedem",
-     "url": "https://zpravy.kurzy.cz/884931-koruna-pod-tlakem-slabych-akcii-a-nejistoty-spojene-s-blizicim-se-zasedanim-fedu-rozbresk/",
-     "summary": "Koruna se ráno drží těsně nad 24,40 Kč/EUR, EUR/USD kolem 1,083–1,087 a Brent vzrostl z 91 na 93 USD. Pokles plynu TTF pod 76 EUR/MWh a solidní průmysl ztráty koruny brzdí.",
-     "why": "Do středečního Fedu se čeká defenzivní obchodování a spíše mírně slabší koruna při nízké likviditě.",
-     "published": "2026-12-08T08:59"
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "MyBank.pl",
+     "currency": "PLN",
+     "title": "Zlotý nad 4,45 za euro, dolar u 4,10 před Fedem",
+     "url": "https://mybank.pl/news/35933-decyzja-fed-dzis-o-20-00-dolar-po-4-10-zl-obligacje-usa-na-5.html",
+     "summary": "Ráno se EUR/PLN pohyboval kolem 4,457 a USD/PLN kolem 4,10–4,11; výnos amerických 10Y dluhopisů je zhruba 5 %. Trh oceňuje zvýšení sazeb Fedu o 25 bb asi na 93–95 %.",
+     "why": "Slabší zlotý vůči euru i koruně snižuje kurz PLN/CZK.",
+     "published": "2026-12-09T09:18"
+    },
     {
      "source": "Kurzy.cz (Komerční banka)",
      "currency": "CZK",
@@ -287,15 +296,6 @@
      "summary": "Průmyslová produkce v říjnu meziročně vzrostla o 3,6 % po zářijových 6,2 %, meziměsíčně klesla o 2,1 %. Nové zakázky stouply jen o 1,5 %, zahraniční se snížily o 2,3 %.",
      "why": "Zpomalení průmyslu a slabé zahraniční zakázky korunu nepodporují, i když růst zůstává kladný.",
      "published": "2026-12-07T09:00"
-    },
-    {
-     "source": "FXMAG (XTB)",
-     "currency": "PLN",
-     "title": "Zlotý stabilní před Fedem, XTB čeká slabší dolar",
-     "url": "https://fxmag.com/forex/dollar-rate-before-the-big-turn-fed-prepares-final-decision-of-the-year-expert-shares-forecasts-for-usdpln-eurpln-and-eurusd",
-     "summary": "EUR/PLN se drží kolem 4,44 a USD/PLN kolem 4,10; zvýšení sazeb Fedu o 25 bb je v cenách zhruba na 97 %. Analytik XTB soudí, že trh přeceňuje rozsah dalšího utahování Fedu, a do konce roku 2027 čeká nižší EUR/PLN i USD/PLN.",
-     "why": "Stabilní zlotý drží PLN/CZK beze změny; slabší dolar by podpořil měny regionu.",
-     "published": "2026-12-07"
     }
    ]
   }
@@ -693,7 +693,7 @@
  },
  "summary": {
   "asOf": "2026-12-09",
-  "text": "Koruna se odpoledne mírně zpevnila na 24,45 Kč/EUR (kurz ČNB, v úterý 24,485). Ve 20:00 rozhoduje Fed – zvýšení na 4,00–4,25 % je v cenách, dolar i korunu pohne hlavně výhled sazeb na rok 2027."
+  "text": "Koruna dnes posílila na 24,45 Kč/EUR (fixing ECB, v úterý 24,485), euro vůči dolaru u 1,088. Ve 20:00 Fed nejspíš zvýší na 4,00–4,25 %; dolar i korunu pohne hlavně výhled sazeb na rok 2027."
  },
  "outlook": {
   "asOf": "2026-12-01",
