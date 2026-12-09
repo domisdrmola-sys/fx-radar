@@ -78,6 +78,15 @@
    ],
    "USD/CZK": [
     {
+     "source": "StockAnalysis",
+     "currency": "USD",
+     "title": "Fed zvýšil sazby na 4,00–4,25 %, v roce 2027 čeká další kroky",
+     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+     "summary": "Fed jednomyslně (12:0) zvýšil pásmo sazeb o 25 bb na 4,00–4,25 %, jak trh čekal. Medián projekcí ukazuje sazbu 4,6 % na konci roku 2027, tedy zhruba dvě další zvýšení; 17 z 18 členů vidí sazby výš než dnes.",
+     "why": "Jestřábí výhled na rok 2027 drží úrokovou výhodu dolaru a tlačí EUR/USD i korunu vůči dolaru dolů.",
+     "published": "2026-12-09T20:04"
+    },
+    {
      "source": "FXstreet.cz (CNBC)",
      "currency": "USD",
      "title": "Trump tlačí na Fed, aby sazby snížil",
@@ -105,6 +114,15 @@
      "published": "2026-12-09T07:11"
     },
     {
+     "source": "TMGM",
+     "currency": "EUR",
+     "title": "Euro po Fedu oslabilo k 1,082",
+     "url": "https://www.tmgm.com/en/analysis/market-news/article/euro-drops-as-fed-raises-rates-signals-two-more-hikes-in-2027-202612091921",
+     "summary": "Po rozhodnutí Fedu se EUR/USD pohybovalo mezi 1,0820 a 1,0860 a za den ztrácelo kolem 0,4 %. Trh reagoval hlavně na signál dvou dalších zvýšení v roce 2027.",
+     "why": "Silnější dolar po Fedu zdražuje USD/CZK a oslabuje EUR/USD.",
+     "published": "2026-12-09"
+    },
+    {
      "source": "Business Recorder (Reuters)",
      "currency": "USD",
      "title": "Dolar drží u 21měsíčního maxima, Nový Zéland zvýšil sazby",
@@ -130,27 +148,18 @@
      "summary": "Trh už oceňuje zvýšení o 25 bb a zhruba dvě další do poloviny roku 2027. Podle BofA by dolar výrazněji posílil jen při projekcích se třemi a více zvýšeními.",
      "why": "Výhled jen s jedním dalším krokem by mohl dolar oslabit i přes dnešní zvýšení, což by pomohlo EUR/USD i koruně.",
      "published": "2026-12-09"
-    },
-    {
-     "source": "FXEmpire",
-     "currency": "USD",
-     "title": "Dolar ustoupil z denních maxim, EUR/USD u 1,087",
-     "url": "https://www.fxempire.com/forecasts/article/u-s-dollar-pulls-back-from-session-highs-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1650710",
-     "summary": "EUR/USD se večer držel kolem 1,0868 a testoval 50denní průměr, dolarový index se zasekl u podpory 104,60–104,75. CME FedWatch dává zvýšení o 25 bb pravděpodobnost 94,6 %.",
-     "why": "Průlom nad 1,09 by ulevil i koruně vůči dolaru, pokles pod 1,085 by otevřel cestu k 1,078–1,080.",
-     "published": "2026-12-08T18:08"
-    },
-    {
-     "source": "CBS News",
-     "currency": "USD",
-     "title": "Fed ve středu nejspíš zvýší, trh počítá i s lednovým krokem",
-     "url": "https://cbsnews.com/news/fed-rate-hike-december-2026-economists-2027",
-     "summary": "Očekává se zvýšení o 25 bb na 4,00–4,25 % ve středu ve 20:00; futures dávají dalšímu zvýšení v lednu 67 % a v březnu 50 %. Ekonomové se rozcházejí, zda v roce 2027 přijde jeden, nebo více kroků.",
-     "why": "Jestřábí výhled Warshe by posílil dolar a oslabil korunu vůči USD, opatrný tón by dolaru ubral.",
-     "published": "2026-12-08T17:47"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "StockAnalysis",
+     "currency": "USD",
+     "title": "Fed zvýšil sazby na 4,00–4,25 %, v roce 2027 čeká další kroky",
+     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+     "summary": "Fed jednomyslně (12:0) zvýšil pásmo sazeb o 25 bb na 4,00–4,25 %, jak trh čekal. Medián projekcí ukazuje sazbu 4,6 % na konci roku 2027, tedy zhruba dvě další zvýšení; 17 z 18 členů vidí sazby výš než dnes.",
+     "why": "Jestřábí výhled na rok 2027 drží úrokovou výhodu dolaru a tlačí EUR/USD i korunu vůči dolaru dolů.",
+     "published": "2026-12-09T20:04"
+    },
     {
      "source": "FXstreet.cz (CNBC)",
      "currency": "USD",
@@ -168,6 +177,15 @@
      "summary": "Citfin čeká od Fedu zvýšení o 25 bb na 4,00–4,25 %; klíčové budou nové projekce a tisková konference Kevina Warshe. Koruna vstupuje do dne poblíž 24,49 za euro a 22,55 za dolar, Citfin vidí pásmo 24,38–24,60 EUR/CZK.",
      "why": "Jestřábí výhled Fedu na rok 2027 by posílil dolar a tlačil korunu k 24,60, opatrnější Warsh by dal prostor EUR/USD k 1,095.",
      "published": "2026-12-09T07:11"
+    },
+    {
+     "source": "TMGM",
+     "currency": "EUR",
+     "title": "Euro po Fedu oslabilo k 1,082",
+     "url": "https://www.tmgm.com/en/analysis/market-news/article/euro-drops-as-fed-raises-rates-signals-two-more-hikes-in-2027-202612091921",
+     "summary": "Po rozhodnutí Fedu se EUR/USD pohybovalo mezi 1,0820 a 1,0860 a za den ztrácelo kolem 0,4 %. Trh reagoval hlavně na signál dvou dalších zvýšení v roce 2027.",
+     "why": "Silnější dolar po Fedu zdražuje USD/CZK a oslabuje EUR/USD.",
+     "published": "2026-12-09"
     },
     {
      "source": "Business Recorder (Reuters)",
@@ -204,24 +222,6 @@
      "summary": "Trh už oceňuje zvýšení o 25 bb a zhruba dvě další do poloviny roku 2027. Podle BofA by dolar výrazněji posílil jen při projekcích se třemi a více zvýšeními.",
      "why": "Výhled jen s jedním dalším krokem by mohl dolar oslabit i přes dnešní zvýšení, což by pomohlo EUR/USD i koruně.",
      "published": "2026-12-09"
-    },
-    {
-     "source": "FXEmpire",
-     "currency": "USD",
-     "title": "Dolar ustoupil z denních maxim, EUR/USD u 1,087",
-     "url": "https://www.fxempire.com/forecasts/article/u-s-dollar-pulls-back-from-session-highs-analysis-for-eur-usd-gbp-usd-usd-cad-usd-jpy-1650710",
-     "summary": "EUR/USD se večer držel kolem 1,0868 a testoval 50denní průměr, dolarový index se zasekl u podpory 104,60–104,75. CME FedWatch dává zvýšení o 25 bb pravděpodobnost 94,6 %.",
-     "why": "Průlom nad 1,09 by ulevil i koruně vůči dolaru, pokles pod 1,085 by otevřel cestu k 1,078–1,080.",
-     "published": "2026-12-08T18:08"
-    },
-    {
-     "source": "CBS News",
-     "currency": "USD",
-     "title": "Fed ve středu nejspíš zvýší, trh počítá i s lednovým krokem",
-     "url": "https://cbsnews.com/news/fed-rate-hike-december-2026-economists-2027",
-     "summary": "Očekává se zvýšení o 25 bb na 4,00–4,25 % ve středu ve 20:00; futures dávají dalšímu zvýšení v lednu 67 % a v březnu 50 %. Ekonomové se rozcházejí, zda v roce 2027 přijde jeden, nebo více kroků.",
-     "why": "Jestřábí výhled Warshe by posílil dolar a oslabil korunu vůči USD, opatrný tón by dolaru ubral.",
-     "published": "2026-12-08T17:47"
     }
    ],
    "PLN/CZK": [
@@ -301,7 +301,7 @@
   }
  },
  "banks": {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "banks": [
    {
     "id": "CNB",
@@ -335,15 +335,15 @@
     "id": "Fed",
     "name": "Fed",
     "currency": "USD",
-    "rate": "3,75–4,00 %",
+    "rate": "4,00–4,25 %",
     "rateLabel": "Fed funds target",
-    "next": "2026-12-09",
-    "bias": "jestřábí pauza; trh počítá s vysokou šancí zvýšení v prosinci",
-    "outlook6m": "Fed 28. 10. 2026 ponechal pásmo 3,75–4,00 % při hlasování 10:2 (Cook a Hammack chtěli +25 bb). Prohlášení říká, že inflace zůstává zvýšená a ekonomika je silná; analytici čekají možné prosincové zvýšení.",
-    "expect": "Další zasedání FOMC proběhne 8.–9. 12. 2026 (rozhodnutí 9. 12. ve 20:00 SEČ); podle CME FedWatch (8. 12.) má zvýšení o 25 bb na 4,00–4,25 % pravděpodobnost asi 95 %, futures dávají dalšímu zvýšení v lednu 67 % a v březnu 50 %. Guvernér Waller zmínil i krok o 50 bb, prezident Trump naopak žádá výrazné snížení.",
+    "next": "2027-01-27",
+    "bias": "jestřábí; po prosincovém zvýšení dot plot signalizuje další zvýšení v roce 2027",
+    "outlook6m": "Fed 9. 12. 2026 jednomyslně (12:0) zvýšil pásmo o 25 bb na 4,00–4,25 %, druhé zvýšení letos po září. Medián projekcí vidí sazbu 4,6 % na konci roku 2027 (asi dvě další zvýšení), jádrovou PCE inflaci 2,7 % a růst HDP 2,5 %.",
+    "expect": "Další zasedání FOMC končí 27. 1. 2027. Předseda Warsh označil trh práce za vyvážený a inflaci za příliš vysokou; 17 z 18 členů čeká sazby na konci roku 2027 výš než dnes.",
     "drivers": "CPI/PCE, trh práce, dlouhé výnosy amerických dluhopisů, ropa, fiskální politika, finanční podmínky a geopolitika.",
     "url": "https://www.federalreserve.gov/monetarypolicy.htm",
-    "source": "Fed – prohlášení FOMC z 28. 10. 2026; CNBC (Waller, 10. 11.); FXStreet/CME FedWatch (16. 11. 2026); investingLive (Williams, 23. 11.); Tradingpedia/CME FedWatch (24. 11. 2026); ABC News/CME FedWatch (4. 12. 2026); DailyForex/CME FedWatch a Investing.com (7. 12. 2026); FXEmpire/CME FedWatch a CBS News (8. 12. 2026)"
+    "source": "Fed – rozhodnutí FOMC 9. 12. 2026 (StockAnalysis, CNBC)"
    },
    {
     "id": "NBP",
@@ -594,7 +594,7 @@
     "event": "Fed: rozhodnutí o sazbách",
     "consensus": "4,00–4,25 %",
     "previous": "3,75–4,00 %",
-    "actual": "",
+    "actual": "4,00–4,25 % (+25 bb, 12:0)",
     "importance": 3,
     "why": "Zvýšení sazeb a jestřábí výhled by posílily dolar vůči euru i koruně."
    },
@@ -693,7 +693,7 @@
  },
  "summary": {
   "asOf": "2026-12-09",
-  "text": "Koruna dnes posílila na 24,45 Kč/EUR (fixing ECB, v úterý 24,485), euro vůči dolaru u 1,088. Ve 20:00 Fed nejspíš zvýší na 4,00–4,25 %; dolar i korunu pohne hlavně výhled sazeb na rok 2027."
+  "text": "Koruna dnes posílila na 24,45 Kč/EUR (fixing ECB, v úterý 24,485). Fed podle čekání zvýšil na 4,00–4,25 % a naznačil další zvýšení v roce 2027; dolar posílil, EUR/USD kleslo k 1,082."
  },
  "outlook": {
   "asOf": "2026-12-01",
