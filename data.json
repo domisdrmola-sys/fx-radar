@@ -114,6 +114,15 @@
      "published": "2026-12-10"
     },
     {
+     "source": "FXStreet",
+     "currency": "USD",
+     "title": "Výprodej na Wall Street žene dolar k 21měsíčnímu maximu",
+     "url": "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706",
+     "summary": "Americké akcie odpoledne ztrácely kolem 2 % kvůli obavám z výdajů na AI a jestřábímu Fedu. Dolarový index vystoupal nad 105,30, nejvýš za 21 měsíců, a EUR/USD kleslo asi o 0,8 % k 1,083, nejníž od dubna 2025.",
+     "why": "Útěk od rizika posiluje dolar vůči euru i koruně a tlačí EUR/USD dolů.",
+     "published": "2026-12-10"
+    },
+    {
      "source": "StockAnalysis",
      "currency": "USD",
      "title": "Fed zvýšil sazby na 4,00–4,25 %, v roce 2027 čeká další kroky",
@@ -139,15 +148,6 @@
      "summary": "V poledne koruna zpevňovala vůči euru i dolaru, evropské akcie rostly a Brent se držel u 90 USD. Trh dává zvýšení sazeb Fedu asi 95% pravděpodobnost.",
      "why": "Koruna smazala ranní ztráty a odpoledne se fixing posunul k 24,45 Kč/EUR.",
      "published": "2026-12-09T12:16"
-    },
-    {
-     "source": "Kurzy.cz (Citfin)",
-     "currency": "USD",
-     "title": "Koruna ráno u 24,49, Fed má večer zvýšit sazby",
-     "url": "https://zpravy.kurzy.cz/885095-fed-dnes-zdrazi-dolary-rozhodujici-bude-vyhled-na-rok-2027/",
-     "summary": "Citfin čeká od Fedu zvýšení o 25 bb na 4,00–4,25 %; klíčové budou nové projekce a tisková konference Kevina Warshe. Koruna vstupuje do dne poblíž 24,49 za euro a 22,55 za dolar, Citfin vidí pásmo 24,38–24,60 EUR/CZK.",
-     "why": "Jestřábí výhled Fedu na rok 2027 by posílil dolar a tlačil korunu k 24,60, opatrnější Warsh by dal prostor EUR/USD k 1,095.",
-     "published": "2026-12-09T07:11"
     }
    ],
    "EUR/USD": [
@@ -188,6 +188,15 @@
      "published": "2026-12-10"
     },
     {
+     "source": "FXStreet",
+     "currency": "USD",
+     "title": "Výprodej na Wall Street žene dolar k 21měsíčnímu maximu",
+     "url": "https://www.fxstreet.com/news/euro-sinks-toward-10800-as-wall-street-sell-off-fuels-us-dollar-demand-202612101706",
+     "summary": "Americké akcie odpoledne ztrácely kolem 2 % kvůli obavám z výdajů na AI a jestřábímu Fedu. Dolarový index vystoupal nad 105,30, nejvýš za 21 měsíců, a EUR/USD kleslo asi o 0,8 % k 1,083, nejníž od dubna 2025.",
+     "why": "Útěk od rizika posiluje dolar vůči euru i koruně a tlačí EUR/USD dolů.",
+     "published": "2026-12-10"
+    },
+    {
      "source": "StockAnalysis",
      "currency": "USD",
      "title": "Fed zvýšil sazby na 4,00–4,25 %, v roce 2027 čeká další kroky",
@@ -213,15 +222,6 @@
      "summary": "Citfin čeká od Fedu zvýšení o 25 bb na 4,00–4,25 %; klíčové budou nové projekce a tisková konference Kevina Warshe. Koruna vstupuje do dne poblíž 24,49 za euro a 22,55 za dolar, Citfin vidí pásmo 24,38–24,60 EUR/CZK.",
      "why": "Jestřábí výhled Fedu na rok 2027 by posílil dolar a tlačil korunu k 24,60, opatrnější Warsh by dal prostor EUR/USD k 1,095.",
      "published": "2026-12-09T07:11"
-    },
-    {
-     "source": "Reuters (via Global Banking & Finance)",
-     "currency": "EUR",
-     "title": "Ekonomové: ECB zvýší 17. prosince a možná znovu v březnu",
-     "url": "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/",
-     "summary": "Všech 73 ekonomů v anketě Reuters čeká zvýšení depozitní sazby ECB na 2,75 %; 38 z nich vidí další krok na 3,00 % v příštím čtvrtletí.",
-     "why": "Očekávané další zpřísnění ECB podporuje euro vůči dolaru a tlumí prostor pro posilování koruny.",
-     "published": "2026-12-09"
     }
    ],
    "PLN/CZK": [
@@ -556,9 +556,9 @@
    {
     "id": "vix",
     "label": "VIX",
-    "value": 22.08,
+    "value": 25.96,
     "unit": "",
-    "chg1d": 1.35,
+    "chg1d": 5.16,
     "why": "Index strachu na akciích; nad 20–25 obvykle slábnou CZK, PLN a HUF.",
     "date": "2026-12-10"
    }
@@ -673,7 +673,7 @@
  },
  "summary": {
   "asOf": "2026-12-10",
-  "text": "Fixing ECB ukázal koruně 24,47 Kč/EUR, po listopadové inflaci 2,4 % pod prognózou ČNB stabilní. Dolar po americké inflaci 3,7 % posílil k nejsilnějším úrovním od jara 2025, euro kleslo k 1,08."
+  "text": "Fixing ECB ukázal koruně 24,47 Kč/EUR, po listopadové inflaci 2,4 % stabilní. Večer výprodej na Wall Street a inflace 3,7 % hnaly dolar k 21měsíčnímu maximu, euro kleslo k 1,083."
  },
  "outlook": {
   "asOf": "2026-12-01",
