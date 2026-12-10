@@ -105,6 +105,15 @@
      "published": "2026-12-10T07:22"
     },
     {
+     "source": "gospodarka.sos.pl",
+     "currency": "PLN",
+     "title": "Dolar u zlotého nejdražší od ledna 2025, euro u 4,47",
+     "url": "https://gospodarka.sos.pl/kurs-euro-blisko-4-48-zl-a-kurs-dolara-najwyzej-od-stycznia-2025-r-eksport-rolno-spozywczy-zyskuje-drozeje-tez-import-44472013.html",
+     "summary": "Odpoledne po americké inflaci zlotý oslabil: USD/PLN vzrostl o víc než 1,5 % k 4,14 a EUR/PLN asi o 0,7 % k 4,47, EUR/USD klesl k 1,08. Varšavská burza ztrácela kvůli odlivu zahraničních investorů.",
+     "why": "Slabší zlotý a silný dolar tlačí PLN/CZK níž a USD/CZK výš.",
+     "published": "2026-12-10"
+    },
+    {
      "source": "StockAnalysis",
      "currency": "USD",
      "title": "Fed zvýšil sazby na 4,00–4,25 %, v roce 2027 čeká další kroky",
@@ -139,15 +148,6 @@
      "summary": "Citfin čeká od Fedu zvýšení o 25 bb na 4,00–4,25 %; klíčové budou nové projekce a tisková konference Kevina Warshe. Koruna vstupuje do dne poblíž 24,49 za euro a 22,55 za dolar, Citfin vidí pásmo 24,38–24,60 EUR/CZK.",
      "why": "Jestřábí výhled Fedu na rok 2027 by posílil dolar a tlačil korunu k 24,60, opatrnější Warsh by dal prostor EUR/USD k 1,095.",
      "published": "2026-12-09T07:11"
-    },
-    {
-     "source": "TMGM",
-     "currency": "EUR",
-     "title": "Euro po Fedu oslabilo k 1,082",
-     "url": "https://www.tmgm.com/en/analysis/market-news/article/euro-drops-as-fed-raises-rates-signals-two-more-hikes-in-2027-202612091921",
-     "summary": "Po rozhodnutí Fedu se EUR/USD pohybovalo mezi 1,0820 a 1,0860 a za den ztrácelo kolem 0,4 %. Trh reagoval hlavně na signál dvou dalších zvýšení v roce 2027.",
-     "why": "Silnější dolar po Fedu zdražuje USD/CZK a oslabuje EUR/USD.",
-     "published": "2026-12-09"
     }
    ],
    "EUR/USD": [
@@ -168,6 +168,15 @@
      "summary": "Fed jednomyslně zvýšil sazby na 4,00–4,25 % a v prognóze počítá s dalším zvýšením v roce 2027; dolar ale ráno otevíral jen pod 22,48 Kč a koruna drží u 24,45 Kč/EUR.",
      "why": "Vlažná reakce dolaru na jestřábí Fed přesouvá pozornost na odpolední americkou inflaci.",
      "published": "2026-12-10T07:22"
+    },
+    {
+     "source": "gospodarka.sos.pl",
+     "currency": "PLN",
+     "title": "Dolar u zlotého nejdražší od ledna 2025, euro u 4,47",
+     "url": "https://gospodarka.sos.pl/kurs-euro-blisko-4-48-zl-a-kurs-dolara-najwyzej-od-stycznia-2025-r-eksport-rolno-spozywczy-zyskuje-drozeje-tez-import-44472013.html",
+     "summary": "Odpoledne po americké inflaci zlotý oslabil: USD/PLN vzrostl o víc než 1,5 % k 4,14 a EUR/PLN asi o 0,7 % k 4,47, EUR/USD klesl k 1,08. Varšavská burza ztrácela kvůli odlivu zahraničních investorů.",
+     "why": "Slabší zlotý a silný dolar tlačí PLN/CZK níž a USD/CZK výš.",
+     "published": "2026-12-10"
     },
     {
      "source": "FinScans",
@@ -213,15 +222,6 @@
      "summary": "Všech 73 ekonomů v anketě Reuters čeká zvýšení depozitní sazby ECB na 2,75 %; 38 z nich vidí další krok na 3,00 % v příštím čtvrtletí.",
      "why": "Očekávané další zpřísnění ECB podporuje euro vůči dolaru a tlumí prostor pro posilování koruny.",
      "published": "2026-12-09"
-    },
-    {
-     "source": "TMGM",
-     "currency": "EUR",
-     "title": "Euro po Fedu oslabilo k 1,082",
-     "url": "https://www.tmgm.com/en/analysis/market-news/article/euro-drops-as-fed-raises-rates-signals-two-more-hikes-in-2027-202612091921",
-     "summary": "Po rozhodnutí Fedu se EUR/USD pohybovalo mezi 1,0820 a 1,0860 a za den ztrácelo kolem 0,4 %. Trh reagoval hlavně na signál dvou dalších zvýšení v roce 2027.",
-     "why": "Silnější dolar po Fedu zdražuje USD/CZK a oslabuje EUR/USD.",
-     "published": "2026-12-09"
     }
    ],
    "PLN/CZK": [
@@ -242,6 +242,15 @@
      "summary": "Koruna si připsala drobné zisky a drží se kolem 24,45 Kč/EUR. Trh čekal na detailní listopadovou inflaci, kde se pozornost upírá k jádru.",
      "why": "Stabilizace u 24,45 naznačuje, že bez impulzu z ČNB koruna zůstane v úzkém pásmu.",
      "published": "2026-12-10T09:17"
+    },
+    {
+     "source": "gospodarka.sos.pl",
+     "currency": "PLN",
+     "title": "Dolar u zlotého nejdražší od ledna 2025, euro u 4,47",
+     "url": "https://gospodarka.sos.pl/kurs-euro-blisko-4-48-zl-a-kurs-dolara-najwyzej-od-stycznia-2025-r-eksport-rolno-spozywczy-zyskuje-drozeje-tez-import-44472013.html",
+     "summary": "Odpoledne po americké inflaci zlotý oslabil: USD/PLN vzrostl o víc než 1,5 % k 4,14 a EUR/PLN asi o 0,7 % k 4,47, EUR/USD klesl k 1,08. Varšavská burza ztrácela kvůli odlivu zahraničních investorů.",
+     "why": "Slabší zlotý a silný dolar tlačí PLN/CZK níž a USD/CZK výš.",
+     "published": "2026-12-10"
     },
     {
      "source": "MyBank.pl",
@@ -287,15 +296,6 @@
      "summary": "EUR/PLN se drží kolem 4,45 a USD/PLN u 4,10, nejvýš od února 2025. NBP drží sazbu na 3,75 %, zatímco trh čeká zvyšování sazeb Fedem i ECB; analytici nevylučují test 4,50 EUR/PLN.",
      "why": "Rozevírání úrokového rozdílu v neprospěch zlotého tlačí PLN/CZK níž.",
      "published": "2026-12-08"
-    },
-    {
-     "source": "FXstreet.cz (Raiffeisenbank)",
-     "currency": "CZK",
-     "title": "Pomalejší mzdy a stabilní inflace vzaly koruně zisky",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211699.html",
-     "summary": "Koruna minulý týden posilovala k 24,30 Kč/EUR, po pátečních datech (růst mezd pod 6 %, inflace 2,4 %) se ale vrátila k 24,40. Trh ubral sázky na další utahování ČNB.",
-     "why": "Menší šance na zvýšení sazeb ČNB brzdí posilování koruny; tento týden ji ovlivní hlavně Fed a americká inflace.",
-     "published": "2026-12-07T13:53"
     }
    ]
   }
@@ -673,7 +673,7 @@
  },
  "summary": {
   "asOf": "2026-12-10",
-  "text": "Koruna se drží u 24,47 Kč/EUR (kurz ČNB), listopadová inflace 2,4 % zůstala pod prognózou ČNB. Americká inflace 3,7 % splnila odhady, dolar si udržel zisky a euro kleslo k 1,084."
+  "text": "Fixing ECB ukázal koruně 24,47 Kč/EUR, po listopadové inflaci 2,4 % pod prognózou ČNB stabilní. Dolar po americké inflaci 3,7 % posílil k nejsilnějším úrovním od jara 2025, euro kleslo k 1,08."
  },
  "outlook": {
   "asOf": "2026-12-01",
