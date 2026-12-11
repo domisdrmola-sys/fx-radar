@@ -4,6 +4,33 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "Kurzy.cz (Česká spořitelna)",
+     "currency": "CZK",
+     "title": "Seidler se kloní k ponechání sazeb",
+     "url": "https://zpravy.kurzy.cz/885467-seidler-cnb-ted-asi-uprednostni-stabilitu-sazeb/",
+     "summary": "Člen bankovní rady Seidler podle rozhovoru pro Novinky.cz příští týden nejspíš podpoří stabilní sazby; klíčová budou lednová inflační data. Uklidnění geopolitiky by mohlo snížit ceny energií i očekávané sazby.",
+     "why": "Trh tak spíš počítá s ponecháním 4 % 17. 12., což je pro korunu neutrální až mírně negativní.",
+     "published": "2026-12-11T14:20"
+    },
+    {
+     "source": "Kurzy.cz (Česká spořitelna)",
+     "currency": "CZK",
+     "title": "Frait: silná debata o zvýšení sazeb asi nebude",
+     "url": "https://zpravy.kurzy.cz/885466-frait-cnb-silna-diskuze-o-zvyseni-sazeb-asi-nebude/",
+     "summary": "Viceguvernér ČNB Frait, který v listopadu hlasoval pro zvýšení (4:3), nečeká na prosincovém zasedání silnou diskusi o dalším zvýšení. Inflace má podle něj zůstat zvýšená a od jara postupně klesat.",
+     "why": "Signál stabilních sazeb ubírá koruně podporu z očekávání dalšího zpřísnění.",
+     "published": "2026-12-11T14:15"
+    },
+    {
+     "source": "Kurzy.cz",
+     "currency": "CZK",
+     "title": "Koruna v poledne silnější, Brent pod 85 USD",
+     "url": "https://zpravy.kurzy.cz/885454-12-h-evropa-ve-vleku-obchodovani-v-zamori-bcpp-klesa-koruna-silnejsi-ropa-klesa-pod-85-usd/",
+     "summary": "Koruna přes den zpevnila vůči euru i dolaru, zatímco evropské akcie a pražská burza klesaly po výprodeji v USA. Ropa Brent spadla poprvé od poloviny srpna pod 85 USD za barel.",
+     "why": "Levnější ropa zlepšuje výhled obchodní bilance a inflace, což koruně pomáhá.",
+     "published": "2026-12-11T12:47"
+    },
+    {
      "source": "Kurzy.cz (Citfin)",
      "currency": "CZK",
      "title": "Dolar posílil nad 22,70 Kč, koruna nad 24,50 za euro",
@@ -47,36 +74,27 @@
      "summary": "Koruna si připsala drobné zisky a drží se kolem 24,45 Kč/EUR. Trh čekal na detailní listopadovou inflaci, kde se pozornost upírá k jádru.",
      "why": "Stabilizace u 24,45 naznačuje, že bez impulzu z ČNB koruna zůstane v úzkém pásmu.",
      "published": "2026-12-10T09:17"
-    },
+    }
+   ],
+   "USD/CZK": [
     {
-     "source": "FXstreet.cz / Citfin",
-     "currency": "USD",
-     "title": "Fed přitvrdil, dolar z vyšších sazeb příliš netěží",
-     "url": "https://fxstreet.cz/zpravodajstvi-211853.html",
-     "summary": "Fed jednomyslně zvýšil sazby na 4,00–4,25 % a v prognóze počítá s dalším zvýšením v roce 2027; dolar ale ráno otevíral jen pod 22,48 Kč a koruna drží u 24,45 Kč/EUR.",
-     "why": "Vlažná reakce dolaru na jestřábí Fed přesouvá pozornost na odpolední americkou inflaci.",
-     "published": "2026-12-10T07:22"
+     "source": "Kurzy.cz (Česká spořitelna)",
+     "currency": "CZK",
+     "title": "Seidler se kloní k ponechání sazeb",
+     "url": "https://zpravy.kurzy.cz/885467-seidler-cnb-ted-asi-uprednostni-stabilitu-sazeb/",
+     "summary": "Člen bankovní rady Seidler podle rozhovoru pro Novinky.cz příští týden nejspíš podpoří stabilní sazby; klíčová budou lednová inflační data. Uklidnění geopolitiky by mohlo snížit ceny energií i očekávané sazby.",
+     "why": "Trh tak spíš počítá s ponecháním 4 % 17. 12., což je pro korunu neutrální až mírně negativní.",
+     "published": "2026-12-11T14:20"
     },
     {
      "source": "Kurzy.cz",
      "currency": "CZK",
-     "title": "Koruna přes den posiluje vůči euru i dolaru",
-     "url": "https://zpravy.kurzy.cz/885149-12-h-evropa-vcetne-bcpp-roste-us-futures-indikuji-naopak-pokles-kvuli-technologiim-koruna/",
-     "summary": "V poledne koruna zpevňovala vůči euru i dolaru, evropské akcie rostly a Brent se držel u 90 USD. Trh dává zvýšení sazeb Fedu asi 95% pravděpodobnost.",
-     "why": "Koruna smazala ranní ztráty a odpoledne se fixing posunul k 24,45 Kč/EUR.",
-     "published": "2026-12-09T12:16"
+     "title": "Koruna v poledne silnější, Brent pod 85 USD",
+     "url": "https://zpravy.kurzy.cz/885454-12-h-evropa-ve-vleku-obchodovani-v-zamori-bcpp-klesa-koruna-silnejsi-ropa-klesa-pod-85-usd/",
+     "summary": "Koruna přes den zpevnila vůči euru i dolaru, zatímco evropské akcie a pražská burza klesaly po výprodeji v USA. Ropa Brent spadla poprvé od poloviny srpna pod 85 USD za barel.",
+     "why": "Levnější ropa zlepšuje výhled obchodní bilance a inflace, což koruně pomáhá.",
+     "published": "2026-12-11T12:47"
     },
-    {
-     "source": "Kurzy.cz (Citfin)",
-     "currency": "USD",
-     "title": "Koruna ráno u 24,49, Fed má večer zvýšit sazby",
-     "url": "https://zpravy.kurzy.cz/885095-fed-dnes-zdrazi-dolary-rozhodujici-bude-vyhled-na-rok-2027/",
-     "summary": "Citfin čeká od Fedu zvýšení o 25 bb na 4,00–4,25 %; klíčové budou nové projekce a tisková konference Kevina Warshe. Koruna vstupuje do dne poblíž 24,49 za euro a 22,55 za dolar, Citfin vidí pásmo 24,38–24,60 EUR/CZK.",
-     "why": "Jestřábí výhled Fedu na rok 2027 by posílil dolar a tlačil korunu k 24,60, opatrnější Warsh by dal prostor EUR/USD k 1,095.",
-     "published": "2026-12-09T07:11"
-    }
-   ],
-   "USD/CZK": [
     {
      "source": "Kurzy.cz (Citfin)",
      "currency": "CZK",
@@ -130,24 +148,6 @@
      "summary": "Inflace 2,4 % byla nižší, než čekala ČNB (2,7 %), hlavně kvůli pohonným hmotám; jádrová inflace podle ČNB zrychlila na 3,3 %. Jakub Matějů čeká začátkem roku 2027 přechodný růst inflace nad 3 %.",
      "why": "Nižší inflace snižuje šanci na prosincové zvýšení sazeb, výhled nad 3 % ale korunu drží.",
      "published": "2026-12-10T13:36"
-    },
-    {
-     "source": "FXstreet.cz / Citfin",
-     "currency": "USD",
-     "title": "Fed přitvrdil, dolar z vyšších sazeb příliš netěží",
-     "url": "https://fxstreet.cz/zpravodajstvi-211853.html",
-     "summary": "Fed jednomyslně zvýšil sazby na 4,00–4,25 % a v prognóze počítá s dalším zvýšením v roce 2027; dolar ale ráno otevíral jen pod 22,48 Kč a koruna drží u 24,45 Kč/EUR.",
-     "why": "Vlažná reakce dolaru na jestřábí Fed přesouvá pozornost na odpolední americkou inflaci.",
-     "published": "2026-12-10T07:22"
-    },
-    {
-     "source": "gospodarka.sos.pl",
-     "currency": "PLN",
-     "title": "Dolar u zlotého nejdražší od ledna 2025, euro u 4,47",
-     "url": "https://gospodarka.sos.pl/kurs-euro-blisko-4-48-zl-a-kurs-dolara-najwyzej-od-stycznia-2025-r-eksport-rolno-spozywczy-zyskuje-drozeje-tez-import-44472013.html",
-     "summary": "Odpoledne po americké inflaci zlotý oslabil: USD/PLN vzrostl o víc než 1,5 % k 4,14 a EUR/PLN asi o 0,7 % k 4,47, EUR/USD klesl k 1,08. Varšavská burza ztrácela kvůli odlivu zahraničních investorů.",
-     "why": "Slabší zlotý a silný dolar tlačí PLN/CZK níž a USD/CZK výš.",
-     "published": "2026-12-10"
     }
    ],
    "EUR/USD": [
@@ -226,6 +226,15 @@
    ],
    "PLN/CZK": [
     {
+     "source": "Kurzy.cz (Česká spořitelna)",
+     "currency": "CZK",
+     "title": "Seidler se kloní k ponechání sazeb",
+     "url": "https://zpravy.kurzy.cz/885467-seidler-cnb-ted-asi-uprednostni-stabilitu-sazeb/",
+     "summary": "Člen bankovní rady Seidler podle rozhovoru pro Novinky.cz příští týden nejspíš podpoří stabilní sazby; klíčová budou lednová inflační data. Uklidnění geopolitiky by mohlo snížit ceny energií i očekávané sazby.",
+     "why": "Trh tak spíš počítá s ponecháním 4 % 17. 12., což je pro korunu neutrální až mírně negativní.",
+     "published": "2026-12-11T14:20"
+    },
+    {
      "source": "MyBank.pl",
      "currency": "PLN",
      "title": "Dolar u zlotého přes 4,16, za den dražší o 1,8 %",
@@ -287,15 +296,6 @@
      "summary": "Reálné maloobchodní tržby v říjnu vzrostly meziročně o 3,7 %, ale proti září klesly o 0,1 %; růst táhl hlavně internetový prodej (+10,7 %).",
      "why": "Zpomalující, ale stále solidní spotřeba drží ČNB opatrnou a korunu výrazně nemění.",
      "published": "2026-12-08T09:00"
-    },
-    {
-     "source": "Citfin / FXstreet.cz",
-     "currency": "CZK",
-     "title": "Koruna ztratila zisky vůči zlotému, analytici čekají 24,35–24,50",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-211715.html",
-     "summary": "Koruna otevřela u 24,40 EUR/CZK a 22,45 USD/CZK, vůči zlotému ale odevzdala velkou část zisků (kolem 5,53 PLN/CZK). Citfin před středečním Fedem čeká pásma 24,35–24,50 EUR/CZK a 22,35–22,60 USD/CZK.",
-     "why": "Slabší domácí data a opatrnost před Fedem drží korunu spíše u horní hranice pásma.",
-     "published": "2026-12-08T07:35"
     }
    ]
   }
@@ -312,10 +312,10 @@
     "next": "2026-12-17",
     "bias": "po zvýšení na 4 % opatrná pauza; další krok závisí na nové prognóze a inflaci",
     "outlook6m": "ČNB 5. 11. 2026 zvýšila 2T repo sazbu o 25 bb na 4 % (hlasování 4:3), diskontní na 3 % a lombardní na 5 %. Důvodem je očekávané zrychlení inflace v roce 2027 vlivem energií a potravin.",
-    "expect": "Další zasedání bankovní rady je plánováno na 17. 12. 2026; ekonomové nevylučují další zvýšení na 4,25 % v příštím roce.",
+    "expect": "Další zasedání bankovní rady je 17. 12. 2026; Frait i Seidler (11. 12.) se kloní k ponechání sazby na 4 %, další zvýšení na 4,25 % v roce 2027 ekonomové nevylučují.",
     "drivers": "Jádrová inflace a služby, mzdy, spotřeba domácností, ceny energií a komodit, fiskální politika, úvěrová dynamika a kurz CZK.",
     "url": "https://www.cnb.cz/cs/menova-politika/br-zapisy-z-jednani/",
-    "source": "ČNB – rozhodnutí 5. 11. 2026 (ČTK, e15, Patria)"
+    "source": "ČNB – rozhodnutí 5. 11. 2026; výroky Fraita a Seidlera 11. 12. 2026 (Kurzy.cz)"
    },
    {
     "id": "ECB",
@@ -362,17 +362,17 @@
   ]
  },
  "cnb": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "ČNB – kurzy devizového trhu",
   "rates": {
-   "EUR": 24.47,
-   "USD": 22.546,
-   "PLN": 5.486,
-   "HUF100": 6.655
+   "EUR": 24.495,
+   "USD": 22.647,
+   "PLN": 5.483,
+   "HUF100": 6.651
   }
  },
  "mm": {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "note": "Mezibankové sazby p.a. v %, pro orientační výpočet forwardů.",
   "CZK": {
    "src": "PRIBOR",
@@ -387,35 +387,35 @@
   },
   "EUR": {
    "src": "EURIBOR",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "basis": 360,
    "r": {
-    "1M": 2.582,
-    "3M": 2.776,
-    "6M": 3.113,
-    "12M": 3.296
+    "1M": 2.611,
+    "3M": 2.812,
+    "6M": 3.105,
+    "12M": 3.281
    }
   },
   "USD": {
    "src": "US T-bill",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "basis": 365,
    "r": {
-    "1M": 4.17,
-    "3M": 4.37,
-    "6M": 4.56,
-    "12M": 4.7
+    "1M": 4.18,
+    "3M": 4.36,
+    "6M": 4.55,
+    "12M": 4.69
    }
   },
   "PLN": {
    "src": "WIBOR",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "basis": 365,
    "r": {
-    "1M": 3.8,
-    "3M": 3.85,
+    "1M": 3.83,
+    "3M": 3.87,
     "6M": 3.93,
-    "12M": 3.99
+    "12M": 3.97
    }
   },
   "calib": {
@@ -502,27 +502,27 @@
   ]
  },
  "risk": {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "items": [
    {
     "id": "brent",
     "label": "Brent",
-    "value": 90.45,
+    "value": 84.87,
     "unit": "USD/bbl",
-    "chg1d": 0.84,
-    "chg1m": -2.49,
+    "chg1d": -5.88,
+    "chg1m": -11.42,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "id": "ttf",
     "label": "Plyn TTF",
-    "value": 77.69,
+    "value": 74.77,
     "unit": "EUR/MWh",
-    "chg1d": 2.29,
-    "chg1m": -10.34,
+    "chg1d": -4.31,
+    "chg1m": -18.96,
     "why": "Koruna i zlotý jsou citlivé na ceny energií; drahý plyn je oslabuje.",
-    "date": "2026-12-10"
+    "date": "2026-12-11"
    },
    {
     "id": "czbund",
@@ -703,7 +703,7 @@
  },
  "summary": {
   "asOf": "2026-12-11",
-  "text": "Koruna je ráno slabší nad 24,50 Kč/EUR (čtvrteční fixing ECB 24,47) a dolar drží u 22,75 Kč. Dolar míří k sedmému týdennímu zisku; klíčový bude čtvrtek 17. 12., kdy o sazbách rozhodnou ČNB i ECB."
+  "text": "Koruna je u 24,50 Kč/EUR (kurz ČNB 24,495) a přes den mírně zpevnila s poklesem ropy pod 85 USD. Frait i Seidler před čtvrtkem naznačují stabilní sazby ČNB, ECB má zvýšit na 2,75 %."
  },
  "outlook": {
   "asOf": "2026-12-01",
