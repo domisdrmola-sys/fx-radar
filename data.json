@@ -96,6 +96,15 @@
      "published": "2026-12-11T12:47"
     },
     {
+     "source": "WiseVoter",
+     "currency": "EUR/USD",
+     "title": "Euro se odrazilo nad 1,08 dolaru z 20měsíčních minim",
+     "url": "https://wisevoter.com/world/2026/12/11/euro-rebounds-against-dollar-dec-2026",
+     "summary": "EUR/USD se v pátek vrátil k 1,0838 z minim kolem 1,0750, protože poptávka po bezpečných amerických dluhopisech stlačila výnos 10Y na 4,88 %. ING (Chris Turner) přesto vidí po jestřábím Fedu jen málo důvodů k trvalému oživení eura.",
+     "why": "Krátkodobá úleva pro euro, ale dolar zůstává podporovaný jestřábím Fedem; slabší dolar mírně zlevňuje USD/CZK.",
+     "published": "2026-12-11T11:04"
+    },
+    {
      "source": "Kurzy.cz (Citfin)",
      "currency": "CZK",
      "title": "Dolar posílil nad 22,70 Kč, koruna nad 24,50 za euro",
@@ -139,18 +148,18 @@
      "summary": "Spotřebitelské ceny v USA v listopadu meziměsíčně klesly o 0,1 % díky levnějším energiím, meziročně rostly o 3,7 %. Jádrová inflace zrychlila na 2,9 %, obojí odpovídá konsenzu.",
      "why": "Inflace bez překvapení potvrzuje jestřábí Fed a drží dolar silný vůči euru i koruně.",
      "published": "2026-12-10T14:33"
-    },
-    {
-     "source": "FXstreet.cz",
-     "currency": "CZK",
-     "title": "Listopadová inflace o 0,3 bodu pod prognózou ČNB",
-     "url": "https://fxstreet.cz/listopadova-inflace-byla-nizsi-nez-cekala-cnb.html",
-     "summary": "Inflace 2,4 % byla nižší, než čekala ČNB (2,7 %), hlavně kvůli pohonným hmotám; jádrová inflace podle ČNB zrychlila na 3,3 %. Jakub Matějů čeká začátkem roku 2027 přechodný růst inflace nad 3 %.",
-     "why": "Nižší inflace snižuje šanci na prosincové zvýšení sazeb, výhled nad 3 % ale korunu drží.",
-     "published": "2026-12-10T13:36"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "WiseVoter",
+     "currency": "EUR/USD",
+     "title": "Euro se odrazilo nad 1,08 dolaru z 20měsíčních minim",
+     "url": "https://wisevoter.com/world/2026/12/11/euro-rebounds-against-dollar-dec-2026",
+     "summary": "EUR/USD se v pátek vrátil k 1,0838 z minim kolem 1,0750, protože poptávka po bezpečných amerických dluhopisech stlačila výnos 10Y na 4,88 %. ING (Chris Turner) přesto vidí po jestřábím Fedu jen málo důvodů k trvalému oživení eura.",
+     "why": "Krátkodobá úleva pro euro, ale dolar zůstává podporovaný jestřábím Fedem; slabší dolar mírně zlevňuje USD/CZK.",
+     "published": "2026-12-11T11:04"
+    },
     {
      "source": "Kurzy.cz (Citfin)",
      "currency": "CZK",
@@ -213,15 +222,6 @@
      "summary": "Americké akcie odpoledne ztrácely kolem 2 % kvůli obavám z výdajů na AI a jestřábímu Fedu. Dolarový index vystoupal nad 105,30, nejvýš za 21 měsíců, a EUR/USD kleslo asi o 0,8 % k 1,083, nejníž od dubna 2025.",
      "why": "Útěk od rizika posiluje dolar vůči euru i koruně a tlačí EUR/USD dolů.",
      "published": "2026-12-10"
-    },
-    {
-     "source": "StockAnalysis",
-     "currency": "USD",
-     "title": "Fed zvýšil sazby na 4,00–4,25 %, v roce 2027 čeká další kroky",
-     "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
-     "summary": "Fed jednomyslně (12:0) zvýšil pásmo sazeb o 25 bb na 4,00–4,25 %, jak trh čekal. Medián projekcí ukazuje sazbu 4,6 % na konci roku 2027, tedy zhruba dvě další zvýšení; 17 z 18 členů vidí sazby výš než dnes.",
-     "why": "Jestřábí výhled na rok 2027 drží úrokovou výhodu dolaru a tlačí EUR/USD i korunu vůči dolaru dolů.",
-     "published": "2026-12-09T20:04"
     }
    ],
    "PLN/CZK": [
@@ -703,7 +703,7 @@
  },
  "summary": {
   "asOf": "2026-12-11",
-  "text": "Koruna je u 24,50 Kč/EUR (kurz ČNB 24,495) a přes den mírně zpevnila s poklesem ropy pod 85 USD. Frait i Seidler před čtvrtkem naznačují stabilní sazby ČNB, ECB má zvýšit na 2,75 %."
+  "text": "Koruna je u 24,50 Kč/EUR (fixing ECB 24,495, za týden slabší asi o 0,1 Kč); euro se odpoledne odrazilo ke 1,08 USD. Rozhodující bude čtvrtek 17. 12.: ECB má zvýšit na 2,75 %, ČNB spíš sazby podrží na 4 %."
  },
  "outlook": {
   "asOf": "2026-12-01",
