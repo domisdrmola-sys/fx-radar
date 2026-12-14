@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "FXstreet.cz (Komerční banka)",
+     "currency": "USD",
+     "title": "Dolar dál přidává, koruna zpět nad 24,50",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212008.html",
+     "summary": "Dolar v pondělí posílil vůči euru o 0,4 % pod 1,0750 EUR/USD, nejsilněji od března 2025. Koruna ztratila 0,1 % a vrátila se nad 24,50 za euro, zlotý a forint se drží beze změny.",
+     "why": "Pokračující síla dolaru zdražuje USD/CZK a tlačí EUR/USD níž před čtvrteční ECB.",
+     "published": "2026-12-14T16:56"
+    },
+    {
      "source": "FXstreet.cz (Raiffeisenbank)",
      "currency": "CZK",
      "title": "Raiffeisenbank: koruna má před sebou nelehké časy",
@@ -65,18 +74,18 @@
      "summary": "Člen bankovní rady Seidler podle rozhovoru pro Novinky.cz příští týden nejspíš podpoří stabilní sazby; klíčová budou lednová inflační data. Uklidnění geopolitiky by mohlo snížit ceny energií i očekávané sazby.",
      "why": "Trh tak spíš počítá s ponecháním 4 % 17. 12., což je pro korunu neutrální až mírně negativní.",
      "published": "2026-12-11T14:20"
-    },
-    {
-     "source": "Kurzy.cz (Česká spořitelna)",
-     "currency": "CZK",
-     "title": "Frait: silná debata o zvýšení sazeb asi nebude",
-     "url": "https://zpravy.kurzy.cz/885466-frait-cnb-silna-diskuze-o-zvyseni-sazeb-asi-nebude/",
-     "summary": "Viceguvernér ČNB Frait, který v listopadu hlasoval pro zvýšení (4:3), nečeká na prosincovém zasedání silnou diskusi o dalším zvýšení. Inflace má podle něj zůstat zvýšená a od jara postupně klesat.",
-     "why": "Signál stabilních sazeb ubírá koruně podporu z očekávání dalšího zpřísnění.",
-     "published": "2026-12-11T14:15"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "FXstreet.cz (Komerční banka)",
+     "currency": "USD",
+     "title": "Dolar dál přidává, koruna zpět nad 24,50",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212008.html",
+     "summary": "Dolar v pondělí posílil vůči euru o 0,4 % pod 1,0750 EUR/USD, nejsilněji od března 2025. Koruna ztratila 0,1 % a vrátila se nad 24,50 za euro, zlotý a forint se drží beze změny.",
+     "why": "Pokračující síla dolaru zdražuje USD/CZK a tlačí EUR/USD níž před čtvrteční ECB.",
+     "published": "2026-12-14T16:56"
+    },
     {
      "source": "FXstreet.cz (Raiffeisenbank)",
      "currency": "CZK",
@@ -139,18 +148,27 @@
      "summary": "Kolem 17:00 se euro obchodovalo za 24,48 Kč a dolar za 22,70 Kč, obojí o 2 haléře níž než ve čtvrtek. Jana Steckerová (KB) uvádí, že koruna přes týden oslabovala kvůli silnému dolaru a horšímu sentimentu ke středoevropským měnám, i vůči zlotému a forintu.",
      "why": "Domácí data mají na kurz malý vliv; směr do čtvrtka určí hlavně dolar a rozhodnutí ČNB a ECB.",
      "published": "2026-12-11T17:00"
-    },
-    {
-     "source": "Kurzy.cz (Česká spořitelna)",
-     "currency": "CZK",
-     "title": "Seidler se kloní k ponechání sazeb",
-     "url": "https://zpravy.kurzy.cz/885467-seidler-cnb-ted-asi-uprednostni-stabilitu-sazeb/",
-     "summary": "Člen bankovní rady Seidler podle rozhovoru pro Novinky.cz příští týden nejspíš podpoří stabilní sazby; klíčová budou lednová inflační data. Uklidnění geopolitiky by mohlo snížit ceny energií i očekávané sazby.",
-     "why": "Trh tak spíš počítá s ponecháním 4 % 17. 12., což je pro korunu neutrální až mírně negativní.",
-     "published": "2026-12-11T14:20"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "FXstreet.cz (Komerční banka)",
+     "currency": "USD",
+     "title": "Dolar dál přidává, koruna zpět nad 24,50",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212008.html",
+     "summary": "Dolar v pondělí posílil vůči euru o 0,4 % pod 1,0750 EUR/USD, nejsilněji od března 2025. Koruna ztratila 0,1 % a vrátila se nad 24,50 za euro, zlotý a forint se drží beze změny.",
+     "why": "Pokračující síla dolaru zdražuje USD/CZK a tlačí EUR/USD níž před čtvrteční ECB.",
+     "published": "2026-12-14T16:56"
+    },
+    {
+     "source": "FXstreet.cz (Reuters, ČTK)",
+     "currency": "EUR",
+     "title": "Ifo snížil odhad růstu Německa",
+     "url": "https://www.fxstreet.cz/institut-ifo-snizil-odhad-rustu-nemecke-ekonomiky.html",
+     "summary": "Institut Ifo v zimní prognóze snížil odhad růstu německého HDP na 1,2 % pro rok 2026 a 1,1 % pro 2027 (z 1,4 % a 1,2 %). Důvodem jsou hlavně vysoké ceny energií, které brzdí spotřebu.",
+     "why": "Slabší výhled největší ekonomiky eurozóny může ECB vést k opatrnější rétorice a oslabit euro.",
+     "published": "2026-12-14T12:19"
+    },
     {
      "source": "Newsquawk",
      "currency": "USD",
@@ -204,27 +222,18 @@
      "summary": "Koruna ve čtvrtek ztratila k dolaru přes 30 haléřů, ráno se USD/CZK drží u 22,75 a EUR/CZK nad 24,50; EUR/USD u 1,077. Dolar táhne výprodej technologických akcií a trvalé inflační tlaky v USA.",
      "why": "Bez důležitých dat v pátek zůstává dolar silný; pro korunu bude klíčové čtvrteční rozhodnutí ČNB.",
      "published": "2026-12-11T06:58"
-    },
-    {
-     "source": "Reuters (via Investing.com)",
-     "currency": "USD",
-     "title": "Dolar míří k sedmému týdennímu zisku v řadě",
-     "url": "https://za.investing.com/news/economy-news/dollar-reigns-supreme-as-ai-trade-turns-sour-4623621",
-     "summary": "Dolarový index se drží u 105,6 poblíž 21měsíčního maxima, euro se jen mírně odráží k 1,0775 po čtvrtečním propadu. Investoři utíkají z akcií včetně AI sázek do dolaru a treasuries.",
-     "why": "Útěk do bezpečí a čekání na další zvyšování sazeb Fedu drží EUR/USD i korunu pod tlakem.",
-     "published": "2026-12-11"
-    },
-    {
-     "source": "StockAnalysis",
-     "currency": "USD",
-     "title": "Americká inflace v listopadu 3,7 %, v souladu s odhady",
-     "url": "https://stockanalysis.com/news/cpi-inflation-november-2026/",
-     "summary": "Spotřebitelské ceny v USA v listopadu meziměsíčně klesly o 0,1 % díky levnějším energiím, meziročně rostly o 3,7 %. Jádrová inflace zrychlila na 2,9 %, obojí odpovídá konsenzu.",
-     "why": "Inflace bez překvapení potvrzuje jestřábí Fed a drží dolar silný vůči euru i koruně.",
-     "published": "2026-12-10T14:33"
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "FXstreet.cz (Komerční banka)",
+     "currency": "USD",
+     "title": "Dolar dál přidává, koruna zpět nad 24,50",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212008.html",
+     "summary": "Dolar v pondělí posílil vůči euru o 0,4 % pod 1,0750 EUR/USD, nejsilněji od března 2025. Koruna ztratila 0,1 % a vrátila se nad 24,50 za euro, zlotý a forint se drží beze změny.",
+     "why": "Pokračující síla dolaru zdražuje USD/CZK a tlačí EUR/USD níž před čtvrteční ECB.",
+     "published": "2026-12-14T16:56"
+    },
     {
      "source": "FXstreet.cz (Raiffeisenbank)",
      "currency": "CZK",
@@ -287,15 +296,6 @@
      "summary": "ČSÚ potvrdil meziroční inflaci 2,4 %, ceny meziměsíčně klesly o 0,3 % díky levnějším pohonným hmotám. Služby zrychlily na 4,7 %, jádro odhadem na 3,2 %.",
      "why": "Na prosincové rozhodnutí ČNB má údaj podle analytiků minimální vliv, koruna zůstává stabilní.",
      "published": "2026-12-10T10:29"
-    },
-    {
-     "source": "FXstreet.cz",
-     "currency": "CZK",
-     "title": "Koruna přerušila prosincové oslabování",
-     "url": "https://fxstreet.cz/zpravodajstvi-211859.html",
-     "summary": "Koruna si připsala drobné zisky a drží se kolem 24,45 Kč/EUR. Trh čekal na detailní listopadovou inflaci, kde se pozornost upírá k jádru.",
-     "why": "Stabilizace u 24,45 naznačuje, že bez impulzu z ČNB koruna zůstane v úzkém pásmu.",
-     "published": "2026-12-10T09:17"
     }
    ]
   }
@@ -663,7 +663,7 @@
  },
  "summary": {
   "asOf": "2026-12-14",
-  "text": "Koruna je u 24,51 Kč/EUR (ČNB), tedy zhruba na úrovni pátku, ale dolar sílí k 22,79 Kč s indexem DXY u letošního maxima. Klíčový je čtvrtek: ECB má zvýšit na 2,75 %, ČNB spíš podrží 4 %."
+  "text": "Fixing ECB ukazuje 24,515 Kč/EUR, koruna je tak lehce slabší než v pátek (24,495); dolar posílil k 22,80 Kč, EUR/USD je u 1,075. Klíčový je čtvrtek: ECB má zvýšit na 2,75 %, ČNB spíš podrží 4 %."
  },
  "outlook": {
   "asOf": "2026-12-01",
