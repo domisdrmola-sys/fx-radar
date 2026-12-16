@@ -1,8 +1,26 @@
 {
  "news": {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-16",
   "pairs": {
    "EUR/CZK": [
+    {
+     "source": "ČSÚ",
+     "currency": "CZK",
+     "title": "Ceny průmyslových výrobců v ČR rostou o 4,7 % ročně",
+     "url": "https://csu.gov.cz/rychle-informace/indexy-cen-vyrobcu-listopad-2026",
+     "summary": "Ceny průmyslových výrobců v listopadu vzrostly o 0,3 % m/m a 4,7 % r/r, stejně jako v říjnu. Ceny tržních služeb pro podniky stouply o 3,2 % r/r, stavební práce o 4,4 % r/r.",
+     "why": "Trvalý cenový tlak ve výrobě podporuje opatrný jestřábí postoj ČNB před čtvrtečním zasedáním, což koruně spíše pomáhá.",
+     "published": "2026-12-16"
+    },
+    {
+     "source": "Citfin",
+     "currency": "CZK",
+     "title": "Citfin: koruna odolává silnému dolaru, trh čeká na PMI",
+     "url": "https://www.citfin.cz/ranni-fx-zpravy/koruna-odolava-silnemu-dolaru-pmi/",
+     "summary": "Koruna se drží u 24,50 Kč/EUR, vůči dolaru kolem 22,80 Kč. Citfin čeká dnes EUR/CZK v pásmu 24,45–24,55 a EUR/USD 1,07–1,08, rizika vidí ve prospěch silnějšího dolaru.",
+     "why": "Slabší německé PMI a silný dolar by mohly koruně ubrat až k 24,60 Kč/EUR.",
+     "published": "2026-12-16"
+    },
     {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "CZK",
@@ -56,28 +74,28 @@
      "summary": "Citfin čeká EUR/CZK v pásmu 24,45–24,55 s rizikem posunu k 24,60, pokud dolar dál posílí; USD/CZK vidí mezi 22,65 a 22,95. Deficit běžného účtu ČR dosáhl v říjnu 15,4 mld. Kč.",
      "why": "Bez domácích impulzů koruna kopíruje dolar a náladu na trzích.",
      "published": "2026-12-15T07:39"
-    },
-    {
-     "source": "FXStreet (TMGM)",
-     "currency": "EUR",
-     "title": "Německý ZEW nečekaně klesl na 24",
-     "url": "https://www.tmgm.com/en-in/analysis/market-news/article/germany-zew-survey-economic-sentiment-deteriorates-to-240-in-december-202612151002",
-     "summary": "Index ekonomického sentimentu ZEW pro Německo spadl v prosinci na 24,0 z 35,6, trh čekal 31,0. Analytici jsou k výhledu německé ekonomiky opatrnější.",
-     "why": "Slabší nálada v Německu dál tíží euro vůči dolaru.",
-     "published": "2026-12-15"
-    },
-    {
-     "source": "AP",
-     "currency": "USD",
-     "title": "Wall Street smazala ranní zisky a spadla o 1 %",
-     "url": "https://www.wptf.com/2026/12/14/the-closing-bell-us-stocks-sink-after-an-early-gain-quickly-evaporates/",
-     "summary": "S&P 500 v pondělí ztratil 1,2 %, Dow 1 % a Nasdaq 1,2 %, nejvíc táhly dolů banky kvůli obavám z vyšších sazeb. Výnos 10letého Treasury klesl na 4,86 %.",
-     "why": "Slabé akcie zvyšují averzi k riziku, což obvykle oslabuje korunu a zlotý a podporuje dolar.",
-     "published": "2026-12-14T22:31"
     }
    ],
    "USD/CZK": [
     {
+     "source": "Investing.com",
+     "currency": "USD",
+     "title": "Dolar drží 21měsíční maximum, trh sází na lednové zvýšení Fedu",
+     "url": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
+     "summary": "Dolarový index v asijské seanci přidal asi 0,2 % na nejvyšší úroveň od března 2025. Podle CME FedWatch trh přisuzuje lednovému zvýšení sazeb Fedu zhruba 81% pravděpodobnost, euro ztrácelo kolem 0,2 %.",
+     "why": "Sázky na další zvýšení sazeb Fedu tlačí EUR/USD dolů a zdražují dolar vůči koruně.",
+     "published": "2026-12-16"
+    },
+    {
+     "source": "Citfin",
+     "currency": "CZK",
+     "title": "Citfin: koruna odolává silnému dolaru, trh čeká na PMI",
+     "url": "https://www.citfin.cz/ranni-fx-zpravy/koruna-odolava-silnemu-dolaru-pmi/",
+     "summary": "Koruna se drží u 24,50 Kč/EUR, vůči dolaru kolem 22,80 Kč. Citfin čeká dnes EUR/CZK v pásmu 24,45–24,55 a EUR/USD 1,07–1,08, rizika vidí ve prospěch silnějšího dolaru.",
+     "why": "Slabší německé PMI a silný dolar by mohly koruně ubrat až k 24,60 Kč/EUR.",
+     "published": "2026-12-16"
+    },
+    {
      "source": "Yahoo Finance",
      "currency": "USD",
      "title": "Dow ztrácí přes 1 %, dolar u maxim tíží bitcoin",
@@ -130,27 +148,27 @@
      "summary": "Koruna je v úterý ráno lehce nad 24,50 Kč/EUR, kde dealeři ČSOB vidí silnou technickou rezistenci. Tlačí ji horší globální nálada a sílící dolar; pokles plynu k 70 EUR/MWh to podle nich nevyváží.",
      "why": "Pokud pokračuje výprodej amerických akcií, prodejní tlak na korunu zesílí a EUR/CZK i USD/CZK mohou dál růst.",
      "published": "2026-12-15T08:36"
-    },
-    {
-     "source": "FXstreet.cz (Citfin)",
-     "currency": "CZK",
-     "title": "Citfin: koruna bez domácích dat, sleduje dolar",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212020.html",
-     "summary": "Citfin čeká EUR/CZK v pásmu 24,45–24,55 s rizikem posunu k 24,60, pokud dolar dál posílí; USD/CZK vidí mezi 22,65 a 22,95. Deficit běžného účtu ČR dosáhl v říjnu 15,4 mld. Kč.",
-     "why": "Bez domácích impulzů koruna kopíruje dolar a náladu na trzích.",
-     "published": "2026-12-15T07:39"
-    },
-    {
-     "source": "FinScans (FXStreet)",
-     "currency": "USD",
-     "title": "Dolarový index na novém 21měsíčním maximu u 106",
-     "url": "https://finscans.com/news/2026/12/15/usdjpy-holds-near-16200-as-dollar-index-hits-21-month-high",
-     "summary": "Dolarový index v úterý vystoupal na nové 21měsíční maximum kolem 106,00. Trhy oceňují dvě další zvýšení sazeb Fedu v roce 2027.",
-     "why": "Silný dolar tlačí EUR/USD níž a zdražuje dolar vůči koruně.",
-     "published": "2026-12-15"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "Investing.com",
+     "currency": "USD",
+     "title": "Dolar drží 21měsíční maximum, trh sází na lednové zvýšení Fedu",
+     "url": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
+     "summary": "Dolarový index v asijské seanci přidal asi 0,2 % na nejvyšší úroveň od března 2025. Podle CME FedWatch trh přisuzuje lednovému zvýšení sazeb Fedu zhruba 81% pravděpodobnost, euro ztrácelo kolem 0,2 %.",
+     "why": "Sázky na další zvýšení sazeb Fedu tlačí EUR/USD dolů a zdražují dolar vůči koruně.",
+     "published": "2026-12-16"
+    },
+    {
+     "source": "Citfin",
+     "currency": "CZK",
+     "title": "Citfin: koruna odolává silnému dolaru, trh čeká na PMI",
+     "url": "https://www.citfin.cz/ranni-fx-zpravy/koruna-odolava-silnemu-dolaru-pmi/",
+     "summary": "Koruna se drží u 24,50 Kč/EUR, vůči dolaru kolem 22,80 Kč. Citfin čeká dnes EUR/CZK v pásmu 24,45–24,55 a EUR/USD 1,07–1,08, rizika vidí ve prospěch silnějšího dolaru.",
+     "why": "Slabší německé PMI a silný dolar by mohly koruně ubrat až k 24,60 Kč/EUR.",
+     "published": "2026-12-16"
+    },
     {
      "source": "Yahoo Finance",
      "currency": "USD",
@@ -204,27 +222,18 @@
      "summary": "Dolarový index v úterý vystoupal na nové 21měsíční maximum kolem 106,00. Trhy oceňují dvě další zvýšení sazeb Fedu v roce 2027.",
      "why": "Silný dolar tlačí EUR/USD níž a zdražuje dolar vůči koruně.",
      "published": "2026-12-15"
-    },
-    {
-     "source": "FXStreet (TMGM)",
-     "currency": "EUR",
-     "title": "Německý ZEW nečekaně klesl na 24",
-     "url": "https://www.tmgm.com/en-in/analysis/market-news/article/germany-zew-survey-economic-sentiment-deteriorates-to-240-in-december-202612151002",
-     "summary": "Index ekonomického sentimentu ZEW pro Německo spadl v prosinci na 24,0 z 35,6, trh čekal 31,0. Analytici jsou k výhledu německé ekonomiky opatrnější.",
-     "why": "Slabší nálada v Německu dál tíží euro vůči dolaru.",
-     "published": "2026-12-15"
-    },
-    {
-     "source": "AP",
-     "currency": "USD",
-     "title": "Wall Street smazala ranní zisky a spadla o 1 %",
-     "url": "https://www.wptf.com/2026/12/14/the-closing-bell-us-stocks-sink-after-an-early-gain-quickly-evaporates/",
-     "summary": "S&P 500 v pondělí ztratil 1,2 %, Dow 1 % a Nasdaq 1,2 %, nejvíc táhly dolů banky kvůli obavám z vyšších sazeb. Výnos 10letého Treasury klesl na 4,86 %.",
-     "why": "Slabé akcie zvyšují averzi k riziku, což obvykle oslabuje korunu a zlotý a podporuje dolar.",
-     "published": "2026-12-14T22:31"
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "Investing.com",
+     "currency": "USD",
+     "title": "Dolar drží 21měsíční maximum, trh sází na lednové zvýšení Fedu",
+     "url": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
+     "summary": "Dolarový index v asijské seanci přidal asi 0,2 % na nejvyšší úroveň od března 2025. Podle CME FedWatch trh přisuzuje lednovému zvýšení sazeb Fedu zhruba 81% pravděpodobnost, euro ztrácelo kolem 0,2 %.",
+     "why": "Sázky na další zvýšení sazeb Fedu tlačí EUR/USD dolů a zdražují dolar vůči koruně.",
+     "published": "2026-12-16"
+    },
     {
      "source": "FXstreet.cz (Komerční banka)",
      "currency": "CZK",
@@ -287,15 +296,6 @@
      "summary": "Koruna v pondělí ztratila 5 haléřů na 24,53 Kč/EUR a vůči dolaru 13 haléřů na 22,83 Kč/USD. Od začátku listopadu oslabila zhruba o 0,8 %, podle analytika Jaroslava Tupého jde zatím o postupnou korekci.",
      "why": "Zdrženlivost ČNB s dalším zvyšováním sazeb a čekané zvýšení u ECB zužují úrokový diferenciál a drží EUR/CZK nad 24,50.",
      "published": "2026-12-14T17:00"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "USD",
-     "title": "Dolar dál přidává, koruna zpět nad 24,50",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212008.html",
-     "summary": "Dolar v pondělí posílil vůči euru o 0,4 % pod 1,0750 EUR/USD, nejsilněji od března 2025. Koruna ztratila 0,1 % a vrátila se nad 24,50 za euro, zlotý a forint se drží beze změny.",
-     "why": "Pokračující síla dolaru zdražuje USD/CZK a tlačí EUR/USD níž před čtvrteční ECB.",
-     "published": "2026-12-14T16:56"
     }
    ]
   }
@@ -662,8 +662,8 @@
   }
  },
  "summary": {
-  "asOf": "2026-12-15",
-  "text": "Koruna se drží u 24,49 Kč/EUR (fixing ECB 24,494), vůči dolaru 22,80 Kč, euro je na 1,0733 USD poblíž 21měsíčních minim. Ve čtvrtek ECB nejspíš zvedne na 2,75 % a ČNB podrží 4 %; rozhodne tón výhledu."
+  "asOf": "2026-12-16",
+  "text": "Koruna se drží u 24,49–24,50 Kč/EUR (fixing ECB 24,494), dolar je na 21měsíčních maximech a euro u 1,07 USD. Zítra ECB nejspíš zvedne na 2,75 % a ČNB podrží 4 %; rozhodne tón výhledu."
  },
  "outlook": {
   "asOf": "2026-12-01",
