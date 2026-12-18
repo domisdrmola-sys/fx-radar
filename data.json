@@ -4,6 +4,33 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "Komerční banka / FXstreet.cz",
+     "currency": "USD",
+     "title": "KB: z předvánočních zasedání vyšel vítězně dolar",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212270.html",
+     "summary": "Jaromír Gec z KB shrnuje týden: ECB zvýšila depozitní sazbu na 2,75 %, ČNB podržela 4 % a EUR/USD sklouzl k 1,068. KB čeká pauzu ECB s riziky dalšího zvýšení v dubnu či červnu 2027 a ČNB na 4 % po celý rok 2027.",
+     "why": "Silnější dolar tlačí EUR/USD níž a drží USD/CZK nad 22,90.",
+     "published": "2026-12-18T17:39"
+    },
+    {
+     "source": "FXstreet.cz (Patria Online)",
+     "currency": "CZK",
+     "title": "Koruna končí týden téměř beze změny",
+     "url": "https://www.fxstreet.cz/forex-koruna-v-zaveru-tydne-zpevnila-k-euru-o-dva-halere-k-dolaru-o-dva-halere-klesla.html",
+     "summary": "V 17:00 koruna mírně zpevnila na 24,49 Kč/EUR a k dolaru oslabila na 22,92 Kč/USD. Podle Patrie a ČSOB zůstane spíše pod tlakem, protože zisky eura jsou dočasné.",
+     "why": "Analytici vidí pokušení trhu posunout EUR/CZK trvaleji nad 24,50.",
+     "published": "2026-12-18T17:00"
+    },
+    {
+     "source": "Bloomberg / FXstreet.cz",
+     "currency": "CZK",
+     "title": "Českým dluhopisům hrozí odliv po vyřazení z indexu",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212264.html",
+     "summary": "JPMorgan v únoru 2027 nejspíš vyřadí české státní dluhopisy z indexu GBI-EM, kde mají váhu přes 4 %. ING odhaduje odliv zahraničních peněz až 15,8 mld. USD (asi 360 mld. Kč), UBS kolem 10 mld. USD.",
+     "why": "Odliv kapitálu by mohl oslabit korunu a rozšířit spread českých dluhopisů vůči Bundu i Polsku.",
+     "published": "2026-12-18T15:16"
+    },
+    {
      "source": "ČSOB / FXstreet.cz",
      "currency": "CZK",
      "title": "ČSOB: koruna si jen dočasně oddychla",
@@ -47,36 +74,36 @@
      "summary": "Index GfK/NIM na leden klesl na −31,2 z revidovaných −30,1, hůř než očekávaných −29,6. Důvodem jsou drahé energie a potraviny.",
      "why": "Slabá spotřeba v Německu tlumí výhled růstu eurozóny a mírně brzdí euro.",
      "published": "2026-12-18T08:11"
+    }
+   ],
+   "USD/CZK": [
+    {
+     "source": "24/7 Wall St.",
+     "currency": "USD",
+     "title": "Hammack čeká v roce 2027 ještě několik zvýšení",
+     "url": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/",
+     "summary": "Šéfka clevelandského Fedu Beth Hammacková uvedla, že Fed bude muset v roce 2027 zvýšit sazby ještě několikrát, aby inflaci včas vrátil k cíli. Varovala před inflační mentalitou domácností a firem.",
+     "why": "Další jestřábí hlas z Fedu podporuje dolar proti euru i koruně.",
+     "published": "2026-12-18T18:43"
     },
     {
-     "source": "Reuters (WTVB)",
-     "currency": "EUR",
-     "title": "Členové ECB nechávají další zvýšení na stole",
-     "url": "https://wtvbam.com/2026/12/18/ecb-policymakers-put-further-rate-hike-on-the-table/",
-     "summary": "Kocher a Kazimír po čtvrtečním zvýšení připustili další utažení v příštím roce, rozhodnutí ale bude záviset na mzdových dohodách a přecenění na přelomu roku. Kazimír i Kaasik varují před ukvapeností, resp. před mzdovým tlakem.",
-     "why": "Udržování jestřábí možnosti podporuje euro vůči dolaru i koruně.",
-     "published": "2026-12-18"
+     "source": "Komerční banka / FXstreet.cz",
+     "currency": "USD",
+     "title": "KB: z předvánočních zasedání vyšel vítězně dolar",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212270.html",
+     "summary": "Jaromír Gec z KB shrnuje týden: ECB zvýšila depozitní sazbu na 2,75 %, ČNB podržela 4 % a EUR/USD sklouzl k 1,068. KB čeká pauzu ECB s riziky dalšího zvýšení v dubnu či červnu 2027 a ČNB na 4 % po celý rok 2027.",
+     "why": "Silnější dolar tlačí EUR/USD níž a drží USD/CZK nad 22,90.",
+     "published": "2026-12-18T17:39"
     },
     {
      "source": "FXstreet.cz (Patria Online)",
      "currency": "CZK",
-     "title": "Koruna k euru stagnovala, k dolaru zpevnila",
-     "url": "https://www.fxstreet.cz/forex-koruna-stagnovala-k-euru-a-zpevnila-k-dolaru-17122026.html",
-     "summary": "Koruna v 17:00 zůstala na 24,51 Kč/EUR a k dolaru zpevnila o 4 haléře na 22,90 Kč/USD. Analytička KB Jana Steckerová po rozhodnutí ČNB uvedla, že rizika jsou podle ní stále vychýlena k dalšímu utažení politiky.",
-     "why": "Řeči o možném dalším zvýšení sazeb ČNB drží korunu stabilní u 24,50 za euro.",
-     "published": "2026-12-17T17:00"
+     "title": "Koruna končí týden téměř beze změny",
+     "url": "https://www.fxstreet.cz/forex-koruna-v-zaveru-tydne-zpevnila-k-euru-o-dva-halere-k-dolaru-o-dva-halere-klesla.html",
+     "summary": "V 17:00 koruna mírně zpevnila na 24,49 Kč/EUR a k dolaru oslabila na 22,92 Kč/USD. Podle Patrie a ČSOB zůstane spíše pod tlakem, protože zisky eura jsou dočasné.",
+     "why": "Analytici vidí pokušení trhu posunout EUR/CZK trvaleji nad 24,50.",
+     "published": "2026-12-18T17:00"
     },
-    {
-     "source": "FXstreet.cz",
-     "currency": "CZK",
-     "title": "Forex: koruna po dvojím zasedání beze změny u 24,50",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212213.html",
-     "summary": "ECB zvýšila sazby o 25 bb na 2,75 % a ČNB jednomyslně ponechala 4 %. Koruna se drží kolem 24,50 Kč/EUR prakticky beze změny, EUR/USD po rozhodnutí ECB sklouzl těsně pod 1,07, ale denně je stále asi o 0,3 % výš.",
-     "why": "Obě rozhodnutí odpovídala očekávání, a tak kurz koruny zůstává stabilní a euro vůči dolaru jen mírně zpevňuje.",
-     "published": "2026-12-17T16:37"
-    }
-   ],
-   "USD/CZK": [
     {
      "source": "Newsquawk",
      "currency": "USD",
@@ -85,6 +112,24 @@
      "summary": "Finální prosincový index spotřebitelské nálady Michiganské univerzity vzrostl na 56,4 (odhad 55,8, předběžně 55,7). Inflační očekávání na 1 rok zůstala na 3,5 % a na 5 let na 3,2 %.",
      "why": "Lepší nálada a stále vysoká inflační očekávání drží jestřábí Fed ve hře a podporují dolar.",
      "published": "2026-12-18T16:20"
+    },
+    {
+     "source": "CNBC",
+     "currency": "USD",
+     "title": "Williams: poptávka kvůli AI si žádá vyšší sazby",
+     "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+     "summary": "Šéf newyorského Fedu John Williams řekl, že investice do umělé inteligence vytvářejí trvalejší poptávkový šok a sazby bude nejspíš potřeba ještě zvýšit. Rozsah utažení neupřesnil.",
+     "why": "Signál dalšího zvýšení od klíčového člena FOMC podporuje dolar a tlačí na EUR/USD.",
+     "published": "2026-12-18T15:32"
+    },
+    {
+     "source": "Bloomberg / FXstreet.cz",
+     "currency": "CZK",
+     "title": "Českým dluhopisům hrozí odliv po vyřazení z indexu",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212264.html",
+     "summary": "JPMorgan v únoru 2027 nejspíš vyřadí české státní dluhopisy z indexu GBI-EM, kde mají váhu přes 4 %. ING odhaduje odliv zahraničních peněz až 15,8 mld. USD (asi 360 mld. Kč), UBS kolem 10 mld. USD.",
+     "why": "Odliv kapitálu by mohl oslabit korunu a rozšířit spread českých dluhopisů vůči Bundu i Polsku.",
+     "published": "2026-12-18T15:16"
     },
     {
      "source": "Citfin / FXstreet.cz",
@@ -103,54 +148,27 @@
      "summary": "Japonská centrální banka zvýšila sazbu o 25 bb na 1,5 % (nejvýš od roku 1995, hlasování 7:2) a slíbila další kroky. Dolarový index ve čtvrtek ztratil asi 0,5 % pod 106 a EUR/USD míří k 1,075.",
      "why": "Pokračující korekce dolaru po 21měsíčním maximu ulevuje koruně vůči USD a podporuje EUR/USD.",
      "published": "2026-12-18"
-    },
-    {
-     "source": "Reuters (WTVB)",
-     "currency": "EUR",
-     "title": "Členové ECB nechávají další zvýšení na stole",
-     "url": "https://wtvbam.com/2026/12/18/ecb-policymakers-put-further-rate-hike-on-the-table/",
-     "summary": "Kocher a Kazimír po čtvrtečním zvýšení připustili další utažení v příštím roce, rozhodnutí ale bude záviset na mzdových dohodách a přecenění na přelomu roku. Kazimír i Kaasik varují před ukvapeností, resp. před mzdovým tlakem.",
-     "why": "Udržování jestřábí možnosti podporuje euro vůči dolaru i koruně.",
-     "published": "2026-12-18"
-    },
-    {
-     "source": "TMGM",
-     "currency": "EUR",
-     "title": "Euro míří k osmé týdenní ztrátě v řadě",
-     "url": "https://www.tmgm.com/en/analysis/market-news/article/euro-heads-for-eighth-straight-weekly-loss-as-hawkish-fed-contrasts-with-cautious-ecb-202612181538",
-     "summary": "EUR/USD v pátek odpoledne klesl zpět ke 1,069 a dolarový index se drží u 106,3 blízko 21měsíčního maxima. Williams (Fed) řekl, že výhled implikuje vyšší sazby, zatímco Makhlouf a Rehn z ECB se k dalšímu zvýšení nezavazují.",
-     "why": "Kontrast jestřábího Fedu a opatrné ECB tlačí EUR/USD dolů a USD/CZK nahoru.",
-     "published": "2026-12-18"
-    },
-    {
-     "source": "Briefs.co",
-     "currency": "USD",
-     "title": "Goolsbee: tempo zvyšování sazeb závisí na návratu inflace k 2 %",
-     "url": "https://www.briefs.co/news/fed-s-goolsbee-rate-path-hinges-on-returning-inflation-to-2/",
-     "summary": "Šéf chicagského Fedu Austan Goolsbee řekl, že další zvyšování sazeb závisí na tom, zda se inflace vrací k cíli 2 %. Varoval před zhoršující se inflací ve službách a poptávkou tažené investicemi do AI.",
-     "why": "Jestřábí tón Fedu podporuje dolar vůči euru i koruně.",
-     "published": "2026-12-17T19:54"
-    },
-    {
-     "source": "FXstreet.cz (Patria Online)",
-     "currency": "CZK",
-     "title": "Koruna k euru stagnovala, k dolaru zpevnila",
-     "url": "https://www.fxstreet.cz/forex-koruna-stagnovala-k-euru-a-zpevnila-k-dolaru-17122026.html",
-     "summary": "Koruna v 17:00 zůstala na 24,51 Kč/EUR a k dolaru zpevnila o 4 haléře na 22,90 Kč/USD. Analytička KB Jana Steckerová po rozhodnutí ČNB uvedla, že rizika jsou podle ní stále vychýlena k dalšímu utažení politiky.",
-     "why": "Řeči o možném dalším zvýšení sazeb ČNB drží korunu stabilní u 24,50 za euro.",
-     "published": "2026-12-17T17:00"
-    },
-    {
-     "source": "FXstreet.cz",
-     "currency": "CZK",
-     "title": "Forex: koruna po dvojím zasedání beze změny u 24,50",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212213.html",
-     "summary": "ECB zvýšila sazby o 25 bb na 2,75 % a ČNB jednomyslně ponechala 4 %. Koruna se drží kolem 24,50 Kč/EUR prakticky beze změny, EUR/USD po rozhodnutí ECB sklouzl těsně pod 1,07, ale denně je stále asi o 0,3 % výš.",
-     "why": "Obě rozhodnutí odpovídala očekávání, a tak kurz koruny zůstává stabilní a euro vůči dolaru jen mírně zpevňuje.",
-     "published": "2026-12-17T16:37"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "24/7 Wall St.",
+     "currency": "USD",
+     "title": "Hammack čeká v roce 2027 ještě několik zvýšení",
+     "url": "https://247wallst.com/investing/2026/12/18/the-feds-hammack-sees-a-few-more-rate-hikes-in-2027/",
+     "summary": "Šéfka clevelandského Fedu Beth Hammacková uvedla, že Fed bude muset v roce 2027 zvýšit sazby ještě několikrát, aby inflaci včas vrátil k cíli. Varovala před inflační mentalitou domácností a firem.",
+     "why": "Další jestřábí hlas z Fedu podporuje dolar proti euru i koruně.",
+     "published": "2026-12-18T18:43"
+    },
+    {
+     "source": "Komerční banka / FXstreet.cz",
+     "currency": "USD",
+     "title": "KB: z předvánočních zasedání vyšel vítězně dolar",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212270.html",
+     "summary": "Jaromír Gec z KB shrnuje týden: ECB zvýšila depozitní sazbu na 2,75 %, ČNB podržela 4 % a EUR/USD sklouzl k 1,068. KB čeká pauzu ECB s riziky dalšího zvýšení v dubnu či červnu 2027 a ČNB na 4 % po celý rok 2027.",
+     "why": "Silnější dolar tlačí EUR/USD níž a drží USD/CZK nad 22,90.",
+     "published": "2026-12-18T17:39"
+    },
     {
      "source": "Newsquawk",
      "currency": "USD",
@@ -159,6 +177,15 @@
      "summary": "Finální prosincový index spotřebitelské nálady Michiganské univerzity vzrostl na 56,4 (odhad 55,8, předběžně 55,7). Inflační očekávání na 1 rok zůstala na 3,5 % a na 5 let na 3,2 %.",
      "why": "Lepší nálada a stále vysoká inflační očekávání drží jestřábí Fed ve hře a podporují dolar.",
      "published": "2026-12-18T16:20"
+    },
+    {
+     "source": "CNBC",
+     "currency": "USD",
+     "title": "Williams: poptávka kvůli AI si žádá vyšší sazby",
+     "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+     "summary": "Šéf newyorského Fedu John Williams řekl, že investice do umělé inteligence vytvářejí trvalejší poptávkový šok a sazby bude nejspíš potřeba ještě zvýšit. Rozsah utažení neupřesnil.",
+     "why": "Signál dalšího zvýšení od klíčového člena FOMC podporuje dolar a tlačí na EUR/USD.",
+     "published": "2026-12-18T15:32"
     },
     {
      "source": "Investing.com",
@@ -195,36 +222,27 @@
      "summary": "Kocher a Kazimír po čtvrtečním zvýšení připustili další utažení v příštím roce, rozhodnutí ale bude záviset na mzdových dohodách a přecenění na přelomu roku. Kazimír i Kaasik varují před ukvapeností, resp. před mzdovým tlakem.",
      "why": "Udržování jestřábí možnosti podporuje euro vůči dolaru i koruně.",
      "published": "2026-12-18"
-    },
-    {
-     "source": "TMGM",
-     "currency": "EUR",
-     "title": "Euro míří k osmé týdenní ztrátě v řadě",
-     "url": "https://www.tmgm.com/en/analysis/market-news/article/euro-heads-for-eighth-straight-weekly-loss-as-hawkish-fed-contrasts-with-cautious-ecb-202612181538",
-     "summary": "EUR/USD v pátek odpoledne klesl zpět ke 1,069 a dolarový index se drží u 106,3 blízko 21měsíčního maxima. Williams (Fed) řekl, že výhled implikuje vyšší sazby, zatímco Makhlouf a Rehn z ECB se k dalšímu zvýšení nezavazují.",
-     "why": "Kontrast jestřábího Fedu a opatrné ECB tlačí EUR/USD dolů a USD/CZK nahoru.",
-     "published": "2026-12-18"
-    },
-    {
-     "source": "Briefs.co",
-     "currency": "USD",
-     "title": "Goolsbee: tempo zvyšování sazeb závisí na návratu inflace k 2 %",
-     "url": "https://www.briefs.co/news/fed-s-goolsbee-rate-path-hinges-on-returning-inflation-to-2/",
-     "summary": "Šéf chicagského Fedu Austan Goolsbee řekl, že další zvyšování sazeb závisí na tom, zda se inflace vrací k cíli 2 %. Varoval před zhoršující se inflací ve službách a poptávkou tažené investicemi do AI.",
-     "why": "Jestřábí tón Fedu podporuje dolar vůči euru i koruně.",
-     "published": "2026-12-17T19:54"
-    },
-    {
-     "source": "FXstreet.cz",
-     "currency": "CZK",
-     "title": "Forex: koruna po dvojím zasedání beze změny u 24,50",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212213.html",
-     "summary": "ECB zvýšila sazby o 25 bb na 2,75 % a ČNB jednomyslně ponechala 4 %. Koruna se drží kolem 24,50 Kč/EUR prakticky beze změny, EUR/USD po rozhodnutí ECB sklouzl těsně pod 1,07, ale denně je stále asi o 0,3 % výš.",
-     "why": "Obě rozhodnutí odpovídala očekávání, a tak kurz koruny zůstává stabilní a euro vůči dolaru jen mírně zpevňuje.",
-     "published": "2026-12-17T16:37"
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "FXstreet.cz (Patria Online)",
+     "currency": "CZK",
+     "title": "Koruna končí týden téměř beze změny",
+     "url": "https://www.fxstreet.cz/forex-koruna-v-zaveru-tydne-zpevnila-k-euru-o-dva-halere-k-dolaru-o-dva-halere-klesla.html",
+     "summary": "V 17:00 koruna mírně zpevnila na 24,49 Kč/EUR a k dolaru oslabila na 22,92 Kč/USD. Podle Patrie a ČSOB zůstane spíše pod tlakem, protože zisky eura jsou dočasné.",
+     "why": "Analytici vidí pokušení trhu posunout EUR/CZK trvaleji nad 24,50.",
+     "published": "2026-12-18T17:00"
+    },
+    {
+     "source": "Bloomberg / FXstreet.cz",
+     "currency": "CZK",
+     "title": "Českým dluhopisům hrozí odliv po vyřazení z indexu",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212264.html",
+     "summary": "JPMorgan v únoru 2027 nejspíš vyřadí české státní dluhopisy z indexu GBI-EM, kde mají váhu přes 4 %. ING odhaduje odliv zahraničních peněz až 15,8 mld. USD (asi 360 mld. Kč), UBS kolem 10 mld. USD.",
+     "why": "Odliv kapitálu by mohl oslabit korunu a rozšířit spread českých dluhopisů vůči Bundu i Polsku.",
+     "published": "2026-12-18T15:16"
+    },
     {
      "source": "ČSOB / FXstreet.cz",
      "currency": "CZK",
@@ -278,24 +296,6 @@
      "summary": "Analytik Adam Fuchs upozorňuje, že po zvýšení ECB se úrokový náskok Polska (NBP drží 3,75 %) zúží asi na 100 bb, což je při schodku rozpočtu kolem 7 % HDP málo. Při jestřábí ECB nevylučuje růst EUR/PLN k 4,58.",
      "why": "Užší úrokový diferenciál může oslabit zlotý, a tedy snížit PLN/CZK.",
      "published": "2026-12-17T14:17"
-    },
-    {
-     "source": "FXstreet.cz (Reuters, ČTK)",
-     "currency": "PLN",
-     "title": "WIIW: Polsko patří mezi rozpočtově nejzranitelnější",
-     "url": "https://www.fxstreet.cz/wiiw-stredni-evropa-celi-tlaku-na-rozpocty.html",
-     "summary": "Vídeňský institut WIIW řadí Polsko se schodkem kolem 7 % HDP spolu s Rumunskem a Maďarskem k zemím nejcitlivějším na dražší financování. Česko podle něj vyšší náklady na dluh zvládne lépe.",
-     "why": "Fiskální riziko je dlouhodobá zátěž pro zlotý, což může PLN/CZK spíše tlačit níž.",
-     "published": "2026-12-16T16:10"
-    },
-    {
-     "source": "ČSOB / FXstreet.cz",
-     "currency": "CZK",
-     "title": "ČSOB: koruna u 24,50 čeká na ČNB",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212094.html",
-     "summary": "Koruna se drží kolem 24,50 Kč/EUR, levnější plyn a ropa jí nepomáhají a hlavním zdrojem výkyvů je nálada na akciových trzích. ČSOB nečeká od zítřejší ČNB změnu sazeb ani signál obratu.",
-     "why": "Pokud ČNB jen potvrdí pauzu, zůstane EUR/CZK hlavně v rukou globálního sentimentu.",
-     "published": "2026-12-16T09:22"
     }
    ]
   }
@@ -340,7 +340,7 @@
     "next": "2027-01-27",
     "bias": "jestřábí; po prosincovém zvýšení dot plot signalizuje další zvýšení v roce 2027",
     "outlook6m": "Fed 9. 12. 2026 jednomyslně (12:0) zvýšil pásmo o 25 bb na 4,00–4,25 %, druhé zvýšení letos po září. Medián projekcí vidí sazbu 4,6 % na konci roku 2027 (asi dvě další zvýšení), jádrovou PCE inflaci 2,7 % a růst HDP 2,5 %.",
-    "expect": "Další zasedání FOMC končí 27. 1. 2027. Předseda Warsh označil trh práce za vyvážený a inflaci za příliš vysokou; 17 z 18 členů čeká sazby na konci roku 2027 výš než dnes.",
+    "expect": "Další zasedání FOMC končí 27. 1. 2027. Předseda Warsh označil trh práce za vyvážený a inflaci za příliš vysokou; 17 z 18 členů čeká sazby na konci roku 2027 výš než dnes. 18. 12. Williams (NY Fed) i Hammacková (Cleveland) uvedli, že sazby bude v roce 2027 nejspíš nutné dál zvýšit.",
     "drivers": "CPI/PCE, trh práce, dlouhé výnosy amerických dluhopisů, ropa, fiskální politika, finanční podmínky a geopolitika.",
     "url": "https://www.federalreserve.gov/monetarypolicy.htm",
     "source": "Fed – rozhodnutí FOMC 9. 12. 2026 (StockAnalysis, CNBC)"
@@ -733,7 +733,7 @@
  },
  "summary": {
   "asOf": "2026-12-18",
-  "text": "Koruna se drží u 24,50 Kč/EUR (fixing ECB, za týden téměř beze změny). Dolar odpoledne znovu sílí po lepší náladě v USA a jestřábím Fedu, EUR/USD u 1,069 míří k osmé týdenní ztrátě."
+  "text": "Koruna končí týden u 24,49 Kč/EUR (fixing ECB 24,50), za týden téměř beze změny. Dolar sílí po jestřábích slovech Williamse a Hammackové o dalším zvýšení sazeb Fedu; EUR/USD klesl k 1,068."
  },
  "outlook": {
   "asOf": "2026-12-01",
