@@ -1,8 +1,17 @@
 {
  "news": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "pairs": {
    "EUR/CZK": [
+    {
+     "source": "FXstreet.cz / Citfin",
+     "currency": "CZK",
+     "title": "Dolar útočí na 23 korun, týden rozhodne americká PCE",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212286.html",
+     "summary": "Koruna vstupuje do týdne u 24,50 EUR/CZK a 22,93 USD/CZK; dolarový index posílil osmý týden v řadě. Ve středu vyjde americká inflace PCE a HDP, ke konci roku řídne likvidita.",
+     "why": "Silnější PCE by podpořila lednové zvýšení Fedu a tlačila USD/CZK nad 23.",
+     "published": "2026-12-21T07:26"
+    },
     {
      "source": "Komerční banka / FXstreet.cz",
      "currency": "USD",
@@ -65,18 +74,36 @@
      "summary": "Koruna se po jednomyslném rozhodnutí ČNB ponechat 4 % držela u 24,50 Kč/EUR a k dolaru krátce zpevnila pod 22,90. V 1Q27 bude ČNB podle Citfinu volit mezi pauzou a zvýšením, pauza je o něco pravděpodobnější.",
      "why": "Citfin čeká klidný den v pásmu 24,45–24,55 Kč/EUR, u dolaru vidí rizika spíše směrem k silnějšímu USD.",
      "published": "2026-12-18T08:12"
-    },
-    {
-     "source": "Reuters / Investing.com",
-     "currency": "EUR",
-     "title": "Německá spotřebitelská nálada se v lednu zhorší",
-     "url": "https://www.investing.com/news/economic-indicators/german-consumer-mood-set-to-sour-again-in-january-survey-finds-5094364",
-     "summary": "Index GfK/NIM na leden klesl na −31,2 z revidovaných −30,1, hůř než očekávaných −29,6. Důvodem jsou drahé energie a potraviny.",
-     "why": "Slabá spotřeba v Německu tlumí výhled růstu eurozóny a mírně brzdí euro.",
-     "published": "2026-12-18T08:11"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "EconoTimes",
+     "currency": "USD",
+     "title": "Dolar v Asii mírně slábne před inflací PCE",
+     "url": "https://econotimes.com/Asia-Roundup-Dollar-softer-against-major-peers-after-recent-appreciation-Asian-shares-gain-Gold-holds-steady-Dec-21st-2026-1788326",
+     "summary": "Dolarový index ráno ztrácí 0,1 % na 106,31 a euro mírně roste. Anketa Reuters čeká jádrovou PCE inflaci za listopad 3,3 % r/r; trhy počítají se dvěma zvýšeními Fedu v roce 2027.",
+     "why": "Vybírání zisků po růstu dolaru dává EUR/USD krátký oddech, směr určí středeční data.",
+     "published": "2026-12-21T08:15"
+    },
+    {
+     "source": "FXstreet.cz / Citfin",
+     "currency": "CZK",
+     "title": "Dolar útočí na 23 korun, týden rozhodne americká PCE",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212286.html",
+     "summary": "Koruna vstupuje do týdne u 24,50 EUR/CZK a 22,93 USD/CZK; dolarový index posílil osmý týden v řadě. Ve středu vyjde americká inflace PCE a HDP, ke konci roku řídne likvidita.",
+     "why": "Silnější PCE by podpořila lednové zvýšení Fedu a tlačila USD/CZK nad 23.",
+     "published": "2026-12-21T07:26"
+    },
+    {
+     "source": "Saxo",
+     "currency": "EUR",
+     "title": "Euro ztrácí devátý týden v řadě, spekulanti nejvíc proti euru od 2020",
+     "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-21-december-2026-21122026",
+     "summary": "EUR/USD v pátek klesl o 0,53 % a uzavřel devátý ztrátový týden; pákové fondy mají nejvíce krátkých pozic na euru od března 2020. Dolarový index rostl osmý týden po sobě.",
+     "why": "Extrémní short pozice na euru zvyšují riziko korekce EUR/USD vzhůru, trend ale zůstává dolarový.",
+     "published": "2026-12-21"
+    },
     {
      "source": "24/7 Wall St.",
      "currency": "USD",
@@ -121,36 +148,27 @@
      "summary": "Šéf newyorského Fedu John Williams řekl, že investice do umělé inteligence vytvářejí trvalejší poptávkový šok a sazby bude nejspíš potřeba ještě zvýšit. Rozsah utažení neupřesnil.",
      "why": "Signál dalšího zvýšení od klíčového člena FOMC podporuje dolar a tlačí na EUR/USD.",
      "published": "2026-12-18T15:32"
-    },
-    {
-     "source": "Bloomberg / FXstreet.cz",
-     "currency": "CZK",
-     "title": "Českým dluhopisům hrozí odliv po vyřazení z indexu",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212264.html",
-     "summary": "JPMorgan v únoru 2027 nejspíš vyřadí české státní dluhopisy z indexu GBI-EM, kde mají váhu přes 4 %. ING odhaduje odliv zahraničních peněz až 15,8 mld. USD (asi 360 mld. Kč), UBS kolem 10 mld. USD.",
-     "why": "Odliv kapitálu by mohl oslabit korunu a rozšířit spread českých dluhopisů vůči Bundu i Polsku.",
-     "published": "2026-12-18T15:16"
-    },
-    {
-     "source": "Citfin / FXstreet.cz",
-     "currency": "CZK",
-     "title": "Citfin: koruna po ČNB klidná, dnes čeká 24,45–24,55",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212224.html",
-     "summary": "Koruna se po jednomyslném rozhodnutí ČNB ponechat 4 % držela u 24,50 Kč/EUR a k dolaru krátce zpevnila pod 22,90. V 1Q27 bude ČNB podle Citfinu volit mezi pauzou a zvýšením, pauza je o něco pravděpodobnější.",
-     "why": "Citfin čeká klidný den v pásmu 24,45–24,55 Kč/EUR, u dolaru vidí rizika spíše směrem k silnějšímu USD.",
-     "published": "2026-12-18T08:12"
-    },
-    {
-     "source": "FXStreet (TMGM)",
-     "currency": "USD",
-     "title": "BoJ zvedla sazbu na 1,5 %, dolar dál koriguje",
-     "url": "https://www.tmgm.com/en/analysis/market-news/article/forex-today-japanese-yen-gathers-strength-after-boj-hike-us-dollar-extends-correction-202612180708",
-     "summary": "Japonská centrální banka zvýšila sazbu o 25 bb na 1,5 % (nejvýš od roku 1995, hlasování 7:2) a slíbila další kroky. Dolarový index ve čtvrtek ztratil asi 0,5 % pod 106 a EUR/USD míří k 1,075.",
-     "why": "Pokračující korekce dolaru po 21měsíčním maximu ulevuje koruně vůči USD a podporuje EUR/USD.",
-     "published": "2026-12-18"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "EconoTimes",
+     "currency": "USD",
+     "title": "Dolar v Asii mírně slábne před inflací PCE",
+     "url": "https://econotimes.com/Asia-Roundup-Dollar-softer-against-major-peers-after-recent-appreciation-Asian-shares-gain-Gold-holds-steady-Dec-21st-2026-1788326",
+     "summary": "Dolarový index ráno ztrácí 0,1 % na 106,31 a euro mírně roste. Anketa Reuters čeká jádrovou PCE inflaci za listopad 3,3 % r/r; trhy počítají se dvěma zvýšeními Fedu v roce 2027.",
+     "why": "Vybírání zisků po růstu dolaru dává EUR/USD krátký oddech, směr určí středeční data.",
+     "published": "2026-12-21T08:15"
+    },
+    {
+     "source": "Saxo",
+     "currency": "EUR",
+     "title": "Euro ztrácí devátý týden v řadě, spekulanti nejvíc proti euru od 2020",
+     "url": "https://www.home.saxo/en-hk/content/articles/macro/asia-market-quick-take-21-december-2026-21122026",
+     "summary": "EUR/USD v pátek klesl o 0,53 % a uzavřel devátý ztrátový týden; pákové fondy mají nejvíce krátkých pozic na euru od března 2020. Dolarový index rostl osmý týden po sobě.",
+     "why": "Extrémní short pozice na euru zvyšují riziko korekce EUR/USD vzhůru, trend ale zůstává dolarový.",
+     "published": "2026-12-21"
+    },
     {
      "source": "24/7 Wall St.",
      "currency": "USD",
@@ -204,27 +222,27 @@
      "summary": "Index GfK/NIM na leden klesl na −31,2 z revidovaných −30,1, hůř než očekávaných −29,6. Důvodem jsou drahé energie a potraviny.",
      "why": "Slabá spotřeba v Německu tlumí výhled růstu eurozóny a mírně brzdí euro.",
      "published": "2026-12-18T08:11"
-    },
-    {
-     "source": "FXStreet (TMGM)",
-     "currency": "USD",
-     "title": "BoJ zvedla sazbu na 1,5 %, dolar dál koriguje",
-     "url": "https://www.tmgm.com/en/analysis/market-news/article/forex-today-japanese-yen-gathers-strength-after-boj-hike-us-dollar-extends-correction-202612180708",
-     "summary": "Japonská centrální banka zvýšila sazbu o 25 bb na 1,5 % (nejvýš od roku 1995, hlasování 7:2) a slíbila další kroky. Dolarový index ve čtvrtek ztratil asi 0,5 % pod 106 a EUR/USD míří k 1,075.",
-     "why": "Pokračující korekce dolaru po 21měsíčním maximu ulevuje koruně vůči USD a podporuje EUR/USD.",
-     "published": "2026-12-18"
-    },
-    {
-     "source": "Reuters (WTVB)",
-     "currency": "EUR",
-     "title": "Členové ECB nechávají další zvýšení na stole",
-     "url": "https://wtvbam.com/2026/12/18/ecb-policymakers-put-further-rate-hike-on-the-table/",
-     "summary": "Kocher a Kazimír po čtvrtečním zvýšení připustili další utažení v příštím roce, rozhodnutí ale bude záviset na mzdových dohodách a přecenění na přelomu roku. Kazimír i Kaasik varují před ukvapeností, resp. před mzdovým tlakem.",
-     "why": "Udržování jestřábí možnosti podporuje euro vůči dolaru i koruně.",
-     "published": "2026-12-18"
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "FXstreet.cz / Citfin",
+     "currency": "CZK",
+     "title": "Dolar útočí na 23 korun, týden rozhodne americká PCE",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212286.html",
+     "summary": "Koruna vstupuje do týdne u 24,50 EUR/CZK a 22,93 USD/CZK; dolarový index posílil osmý týden v řadě. Ve středu vyjde americká inflace PCE a HDP, ke konci roku řídne likvidita.",
+     "why": "Silnější PCE by podpořila lednové zvýšení Fedu a tlačila USD/CZK nad 23.",
+     "published": "2026-12-21T07:26"
+    },
+    {
+     "source": "FXStreet (analýza)",
+     "currency": "PLN",
+     "title": "Polsko před Vánoci: čeká se skok průmyslu",
+     "url": "https://www.fxstreet.com/analysis/poland-dominates-releases-ahead-of-christmas-202612210648",
+     "summary": "Analytici čekají zrychlení listopadové průmyslové výroby na 7,4 % r/r z 0,1 %, maloobchodu na 6,7 % a mezd na 5,8 % r/r. Kalendář do konce roku je jinak řídký.",
+     "why": "Silná polská data podpoří zlotý a tím PLN/CZK.",
+     "published": "2026-12-21"
+    },
     {
      "source": "FXstreet.cz (Patria Online)",
      "currency": "CZK",
@@ -278,24 +296,6 @@
      "summary": "Všech sedm členů bankovní rady hlasovalo pro ponechání sazeb na 4 %. Podle Citfinu rozhodne o případném zvýšení na 4,25 % lednové přecenění cen a jádrová inflace; snížení sazeb v 1. pololetí 2027 je nepravděpodobné.",
      "why": "Jestřábí výhled ČNB drží úrokovou podporu koruny, otevřená možnost dalšího zvýšení brání jejímu oslabení.",
      "published": "2026-12-17T15:43"
-    },
-    {
-     "source": "FXstreet.cz (ČTK)",
-     "currency": "CZK",
-     "title": "ČNB ponechala sazby na 4 %",
-     "url": "https://www.fxstreet.cz/cnb-nechala-zakladni-urokovou-sazbu-na-ctyrech-procentech.html",
-     "summary": "Bankovní rada ponechala 2T repo sazbu na 4 %, diskontní na 3 % a lombardní na 5 %, jak trh čekal. Listopadová inflace 2,4 % zůstala pod prognózou ČNB (2,7 %).",
-     "why": "Očekávaná pauza drží korunu kolem 24,50 Kč/EUR; další směr určí tón ČNB k případnému zvýšení v roce 2027.",
-     "published": "2026-12-17T14:38"
-    },
-    {
-     "source": "FXMAG",
-     "currency": "PLN",
-     "title": "Zvýšení ECB je pro zlotý spíše špatná zpráva",
-     "url": "https://www.fxmag.pl/waluty/kurs-euro-blisko-460-ebc-zdecydowal-dla-zlotego-to-raczej-zla-wiadomosc-ekspert-wydal-prognozy-dla-eurpln-eurusd-i-kurs-dolara-usdpln-kursy-walut-prognozy",
-     "summary": "Analytik Adam Fuchs upozorňuje, že po zvýšení ECB se úrokový náskok Polska (NBP drží 3,75 %) zúží asi na 100 bb, což je při schodku rozpočtu kolem 7 % HDP málo. Při jestřábí ECB nevylučuje růst EUR/PLN k 4,58.",
-     "why": "Užší úrokový diferenciál může oslabit zlotý, a tedy snížit PLN/CZK.",
-     "published": "2026-12-17T14:17"
     }
    ]
   }
@@ -565,114 +565,24 @@
   ]
  },
  "calendar": {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "note": "Časy jsou pražské. Konsenzus podle veřejných kalendářů, orientačně.",
   "items": [
    {
-    "at": "2026-12-16T10:00",
-    "country": "EA",
-    "event": "PMI zpracovatelský průmysl a služby (prosinec, předběžné)",
+    "at": "2026-12-21T10:00",
+    "country": "PL",
+    "event": "Průmyslová výroba (listopad)",
     "consensus": "",
-    "previous": "",
-    "actual": "kompozitní 51,3 (odhad 52,0); zprac. 52,1, služby 50,9",
+    "previous": "0,1 % r/r",
+    "actual": "",
     "importance": 2,
-    "why": "Lepší PMI podporuje euro a nepřímo i korunu."
-   },
-   {
-    "at": "2026-12-16T14:30",
-    "country": "US",
-    "event": "Maloobchodní tržby (listopad)",
-    "consensus": "0,0 % m/m",
-    "previous": "0,2 % m/m",
-    "actual": "0,0 % m/m; bez aut a benzínu +0,7 % (říjen rev. +0,3 %)",
-    "importance": 2,
-    "why": "Silná spotřeba posiluje dolar vůči euru i koruně."
-   },
-   {
-    "at": "2026-12-17T10:00",
-    "country": "DE",
-    "event": "Index Ifo podnikatelské nálady (prosinec)",
-    "consensus": "90,8",
-    "previous": "90,6",
-    "actual": "90,7; očekávání 91,5",
-    "importance": 2,
-    "why": "Lepší nálada německých firem podporuje euro."
-   },
-   {
-    "at": "2026-12-17T14:15",
-    "country": "EA",
-    "event": "ECB: rozhodnutí o sazbách a nová prognóza",
-    "consensus": "2,75 %",
-    "previous": "2,50 % (depozitní)",
-    "actual": "zvýšení o 25 bb na 2,75 % (depozitní)",
-    "importance": 3,
-    "why": "Zvýšení sazeb a jestřábí tón podpoří euro."
-   },
-   {
-    "at": "2026-12-17T14:30",
-    "country": "CZ",
-    "event": "ČNB: rozhodnutí o sazbách",
-    "consensus": "4,00 %",
-    "previous": "4,00 %",
-    "actual": "beze změny, 4,00 %",
-    "importance": 3,
-    "why": "Jestřábí signál ČNB by podpořil korunu."
-   },
-   {
-    "at": "2026-12-17T14:30",
-    "country": "US",
-    "event": "Nové žádosti o podporu v nezaměstnanosti",
-    "consensus": "195 tis.",
-    "previous": "",
-    "actual": "181 tis.",
-    "importance": 1,
-    "why": ""
-   },
-   {
-    "at": "2026-12-17T14:30",
-    "country": "US",
-    "event": "Index Philly Fed (prosinec)",
-    "consensus": "12,3",
-    "previous": "",
-    "actual": "2,3",
-    "importance": 2,
-    "why": "Slabší průmysl snižuje tlak na Fed a oslabuje dolar."
-   },
-   {
-    "at": "2026-12-18T08:00",
-    "country": "DE",
-    "event": "Spotřebitelská důvěra GfK (leden)",
-    "consensus": "−29,6",
-    "previous": "−30,1 (rev.)",
-    "actual": "−31,2",
-    "importance": 1,
-    "why": ""
-   },
-   {
-    "at": "2026-12-18T08:00",
-    "country": "DE",
-    "event": "Ceny výrobců PPI (listopad)",
-    "consensus": "",
-    "previous": "8,1 % r/r",
-    "actual": "8,5 % r/r",
-    "importance": 1,
-    "why": ""
-   },
-   {
-    "at": "2026-12-18T16:00",
-    "country": "US",
-    "event": "Spotřebitelská nálada Michiganské univerzity (prosinec, finální)",
-    "consensus": "55,7",
-    "previous": "55,7 (předběžně)",
-    "actual": "56,4; inflační očekávání 1R 3,5 %, 5R 3,2 %",
-    "importance": 2,
-    "why": "Vyšší inflační očekávání domácností by podpořila jestřábí Fed a dolar."
+    "why": "Silnější průmysl podporuje zlotý a tím PLN/CZK."
    },
    {
     "at": "2026-12-23T14:30",
     "country": "US",
     "event": "HDP 3Q (3. odhad) a deflátor PCE (listopad)",
-    "consensus": "",
+    "consensus": "jádro PCE 3,3 % r/r",
     "previous": "",
     "actual": "",
     "importance": 2,
@@ -732,8 +642,8 @@
   }
  },
  "summary": {
-  "asOf": "2026-12-18",
-  "text": "Koruna končí týden u 24,49 Kč/EUR (fixing ECB 24,50), za týden téměř beze změny. Dolar sílí po jestřábích slovech Williamse a Hammackové o dalším zvýšení sazeb Fedu; EUR/USD klesl k 1,068."
+  "asOf": "2026-12-21",
+  "text": "Koruna vstupuje do týdne u 24,50 Kč/EUR (páteční fixing ECB), dolar se drží těsně pod 23 Kč. Klíčová je středeční americká inflace PCE (jádro čekáno 3,3 %): vyšší číslo by posílilo sázky na zvýšení Fedu a dolar."
  },
  "outlook": {
   "asOf": "2026-12-01",
