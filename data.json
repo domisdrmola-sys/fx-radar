@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "Kurzy.cz",
+     "currency": "CZK",
+     "title": "Euro odpoledne silnější, dolar ztrácí i vůči koruně",
+     "url": "https://zpravy.kurzy.cz/886626-souhrn-21-12-evropa-a-us-v-plusech-bcpp-v-plusu-diky-zbrojarum-a-bankam-euro-silnejsi-ropa/",
+     "summary": "Koruna byla v pondělí vůči euru relativně klidná a vůči dolaru posílila; euro po ranní pauze přidalo k dolaru. Akcie v Evropě i USA rostly, ropa se držela kolem 89,5 USD.",
+     "why": "Ústup dolaru z 21měsíčních maxim před inflací PCE stahuje USD/CZK pod 23 Kč.",
+     "published": "2026-12-21T17:04"
+    },
+    {
      "source": "Ministerstvo financí / Kurzy.cz",
      "currency": "CZK",
      "title": "Vláda ukončí regulaci cen pohonných hmot a slevu na naftě",
@@ -65,18 +74,18 @@
      "summary": "Koruně ve čtvrtek pomohly lepší akcie a růst EUR/USD díky nižším rizikovým prémiím francouzských dluhopisů; jednání ČNB trh neovlivnilo. ČSOB čeká, že tlak na korunu vydrží.",
      "why": "Analytici připouštějí posun EUR/CZK nad 24,50, pokud rally eura a akcií vyprchá.",
      "published": "2026-12-18T09:21"
-    },
-    {
-     "source": "FXstreet.cz (Komerční banka)",
-     "currency": "CZK",
-     "title": "KB: ČNB podrží 4 % celý příští rok, prostor pro korunu je malý",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212227.html",
-     "summary": "Analytička KB čeká, že ČNB nechá repo sazbu na 4 % po celý rok 2027, inflace v lednu přesáhne 3 % a v únoru vyvrcholí blízko 3,7 %. Koruna se drží u 24,50 EUR/CZK, zlotý mírně zpevnil k 4,46 EUR/PLN.",
-     "why": "Stabilní sazby ČNB bez dalšího zvýšení omezují prostor pro posílení koruny pod 24,50.",
-     "published": "2026-12-18T09:12"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "Kurzy.cz",
+     "currency": "CZK",
+     "title": "Euro odpoledne silnější, dolar ztrácí i vůči koruně",
+     "url": "https://zpravy.kurzy.cz/886626-souhrn-21-12-evropa-a-us-v-plusech-bcpp-v-plusu-diky-zbrojarum-a-bankam-euro-silnejsi-ropa/",
+     "summary": "Koruna byla v pondělí vůči euru relativně klidná a vůči dolaru posílila; euro po ranní pauze přidalo k dolaru. Akcie v Evropě i USA rostly, ropa se držela kolem 89,5 USD.",
+     "why": "Ústup dolaru z 21měsíčních maxim před inflací PCE stahuje USD/CZK pod 23 Kč.",
+     "published": "2026-12-21T17:04"
+    },
     {
      "source": "Bloomberg / FXstreet.cz",
      "currency": "USD",
@@ -139,18 +148,18 @@
      "summary": "Jaromír Gec z KB shrnuje týden: ECB zvýšila depozitní sazbu na 2,75 %, ČNB podržela 4 % a EUR/USD sklouzl k 1,068. KB čeká pauzu ECB s riziky dalšího zvýšení v dubnu či červnu 2027 a ČNB na 4 % po celý rok 2027.",
      "why": "Silnější dolar tlačí EUR/USD níž a drží USD/CZK nad 22,90.",
      "published": "2026-12-18T17:39"
-    },
-    {
-     "source": "FXstreet.cz (Patria Online)",
-     "currency": "CZK",
-     "title": "Koruna končí týden téměř beze změny",
-     "url": "https://www.fxstreet.cz/forex-koruna-v-zaveru-tydne-zpevnila-k-euru-o-dva-halere-k-dolaru-o-dva-halere-klesla.html",
-     "summary": "V 17:00 koruna mírně zpevnila na 24,49 Kč/EUR a k dolaru oslabila na 22,92 Kč/USD. Podle Patrie a ČSOB zůstane spíše pod tlakem, protože zisky eura jsou dočasné.",
-     "why": "Analytici vidí pokušení trhu posunout EUR/CZK trvaleji nad 24,50.",
-     "published": "2026-12-18T17:00"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "Kurzy.cz",
+     "currency": "CZK",
+     "title": "Euro odpoledne silnější, dolar ztrácí i vůči koruně",
+     "url": "https://zpravy.kurzy.cz/886626-souhrn-21-12-evropa-a-us-v-plusech-bcpp-v-plusu-diky-zbrojarum-a-bankam-euro-silnejsi-ropa/",
+     "summary": "Koruna byla v pondělí vůči euru relativně klidná a vůči dolaru posílila; euro po ranní pauze přidalo k dolaru. Akcie v Evropě i USA rostly, ropa se držela kolem 89,5 USD.",
+     "why": "Ústup dolaru z 21měsíčních maxim před inflací PCE stahuje USD/CZK pod 23 Kč.",
+     "published": "2026-12-21T17:04"
+    },
     {
      "source": "Bloomberg / FXstreet.cz",
      "currency": "USD",
@@ -213,15 +222,6 @@
      "summary": "Jaromír Gec z KB shrnuje týden: ECB zvýšila depozitní sazbu na 2,75 %, ČNB podržela 4 % a EUR/USD sklouzl k 1,068. KB čeká pauzu ECB s riziky dalšího zvýšení v dubnu či červnu 2027 a ČNB na 4 % po celý rok 2027.",
      "why": "Silnější dolar tlačí EUR/USD níž a drží USD/CZK nad 22,90.",
      "published": "2026-12-18T17:39"
-    },
-    {
-     "source": "Newsquawk",
-     "currency": "USD",
-     "title": "Michiganská nálada lepší, inflační očekávání beze změny",
-     "url": "https://www.newsquawk.com/headlines/us-university-michigan-sentiment-final-564-vs-exp-558-prev-557",
-     "summary": "Finální prosincový index spotřebitelské nálady Michiganské univerzity vzrostl na 56,4 (odhad 55,8, předběžně 55,7). Inflační očekávání na 1 rok zůstala na 3,5 % a na 5 let na 3,2 %.",
-     "why": "Lepší nálada a stále vysoká inflační očekávání drží jestřábí Fed ve hře a podporují dolar.",
-     "published": "2026-12-18T16:20"
     }
    ],
    "PLN/CZK": [
@@ -242,6 +242,15 @@
      "summary": "Koruna vstupuje do týdne u 24,50 EUR/CZK a 22,93 USD/CZK; dolarový index posílil osmý týden v řadě. Ve středu vyjde americká inflace PCE a HDP, ke konci roku řídne likvidita.",
      "why": "Silnější PCE by podpořila lednové zvýšení Fedu a tlačila USD/CZK nad 23.",
      "published": "2026-12-21T07:26"
+    },
+    {
+     "source": "Investing.com",
+     "currency": "PLN",
+     "title": "Polský průmysl v listopadu nečekaně vyskočil o 9 %",
+     "url": "https://www.investing.com/news/economic-indicators/poland-industrial-output-rises-9-in-november-beats-forecast-93CH-5097632",
+     "summary": "Průmyslová výroba v Polsku vzrostla v listopadu meziročně o 9,0 %, výrazně nad očekáváním analytiků; meziměsíčně klesla o 1,0 %. Táhla ji zpracovatelská výroba (+8,9 % r/r) a energetika.",
+     "why": "Silná data podporují zlotý, a tedy mírně vyšší PLN/CZK.",
+     "published": "2026-12-21"
     },
     {
      "source": "FXStreet (analýza)",
@@ -287,15 +296,6 @@
      "summary": "Analytička KB čeká, že ČNB nechá repo sazbu na 4 % po celý rok 2027, inflace v lednu přesáhne 3 % a v únoru vyvrcholí blízko 3,7 %. Koruna se drží u 24,50 EUR/CZK, zlotý mírně zpevnil k 4,46 EUR/PLN.",
      "why": "Stabilní sazby ČNB bez dalšího zvýšení omezují prostor pro posílení koruny pod 24,50.",
      "published": "2026-12-18T09:12"
-    },
-    {
-     "source": "Citfin / FXstreet.cz",
-     "currency": "CZK",
-     "title": "Citfin: koruna po ČNB klidná, dnes čeká 24,45–24,55",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212224.html",
-     "summary": "Koruna se po jednomyslném rozhodnutí ČNB ponechat 4 % držela u 24,50 Kč/EUR a k dolaru krátce zpevnila pod 22,90. V 1Q27 bude ČNB podle Citfinu volit mezi pauzou a zvýšením, pauza je o něco pravděpodobnější.",
-     "why": "Citfin čeká klidný den v pásmu 24,45–24,55 Kč/EUR, u dolaru vidí rizika spíše směrem k silnějšímu USD.",
-     "published": "2026-12-18T08:12"
     }
    ]
   }
@@ -574,7 +574,7 @@
     "event": "Průmyslová výroba (listopad)",
     "consensus": "",
     "previous": "0,1 % r/r",
-    "actual": "",
+    "actual": "9,0 % r/r",
     "importance": 2,
     "why": "Silnější průmysl podporuje zlotý a tím PLN/CZK."
    },
@@ -643,7 +643,7 @@
  },
  "summary": {
   "asOf": "2026-12-21",
-  "text": "Koruna se drží u 24,49 Kč/EUR (kurz ČNB), dolar oslabil k 22,88 Kč. Středeční inflace PCE (jádro čekáno 3,3 %) rozhodne, zda dolar obnoví růst; vyšší číslo by posílilo sázky na zvýšení Fedu."
+  "text": "Koruna se drží u 24,49 Kč/EUR (fixing ECB), dolar odpoledne oslabil pod 22,9 Kč. Středeční inflace PCE (jádro čekáno 3,3 %) rozhodne, zda dolar obnoví růst; vyšší číslo by posílilo sázky na zvýšení Fedu."
  },
  "outlook": {
   "asOf": "2026-12-01",
