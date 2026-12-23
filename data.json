@@ -4,6 +4,24 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "Kurzy.cz",
+     "currency": "CZK",
+     "title": "Koruna oslabila k euru i dolaru, pražská burza lehce rostla",
+     "url": "https://zpravy.kurzy.cz/886905-souhrn-23-12-evropa-v-predvanocni-rustove-nalade-bcpp-lehce-v-plusu-diky-bankam-us-trhy/",
+     "summary": "Dolar po datech o americké inflaci zpevnil. Evropské akcie před svátky rostly, zatímco trhy v USA byly kvůli riziku vyšších sazeb nejisté.",
+     "why": "Dobrá nálada na evropských akciích koruně nepomohla, před svátky zůstává v mírné defenzivě.",
+     "published": "2026-12-23T17:18"
+    },
+    {
+     "source": "Komerční banka / Kurzy.cz",
+     "currency": "CZK",
+     "title": "KB: silná data z USA nahrávají lednovému zvýšení sazeb Fedu",
+     "url": "https://zpravy.kurzy.cz/886895-lepsi-nalada-v-ceskem-prumyslu-a-silna-data-z-usa-komentar/",
+     "summary": "Zlotý a forint podle KB posílily, koruna zůstala blízko otevírací úrovně. Důvěra v českém průmyslu je nejvyšší od června 2022.",
+     "why": "Lepší kondice průmyslu korunu podporuje, vyšší sazby v USA ale zájem o měny regionu tlumí.",
+     "published": "2026-12-23T15:28"
+    },
+    {
      "source": "investingLive",
      "currency": "USD",
      "title": "Jádrová PCE inflace v USA stoupla na 3,4 % podle očekávání",
@@ -56,28 +74,46 @@
      "summary": "V lednu a únoru zdraží hlavně energie: plyn v průměru o 13 %, elektřina o 6 % a teplo o 9 %. Za celý rok 2027 ČSOB odhaduje inflaci kolem 3,3 %, u služeb čeká postupné zvolnění.",
      "why": "Vyšší inflace na začátku roku drží ČNB dál od snižování sazeb, což koruně spíš pomáhá.",
      "published": "2026-12-23T08:50"
-    },
-    {
-     "source": "ČSOB / Kurzy.cz",
-     "currency": "CZK",
-     "title": "ČSOB: koruna jde do svátků v mírné defenzivě",
-     "url": "https://zpravy.kurzy.cz/886804-koruna-pred-svatky-v-lehke-defenzive/",
-     "summary": "Horší výkon akcií v úterý korunu lehce oslabil, pohyby ale byly jen kosmetické. Podobně klidné obchodování čeká ČSOB i ve středu.",
-     "why": "Bez domácích impulzů bude EUR/CZK reagovat hlavně na náladu na akciích a americká data.",
-     "published": "2026-12-23T08:49"
-    },
-    {
-     "source": "Citfin / Kurzy.cz",
-     "currency": "CZK",
-     "title": "Citfin: koruna ráno u 24,46, klid může narušit PCE",
-     "url": "https://zpravy.kurzy.cz/886801-vanocni-klid-na-trhu-muze-narusit-americka-inflace/",
-     "summary": "Koruna otevřela kolem 24,46 Kč/EUR a 22,90 Kč/USD, zlotý po úterní ztrátě asi 2,5 haléře stojí 5,51 Kč. Ve 14:30 vyjde PCE inflace: čeká se 3,7 % r/r, jádro 3,4 %.",
-     "why": "Vyšší PCE by posílila dolar a mohla korunu vrátit k 24,50 za euro, nižší by jí pomohla.",
-     "published": "2026-12-23T07:18"
     }
    ],
    "USD/CZK": [
     {
+     "source": "Kurzy.cz",
+     "currency": "CZK",
+     "title": "Koruna oslabila k euru i dolaru, pražská burza lehce rostla",
+     "url": "https://zpravy.kurzy.cz/886905-souhrn-23-12-evropa-v-predvanocni-rustove-nalade-bcpp-lehce-v-plusu-diky-bankam-us-trhy/",
+     "summary": "Dolar po datech o americké inflaci zpevnil. Evropské akcie před svátky rostly, zatímco trhy v USA byly kvůli riziku vyšších sazeb nejisté.",
+     "why": "Silnější dolar spolu se slabší korunou tlačí USD/CZK vzhůru.",
+     "published": "2026-12-23T17:18"
+    },
+    {
+     "source": "investingLive",
+     "currency": "EUR",
+     "title": "Euro testuje nejslabší úrovně od března 2025",
+     "url": "https://investinglive.com/education/eurusd-tests-its-lowest-levels-since-march-2025-sellers-remain-in-control/",
+     "summary": "EUR/USD odpoledne klesl k 1,0667. Poslední týden se kupci objevovali u 1,0662; na cestě vzhůru je první překážkou pásmo kolem 1,0700.",
+     "why": "Slabší euro vůči dolaru zvyšuje i kurz USD/CZK.",
+     "published": "2026-12-23T16:57"
+    },
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Prodeje nových domů v USA se propadly na 562 tisíc",
+     "url": "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/",
+     "summary": "Listopadový výsledek zaostal za odhadem 650 tisíc a meziměsíčně znamená pokles o 11,1 %. Říjen byl zrevidován ze 701 na 632 tisíc.",
+     "why": "Slabé bydlení je pro dolar mírně negativní, trh ale víc sleduje inflaci a sazby Fedu.",
+     "published": "2026-12-23T16:00"
+    },
+    {
+     "source": "Komerční banka / Kurzy.cz",
+     "currency": "CZK",
+     "title": "KB: silná data z USA nahrávají lednovému zvýšení sazeb Fedu",
+     "url": "https://zpravy.kurzy.cz/886895-lepsi-nalada-v-ceskem-prumyslu-a-silna-data-z-usa-komentar/",
+     "summary": "Zlotý a forint podle KB posílily, koruna zůstala blízko otevírací úrovně. Důvěra v českém průmyslu je nejvyšší od června 2022.",
+     "why": "Sázky na vyšší sazby Fedu drží dolar vůči koruně silný.",
+     "published": "2026-12-23T15:28"
+    },
+    {
      "source": "XTB / Kurzy.cz",
      "currency": "USD",
      "title": "Euro na americká data téměř nereagovalo",
@@ -112,46 +148,37 @@
      "summary": "Euro během dopoledne ztratilo 0,2 % na 1,0674 USD a desetiletý výnos v USA stoupl na 5,03 %. Německý DAX přidal 1,5 %, americká ropa WTI zlevnila o 3 % na 82 USD.",
      "why": "Vysoké americké výnosy tlačí euro dolů a USD/CZK vzhůru.",
      "published": "2026-12-23T13:37"
-    },
-    {
-     "source": "Goldman Sachs / Kurzy.cz",
-     "currency": "USD",
-     "title": "Goldman Sachs: inflace může v roce 2027 překvapit směrem dolů",
-     "url": "https://zpravy.kurzy.cz/886867-goldman-sachs-inflace-pristi-rok-prekvapi-otazkou-je-ziskova-bublina-video/",
-     "summary": "Ekonomové banky připouštějí, že inflace po letech překračování prognóz skončí pod očekáváním. Dnes jestřábí Fed by se pak mohl obrátit ke snižování sazeb, možná ale příliš pomalu.",
-     "why": "Takový obrat by dolar oslabil a pomohl euru i koruně, zatím jde jen o scénář.",
-     "published": "2026-12-23T12:45"
-    },
-    {
-     "source": "Kurzy.cz",
-     "currency": "CZK",
-     "title": "Koruna v poledne mírně slabší, Brent klesl pod 90 dolarů",
-     "url": "https://zpravy.kurzy.cz/886859-12-h-evropa-uz-na-vlne-santa-claus-rally-bcpp-se-zdraha-us-futures-pod-tlakem-technologii/",
-     "summary": "Koruna před svátky lehce ztrácela vůči euru i dolaru. Evropské akcie výrazně rostly a ropa zlevnila poté, co Trump uvedl, že nemá konkrétní plán pokračovat v konfliktu s Íránem.",
-     "why": "Levnější ropa a dobrá nálada na akciích by měly ztráty koruny tlumit.",
-     "published": "2026-12-23T12:27"
-    },
-    {
-     "source": "ČSÚ / Kurzy.cz",
-     "currency": "CZK",
-     "title": "Důvěra českých firem v prosinci vzrostla, domácnosti zvážněly",
-     "url": "https://zpravy.kurzy.cz/886807-konjunkturalni-pruzkumy-prosinec-2026/",
-     "summary": "Souhrnný indikátor důvěry stoupl o 1,9 bodu na 102,1. Podnikatelé si polepšili o 2,4 bodu na 101,8 hlavně díky průmyslu (+5 bodů), spotřebitelé klesli o 0,8 bodu na 103,7.",
-     "why": "Lepší nálada v průmyslu korunu mírně podporuje, na kurz ale obvykle působí jen málo.",
-     "published": "2026-12-23T09:00"
-    },
-    {
-     "source": "ČSOB / Kurzy.cz",
-     "currency": "USD",
-     "title": "Dolar slabou důvěru ustál, drží ho výnosy kolem 5 %",
-     "url": "https://zpravy.kurzy.cz/886806-dolar-smeruje-ke-klidnejsimu-svatecnimu-obchodovani/",
-     "summary": "Euro v úterý zavřelo kolem 1,070 USD, blízko 21měsíčního minima. Dolar podpírají desetileté výnosy USA u 5 % a zhruba 80% šance na lednové zvýšení sazeb Fedu.",
-     "why": "Dokud trh věří v lednové zvýšení, má dolar vůči euru i koruně oporu.",
-     "published": "2026-12-23T08:48"
     }
    ],
    "EUR/USD": [
     {
+     "source": "investingLive",
+     "currency": "EUR",
+     "title": "Euro testuje nejslabší úrovně od března 2025",
+     "url": "https://investinglive.com/education/eurusd-tests-its-lowest-levels-since-march-2025-sellers-remain-in-control/",
+     "summary": "EUR/USD odpoledne klesl k 1,0667. Poslední týden se kupci objevovali u 1,0662; na cestě vzhůru je první překážkou pásmo kolem 1,0700.",
+     "why": "Pokles pod 1,0662 by otevřel prostor k dalším ztrátám eura, udržení této hranice by mohlo přinést korekci.",
+     "published": "2026-12-23T16:57"
+    },
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Prodeje nových domů v USA se propadly na 562 tisíc",
+     "url": "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/",
+     "summary": "Listopadový výsledek zaostal za odhadem 650 tisíc a meziměsíčně znamená pokles o 11,1 %. Říjen byl zrevidován ze 701 na 632 tisíc.",
+     "why": "Slabá data dolaru nahrávají méně, euro z nich ale výrazněji netěžilo.",
+     "published": "2026-12-23T16:00"
+    },
+    {
+     "source": "Komerční banka / Kurzy.cz",
+     "currency": "CZK",
+     "title": "KB: silná data z USA nahrávají lednovému zvýšení sazeb Fedu",
+     "url": "https://zpravy.kurzy.cz/886895-lepsi-nalada-v-ceskem-prumyslu-a-silna-data-z-usa-komentar/",
+     "summary": "Zlotý a forint podle KB posílily, koruna zůstala blízko otevírací úrovně. Důvěra v českém průmyslu je nejvyšší od června 2022.",
+     "why": "Očekávané zvýšení sazeb v USA drží euro pod hranicí 1,07 dolaru.",
+     "published": "2026-12-23T15:28"
+    },
+    {
      "source": "XTB / Kurzy.cz",
      "currency": "USD",
      "title": "Euro na americká data téměř nereagovalo",
@@ -195,36 +222,27 @@
      "summary": "Ekonomové banky připouštějí, že inflace po letech překračování prognóz skončí pod očekáváním. Dnes jestřábí Fed by se pak mohl obrátit ke snižování sazeb, možná ale příliš pomalu.",
      "why": "Takový obrat by dolar oslabil a pomohl euru i koruně, zatím jde jen o scénář.",
      "published": "2026-12-23T12:45"
-    },
-    {
-     "source": "Newsquawk",
-     "currency": "EUR",
-     "title": "Šimkus z ECB: zvyšování sazeb nejspíš nekončí",
-     "url": "https://www.newsquawk.com/headlines/ecbs-simkus-expresses-concern-over-the-pace-of-euro-area-inflation-the-timing-of-any-further-tightening-will-depend-on-data-he-does-not-think-rate-hikes-are-over",
-     "summary": "Člen Rady guvernérů vyjádřil obavy z tempa inflace v eurozóně. Načasování případného dalšího zvýšení bude podle něj záviset na datech.",
-     "why": "Vyhlídka vyšších sazeb ECB podporuje euro a zmenšuje úrokovou výhodu koruny.",
-     "published": "2026-12-23T10:00"
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Čína zvažuje omezení vývozu vzácných zemin",
-     "url": "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/",
-     "summary": "Podle Reuters by šlo o odvetu za americký zákon o čipech, který ještě čeká na Trumpův podpis. Obchodní příměří obou zemí vyprší 10. ledna.",
-     "why": "Vyostření sporu by zhoršilo náladu na trzích, což obvykle škodí koruně a euru.",
-     "published": "2026-12-23T09:52"
-    },
-    {
-     "source": "ČSOB / Kurzy.cz",
-     "currency": "USD",
-     "title": "Dolar slabou důvěru ustál, drží ho výnosy kolem 5 %",
-     "url": "https://zpravy.kurzy.cz/886806-dolar-smeruje-ke-klidnejsimu-svatecnimu-obchodovani/",
-     "summary": "Euro v úterý zavřelo kolem 1,070 USD, blízko 21měsíčního minima. Dolar podpírají desetileté výnosy USA u 5 % a zhruba 80% šance na lednové zvýšení sazeb Fedu.",
-     "why": "Dokud trh věří v lednové zvýšení, má dolar vůči euru i koruně oporu.",
-     "published": "2026-12-23T08:48"
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "Kurzy.cz",
+     "currency": "CZK",
+     "title": "Koruna oslabila k euru i dolaru, pražská burza lehce rostla",
+     "url": "https://zpravy.kurzy.cz/886905-souhrn-23-12-evropa-v-predvanocni-rustove-nalade-bcpp-lehce-v-plusu-diky-bankam-us-trhy/",
+     "summary": "Dolar po datech o americké inflaci zpevnil. Evropské akcie před svátky rostly, zatímco trhy v USA byly kvůli riziku vyšších sazeb nejisté.",
+     "why": "Slabší koruna posouvá kurz PLN/CZK výš.",
+     "published": "2026-12-23T17:18"
+    },
+    {
+     "source": "Komerční banka / Kurzy.cz",
+     "currency": "CZK",
+     "title": "KB: silná data z USA nahrávají lednovému zvýšení sazeb Fedu",
+     "url": "https://zpravy.kurzy.cz/886895-lepsi-nalada-v-ceskem-prumyslu-a-silna-data-z-usa-komentar/",
+     "summary": "Zlotý a forint podle KB posílily, koruna zůstala blízko otevírací úrovně. Důvěra v českém průmyslu je nejvyšší od června 2022.",
+     "why": "Když zlotý posiluje a koruna stojí, kurz PLN/CZK roste.",
+     "published": "2026-12-23T15:28"
+    },
     {
      "source": "investingLive",
      "currency": "USD",
@@ -278,24 +296,6 @@
      "summary": "V lednu a únoru zdraží hlavně energie: plyn v průměru o 13 %, elektřina o 6 % a teplo o 9 %. Za celý rok 2027 ČSOB odhaduje inflaci kolem 3,3 %, u služeb čeká postupné zvolnění.",
      "why": "Vyšší inflace na začátku roku drží ČNB dál od snižování sazeb, což koruně spíš pomáhá.",
      "published": "2026-12-23T08:50"
-    },
-    {
-     "source": "ČSOB / Kurzy.cz",
-     "currency": "CZK",
-     "title": "ČSOB: koruna jde do svátků v mírné defenzivě",
-     "url": "https://zpravy.kurzy.cz/886804-koruna-pred-svatky-v-lehke-defenzive/",
-     "summary": "Horší výkon akcií v úterý korunu lehce oslabil, pohyby ale byly jen kosmetické. Podobně klidné obchodování čeká ČSOB i ve středu.",
-     "why": "Bez domácích impulzů bude EUR/CZK reagovat hlavně na náladu na akciích a americká data.",
-     "published": "2026-12-23T08:49"
-    },
-    {
-     "source": "PKO BP / FXMAG",
-     "currency": "PLN",
-     "title": "PKO BP: euro se před svátky udrží na 4,43–4,45 zlotého",
-     "url": "https://www.fxmag.pl/waluty/dolar-usdpln-spadnie-nawet-do-409-podczas-gdy-euro-eurpln-moze-zejsc-max-do-443-prognoza-od-pko-bp",
-     "summary": "Zlotý v úterý mírně oslabil kvůli akciím, dražší ropě a vysokým výnosům v USA. Ztrátu tlumily silné tržby a čekaný příliv 12,7 mld. EUR z fondu obnovy.",
-     "why": "Stabilní zlotý znamená malé pohyby i u PLN/CZK, směr může změnit PCE.",
-     "published": "2026-12-23T08:45"
     }
    ]
   }
@@ -507,38 +507,38 @@
    {
     "id": "brent",
     "label": "Brent",
-    "value": 90.94,
+    "value": 91.07,
     "unit": "USD/bbl",
-    "chg1d": -3.15,
-    "chg1m": 2.43,
+    "chg1d": -3.01,
+    "chg1m": 2.58,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
     "date": "2026-12-23"
    },
    {
     "id": "ttf",
     "label": "Plyn TTF",
-    "value": 66.6,
+    "value": 66.61,
     "unit": "EUR/MWh",
-    "chg1d": -5.0,
-    "chg1m": -27.2,
+    "chg1d": -4.97,
+    "chg1m": -27.18,
     "why": "Koruna i zlotý jsou citlivé na ceny energií; drahý plyn je oslabuje.",
     "date": "2026-12-23"
    },
    {
     "id": "czbund",
     "label": "Spread ČR 10Y–Bund",
-    "value": 203,
+    "value": 202,
     "unit": "bb",
     "prev1m": 202,
     "cz": 5.28,
-    "de": 3.25,
+    "de": 3.26,
     "date": "2026-12-23",
     "why": "O kolik víc platí Česko za desetiletý dluh než Německo; rozšiřování obvykle oslabuje korunu."
    },
    {
     "id": "btp",
     "label": "Spread BTP–Bund 10Y",
-    "value": 106,
+    "value": 107,
     "unit": "bb",
     "prev1m": 107,
     "date": "2026-12-23",
@@ -556,11 +556,11 @@
    {
     "id": "vix",
     "label": "VIX",
-    "value": 17.61,
+    "value": 16.66,
     "unit": "",
-    "chg1d": 3.59,
+    "chg1d": -3.98,
     "why": "Index strachu na akciích; nad 20–25 obvykle slábnou CZK, PLN a HUF.",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
    }
   ]
  },
@@ -674,7 +674,7 @@
     "event": "Prodeje nových domů (listopad)",
     "consensus": "655 tis.",
     "previous": "701 tis.",
-    "actual": "",
+    "actual": "562 tis.",
     "importance": 1,
     "why": ""
    },
@@ -803,7 +803,7 @@
  },
  "summary": {
   "asOf": "2026-12-23",
-  "text": "Koruna před svátky mírně slábne: kurz ČNB je 24,47 Kč/EUR, o 3,5 haléře výš než úterní fixing ECB. Jádrová PCE v USA 3,4 % odpovídala odhadům, euro téměř nereagovalo a dolar zůstává silný."
+  "text": "Koruna před svátky zeslábla na 24,47 Kč/EUR, za den o 3,5 haléře (fixing ECB). Po inflaci PCE v USA (3,8 %, čekalo se 3,7 %) trh sází na lednové zvýšení sazeb Fedu; euro je u minim od března 2025, dolar zdražuje."
  },
  "outlook": {
   "asOf": "2026-12-23",
