@@ -13,6 +13,15 @@
      "why": "Stabilní ropa korunu dál netlačí dolů, nové útoky by ale náladu vůči ní mohly rychle zhoršit."
     },
     {
+     "source": "Newsquawk / UKMTO",
+     "currency": "USD",
+     "title": "Tanker u Ománu zasažen nebyl, náraz schytal remorkér",
+     "url": "https://newsquawk.com/headlines/ukmto-says-the-tanker-in-the-gulf-of-oman-was-not-struck-impact-was-to-a-tug-boat",
+     "summary": "Britské námořní středisko UKMTO upřesnilo ranní hlášení o incidentu poblíž ománského Šinásu. Tanker podle něj zásah neutrpěl.",
+     "published": "2026-12-24T11:17",
+     "why": "Mírnější verze incidentu ubírá důvod k růstu ropy, což je pro korunu příznivé."
+    },
+    {
      "source": "investingLive",
      "currency": "EUR",
      "title": "Stournaras: ECB nemusí na inflaci reagovat razantněji",
@@ -65,15 +74,6 @@
      "summary": "Povstalci tvrdí, že zasáhli rafinerie v Janbú a Rijádu a jednu elektrárnu. Škody nikdo nepotvrdil a Brent zůstal poblíž 88 USD, WTI u 81 USD.",
      "published": "2026-12-24T03:42",
      "why": "Dokud ropa nereaguje, je dopad na korunu malý; potvrzené škody by ji mohly oslabit."
-    },
-    {
-     "source": "ECB / FAZ",
-     "currency": "EUR",
-     "title": "Schnabelová: o březnovém zvýšení rozhodnou data",
-     "url": "https://www.ecb.europa.eu/press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-     "summary": "V rozhovoru pro FAZ uvedla, že klíčový bude růst cen služeb a mzdové dohody; druhotné dopady přes mzdy jsou zatím omezené. Z výkonné rady ECB odchází 3. ledna.",
-     "published": "2026-12-24",
-     "why": "Březnové zvýšení sazeb ECB by zmenšilo sazbový náskok koruny."
     }
    ],
    "USD/CZK": [
@@ -87,6 +87,15 @@
      "why": "Slabší dolar stahuje USD/CZK mírně dolů, vysoké americké výnosy ale pokles brzdí."
     },
     {
+     "source": "Newsquawk",
+     "currency": "USD",
+     "title": "Zápis Fedu 30. prosince ukáže, jak pevná je shoda na zvyšování",
+     "url": "https://newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est",
+     "summary": "Trh dává lednovému zvýšení sazeb asi 85 % a do září 2027 čeká růst zhruba o 61 bb. Z 18 členů vedení Fedu jich pro rok 2027 devět vidí zvýšení o 50 bb a osm o 75 bb.",
+     "published": "2026-12-24T14:15",
+     "why": "Jestřábí zápis by dolar podpořil a tlačil USD/CZK vzhůru."
+    },
+    {
      "source": "Reuters / Yahoo Finance",
      "currency": "USD",
      "title": "Ropa se drží nad 90 dolary, útoky u Ománu brání poklesu",
@@ -94,6 +103,15 @@
      "summary": "Brent se po středečním propadu o více než 3 % ustálil u 90,6 USD, když Trump vyloučil okamžitý úder na Írán. Zásoby ropy v USA nečekaně vzrostly o 828 tisíc barelů, útoky na tankery u Ománu ale pokračují.",
      "published": "2026-12-24T13:10",
      "why": "Klidnější ropa snižuje poptávku po dolaru jako bezpečné měně, což koruně pomáhá."
+    },
+    {
+     "source": "Newsquawk / UKMTO",
+     "currency": "USD",
+     "title": "Tanker u Ománu zasažen nebyl, náraz schytal remorkér",
+     "url": "https://newsquawk.com/headlines/ukmto-says-the-tanker-in-the-gulf-of-oman-was-not-struck-impact-was-to-a-tug-boat",
+     "summary": "Britské námořní středisko UKMTO upřesnilo ranní hlášení o incidentu poblíž ománského Šinásu. Tanker podle něj zásah neutrpěl.",
+     "published": "2026-12-24T11:17",
+     "why": "Menší obavy o dodávky ropy snižují zájem o dolar jako bezpečný přístav."
     },
     {
      "source": "investingLive",
@@ -130,24 +148,6 @@
      "summary": "Dolarový index v noci klesl o 0,2 % díky lepší náladě na trzích, euro přidalo jen 0,1 %. Trump zopakoval, že USA mají mít nejnižší sazby na světě.",
      "published": "2026-12-24T04:16",
      "why": "Slabší dolar dává koruně prostor část ztrát z posledních dní umazat."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Model atlantského Fedu srazil odhad růstu USA na 0,8 %",
-     "url": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q4-growth-falls-sharply-to-0-8-from-1-5/",
-     "summary": "GDPNow pro 4. čtvrtletí klesl z 1,5 % po dnešních datech; růst spotřeby domácností teď vidí na 1,8 % místo 2,5 %. Další aktualizace přijde 4. ledna.",
-     "why": "Slabší růst by mohl brzdit další posilování dolaru, sázky na lednové zvýšení sazeb ale zatím převažují.",
-     "published": "2026-12-23T20:02"
-    },
-    {
-     "source": "XTB / Kurzy.cz",
-     "currency": "USD",
-     "title": "Trh dává lednovému zvýšení sazeb Fedu už 85 %",
-     "url": "https://zpravy.kurzy.cz/886916-evropa-roste-ropa-klesa-a-cina-reaguje-denni-shrnuti/",
-     "summary": "Dolarový index přidal asi 0,3 % a drží se u maxim od března 2025, euro kleslo zhruba na 1,067 USD. Pro rok 2027 trh počítá se dvěma zvýšeními a připouští třetí.",
-     "why": "Rostoucí sázky na Fed podporují dolar a tlačí USD/CZK vzhůru.",
-     "published": "2026-12-23T19:40"
     }
    ],
    "EUR/USD": [
@@ -159,6 +159,15 @@
      "summary": "Dolar slábne vůči šesti ze sedmi hlavních měn, euro přidává asi 0,2 % na 1,0693 USD. Výnos amerického desetiletého dluhopisu zůstává nad 5 %.",
      "published": "2026-12-24T14:34",
      "why": "Euro se odlepilo od minim od března 2025, v tenkém trhu má ale pohyb malou váhu."
+    },
+    {
+     "source": "Newsquawk",
+     "currency": "USD",
+     "title": "Zápis Fedu 30. prosince ukáže, jak pevná je shoda na zvyšování",
+     "url": "https://newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est",
+     "summary": "Trh dává lednovému zvýšení sazeb asi 85 % a do září 2027 čeká růst zhruba o 61 bb. Z 18 členů vedení Fedu jich pro rok 2027 devět vidí zvýšení o 50 bb a osm o 75 bb.",
+     "published": "2026-12-24T14:15",
+     "why": "Potvrzení dalšího zvyšování by brzdilo zotavení eura."
     },
     {
      "source": "Reuters / Yahoo Finance",
@@ -213,15 +222,6 @@
      "summary": "Dohoda, která měla skončit 10. ledna, se prodlužuje o půl roku. Asijské akcie většinou rostly, jüan byl nejsilnější za týden a výnos amerického desetiletého dluhopisu se držel kolem 5,03 %.",
      "published": "2026-12-24T04:50",
      "why": "Klid v obchodních vztazích mírně nahrává euru proti dolaru."
-    },
-    {
-     "source": "Newsquawk",
-     "currency": "USD",
-     "title": "Dolar před svátky lehce ztrácí, Trump znovu chce nízké sazby",
-     "url": "https://www.newsquawk.com/headlines/market-analysis-dxy-slightly-weakens-amid-the-positive-risk-tone-while-trump-reiterated-calls-for-the-lowest-interest-rates-in-the-world",
-     "summary": "Dolarový index v noci klesl o 0,2 % díky lepší náladě na trzích, euro přidalo jen 0,1 %. Trump zopakoval, že USA mají mít nejnižší sazby na světě.",
-     "published": "2026-12-24T04:16",
-     "why": "Politický tlak na nižší sazby dolaru mírně škodí, trh ale dál čeká lednové zvýšení."
     }
    ],
    "PLN/CZK": [
@@ -235,13 +235,13 @@
      "why": "Zlotý i koruna jsou na ceny energií citlivé, dopad na jejich vzájemný kurz bývá malý."
     },
     {
-     "source": "XTB / wGospodarce.pl",
+     "source": "money.pl / XTB",
      "currency": "PLN",
-     "title": "XTB: slabost zlotého má domácí příčiny, výhled se lepší",
-     "url": "https://wgospodarce.pl/analizy/159670-skad-slabosc-zlotego",
-     "summary": "Sazbový náskok Polska před ECB se zmenšil z asi 200 na 100 bb a běžný účet je za 12 měsíců v deficitu 1,7 % HDP. V posledních týdnech ale analytik vidí první známky stabilizace.",
-     "published": "2026-12-24T10:11",
-     "why": "Menší sazbový náskok a deficit zlotý brzdí, stabilizace by ho mohla vůči koruně podpořit."
+     "title": "Zlotý letos ztratil 20 % k dolaru, proti koruně 5–10 %",
+     "url": "https://www.money.pl/waluty/tak-rok-konczy-polska-waluta-zloty-traci-20-proc-wobec-dolara-skad-ta-slabosc-7365059838265824a.html",
+     "summary": "Analytici XTB za tím vidí menší sazbový náskok před ECB (100 místo 200 bb) a deficit běžného účtu 1,7 % HDP. Poslední dva týdny přinesly první známky stabilizace.",
+     "published": "2026-12-24T12:07",
+     "why": "Zlotý letos vůči koruně výrazně ztratil; ustálení by pokles PLN/CZK mohlo zastavit."
     },
     {
      "source": "investingLive",
@@ -507,20 +507,20 @@
    {
     "id": "brent",
     "label": "Brent",
-    "value": 89.75,
+    "value": 90.55,
     "unit": "USD/bbl",
-    "chg1d": -1.0,
-    "chg1m": -1.0,
+    "chg1d": -0.1,
+    "chg1m": -0.1,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
     "date": "2026-12-24"
    },
    {
     "id": "ttf",
     "label": "Plyn TTF",
-    "value": 64.32,
+    "value": 65.05,
     "unit": "EUR/MWh",
-    "chg1d": -3.3,
-    "chg1m": -26.1,
+    "chg1d": -2.2,
+    "chg1m": -25.3,
     "why": "Koruna i zlotý jsou citlivé na ceny energií; drahý plyn je oslabuje.",
     "date": "2026-12-24"
    },
@@ -823,7 +823,7 @@
  },
  "summary": {
   "asOf": "2026-12-24",
-  "text": "Koruna jde do svátků na 24,47 Kč/EUR (fixing ECB 23. 12.), za den o 3,5 haléře slabší. Dolar dnes v tenkém trhu mírně ztrácí a Brent se drží u 90 USD; hlavním rizikem pro korunu zůstávají útoky na tankery."
+  "text": "Koruna podle fixingu ECB oslabila o 2,3 haléře na 24,49 Kč/EUR, za týden je ale beze změny. Trh čeká na zápis Fedu 30. 12.; jestřábí tón by posílil dolar, lednovému zvýšení sazeb dává trh asi 85 %."
  },
  "outlook": {
   "asOf": "2026-12-23",
