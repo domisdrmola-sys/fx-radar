@@ -4,6 +4,42 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Wall Street před Vánoci rostla, S&P 500 přidal 0,7 %",
+     "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
+     "summary": "Zkrácené obchodování skončilo ziskem ve všech 11 sektorech, S&P 500 uzavřel na 7 431 bodech a Dow přidal 0,9 %. Za týden je S&P 500 výš o 1,8 %.",
+     "published": "2026-12-24T20:56",
+     "why": "Dobrá nálada na akciích rizikovějším měnám včetně koruny obvykle pomáhá."
+    },
+    {
+     "source": "APA / UKMTO",
+     "currency": "USD",
+     "title": "Další tanker napaden v Hormuzském průlivu, posádka je v pořádku",
+     "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341",
+     "summary": "Britské námořní středisko UKMTO označilo za útok incident asi 19 námořních mil od ománského Chasabu, k němuž došlo při výjezdu tankeru z průlivu. Únik do moře hlášen není.",
+     "published": "2026-12-24T19:44",
+     "why": "Útoky u Hormuzu drží riziko dražší ropy, která korunu obvykle oslabuje."
+    },
+    {
+     "source": "investingLive / NBC",
+     "currency": "USD",
+     "title": "Trump podepíše přísnější kontroly vývozu čipů do Číny",
+     "url": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
+     "summary": "Zákon omezí vývoz nejpokročilejších čipů pro umělou inteligenci a Kongresu dá dohled nad dalšími licencemi. Peking podle zpráv zvažuje odvetné omezení vývozu vzácných zemin.",
+     "published": "2026-12-24T18:58",
+     "why": "Nové napětí mezi USA a Čínou by mohlo zasáhnout evropský průmysl a nepřímo i korunu."
+    },
+    {
+     "source": "Newsquawk",
+     "currency": "USD",
+     "title": "Kuvajt hlásí obranu proti nepřátelským dronům",
+     "url": "https://newsquawk.com/headlines/kuwait-army-says-it-is-responding-to-hostile-drone-attacks",
+     "summary": "Kuvajtská armáda oznámila, že reaguje na útok dronů. Cíle ani škody zatím nikdo nepotvrdil; Kuvajt patří k významným vývozcům ropy.",
+     "published": "2026-12-24T18:07",
+     "why": "Zásah ropných zařízení by zdražil energie a korunu oslabil, zatím ale potvrzený není."
+    },
+    {
      "source": "Reuters / Yahoo Finance",
      "currency": "USD",
      "title": "Ropa se drží nad 90 dolary, útoky u Ománu brání poklesu",
@@ -38,45 +74,45 @@
      "summary": "Burzy v Německu, Itálii a Švýcarsku dnes neotevřou, Londýn, Paříž, Madrid a New York končí dříve (akcie v USA v 19:00). V pátek stojí téměř všechny velké trhy, výjimkou jsou Japonsko a Čína.",
      "published": "2026-12-24T08:14",
      "why": "V tenkém trhu může korunou výrazněji pohnout i menší objednávka."
+    }
+   ],
+   "USD/CZK": [
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Wall Street před Vánoci rostla, S&P 500 přidal 0,7 %",
+     "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
+     "summary": "Zkrácené obchodování skončilo ziskem ve všech 11 sektorech, S&P 500 uzavřel na 7 431 bodech a Dow přidal 0,9 %. Za týden je S&P 500 výš o 1,8 %.",
+     "published": "2026-12-24T20:56",
+     "why": "Chuť riskovat snižuje zájem o dolar jako bezpečný přístav a koruně mírně pomáhá."
     },
     {
-     "source": "Newsquawk / FT",
-     "currency": "EUR",
-     "title": "USA chtějí do Evropy prodat LNG za 45 miliard dolarů",
-     "url": "https://www.newsquawk.com/headlines/us-is-targeting-usd-45bln-in-lng-sales-to-europe-over-the-next-13-years-seeking-to-fill-the-supply-gap-created-by-the-eus-ban-on-russian-lng-which-takes-effect-next-month-according-to-ft-citing-the-us-ambassador-to-belgium",
-     "summary": "Dodávky rozložené do 13 let mají nahradit ruské LNG, jehož dovoz EU od ledna zakazuje. Jde o cíl, který zmínil velvyslanec USA v Belgii, ne o podepsané smlouvy.",
-     "published": "2026-12-24T06:31",
-     "why": "Jistější dodávky plynu by snížily energetické riziko, na které je koruna citlivá."
+     "source": "APA / UKMTO",
+     "currency": "USD",
+     "title": "Další tanker napaden v Hormuzském průlivu, posádka je v pořádku",
+     "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341",
+     "summary": "Britské námořní středisko UKMTO označilo za útok incident asi 19 námořních mil od ománského Chasabu, k němuž došlo při výjezdu tankeru z průlivu. Únik do moře hlášen není.",
+     "published": "2026-12-24T19:44",
+     "why": "Vyhrocení u Hormuzu obvykle podporuje dolar a USD/CZK tlačí vzhůru."
+    },
+    {
+     "source": "investingLive / NBC",
+     "currency": "USD",
+     "title": "Trump podepíše přísnější kontroly vývozu čipů do Číny",
+     "url": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
+     "summary": "Zákon omezí vývoz nejpokročilejších čipů pro umělou inteligenci a Kongresu dá dohled nad dalšími licencemi. Peking podle zpráv zvažuje odvetné omezení vývozu vzácných zemin.",
+     "published": "2026-12-24T18:58",
+     "why": "Případná odveta Číny by zhoršila náladu a mohla by dolar vůči koruně posílit."
     },
     {
      "source": "Newsquawk",
      "currency": "USD",
-     "title": "Írán hlásí další čtyři hořící tankery u Hormuzu",
-     "url": "https://www.newsquawk.com/headlines/irans-army-says-four-more-tankers-caught-fire-after-hitting-mines-east-of-hormuz-and-that-11-vessels-hit-mines-in-the-past-two-days-adds-the-strait-remains-closed-to-non-compliant-vessels-according-to-tasnim-and-snn",
-     "summary": "Podle íránské armády najelo za dva dny na miny 11 lodí a průliv zůstává zavřený pro plavidla, která neplní její podmínky. Nezávislé potvrzení chybí.",
-     "published": "2026-12-24T05:36",
-     "why": "Hrozba dražší ropy a plynu je pro korunu i euro riziko, trh ale zatím zůstává klidný."
+     "title": "Kuvajt hlásí obranu proti nepřátelským dronům",
+     "url": "https://newsquawk.com/headlines/kuwait-army-says-it-is-responding-to-hostile-drone-attacks",
+     "summary": "Kuvajtská armáda oznámila, že reaguje na útok dronů. Cíle ani škody zatím nikdo nepotvrdil; Kuvajt patří k významným vývozcům ropy.",
+     "published": "2026-12-24T18:07",
+     "why": "Rozšíření útoků v Zálivu by zvýšilo poptávku po dolaru na úkor koruny."
     },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Příměří v obchodní válce USA a Číny platí do 10. července",
-     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/",
-     "summary": "Dohoda, která měla skončit 10. ledna, se prodlužuje o půl roku. Asijské akcie většinou rostly, jüan byl nejsilnější za týden a výnos amerického desetiletého dluhopisu se držel kolem 5,03 %.",
-     "published": "2026-12-24T04:50",
-     "why": "Menší obchodní napětí pomáhá evropskému vývozu i rizikovějším měnám včetně koruny."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Húsíové hlásí zásahy saúdských rafinerií, ropa nereaguje",
-     "url": "https://investinglive.com/commodities/houthis-claim-hits-on-two-saudi-oil-refineries-but-brent-barely-moves/",
-     "summary": "Povstalci tvrdí, že zasáhli rafinerie v Janbú a Rijádu a jednu elektrárnu. Škody nikdo nepotvrdil a Brent zůstal poblíž 88 USD, WTI u 81 USD.",
-     "published": "2026-12-24T03:42",
-     "why": "Dokud ropa nereaguje, je dopad na korunu malý; potvrzené škody by ji mohly oslabit."
-    }
-   ],
-   "USD/CZK": [
     {
      "source": "investingLive",
      "currency": "USD",
@@ -112,45 +148,45 @@
      "summary": "Britské námořní středisko UKMTO upřesnilo ranní hlášení o incidentu poblíž ománského Šinásu. Tanker podle něj zásah neutrpěl.",
      "published": "2026-12-24T11:17",
      "why": "Menší obavy o dodávky ropy snižují zájem o dolar jako bezpečný přístav."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Na Štědrý den se obchoduje zkráceně, zítra je většina trhů zavřená",
-     "url": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/",
-     "summary": "Burzy v Německu, Itálii a Švýcarsku dnes neotevřou, Londýn, Paříž, Madrid a New York končí dříve (akcie v USA v 19:00). V pátek stojí téměř všechny velké trhy, výjimkou jsou Japonsko a Čína.",
-     "published": "2026-12-24T08:14",
-     "why": "Nízká likvidita zvyšuje riziko náhlých výkyvů dolaru vůči koruně."
-    },
-    {
-     "source": "Newsquawk",
-     "currency": "USD",
-     "title": "Írán hlásí další čtyři hořící tankery u Hormuzu",
-     "url": "https://www.newsquawk.com/headlines/irans-army-says-four-more-tankers-caught-fire-after-hitting-mines-east-of-hormuz-and-that-11-vessels-hit-mines-in-the-past-two-days-adds-the-strait-remains-closed-to-non-compliant-vessels-according-to-tasnim-and-snn",
-     "summary": "Podle íránské armády najelo za dva dny na miny 11 lodí a průliv zůstává zavřený pro plavidla, která neplní její podmínky. Nezávislé potvrzení chybí.",
-     "published": "2026-12-24T05:36",
-     "why": "Vyhrocení u Hormuzu obvykle posiluje dolar jako bezpečný přístav a koruně škodí."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Příměří v obchodní válce USA a Číny platí do 10. července",
-     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/",
-     "summary": "Dohoda, která měla skončit 10. ledna, se prodlužuje o půl roku. Asijské akcie většinou rostly, jüan byl nejsilnější za týden a výnos amerického desetiletého dluhopisu se držel kolem 5,03 %.",
-     "published": "2026-12-24T04:50",
-     "why": "Lepší nálada na trzích ubírá zájem o dolar a koruně mírně pomáhá."
-    },
-    {
-     "source": "Newsquawk",
-     "currency": "USD",
-     "title": "Dolar před svátky lehce ztrácí, Trump znovu chce nízké sazby",
-     "url": "https://www.newsquawk.com/headlines/market-analysis-dxy-slightly-weakens-amid-the-positive-risk-tone-while-trump-reiterated-calls-for-the-lowest-interest-rates-in-the-world",
-     "summary": "Dolarový index v noci klesl o 0,2 % díky lepší náladě na trzích, euro přidalo jen 0,1 %. Trump zopakoval, že USA mají mít nejnižší sazby na světě.",
-     "published": "2026-12-24T04:16",
-     "why": "Slabší dolar dává koruně prostor část ztrát z posledních dní umazat."
     }
    ],
    "EUR/USD": [
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Wall Street před Vánoci rostla, S&P 500 přidal 0,7 %",
+     "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
+     "summary": "Zkrácené obchodování skončilo ziskem ve všech 11 sektorech, S&P 500 uzavřel na 7 431 bodech a Dow přidal 0,9 %. Za týden je S&P 500 výš o 1,8 %.",
+     "published": "2026-12-24T20:56",
+     "why": "Lepší nálada na trzích obvykle mírně nahrává euru proti dolaru."
+    },
+    {
+     "source": "APA / UKMTO",
+     "currency": "USD",
+     "title": "Další tanker napaden v Hormuzském průlivu, posádka je v pořádku",
+     "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341",
+     "summary": "Britské námořní středisko UKMTO označilo za útok incident asi 19 námořních mil od ománského Chasabu, k němuž došlo při výjezdu tankeru z průlivu. Únik do moře hlášen není.",
+     "published": "2026-12-24T19:44",
+     "why": "Dražší ropa by eurozónu jako dovozce zasáhla víc než USA, pro euro je to riziko."
+    },
+    {
+     "source": "investingLive / NBC",
+     "currency": "USD",
+     "title": "Trump podepíše přísnější kontroly vývozu čipů do Číny",
+     "url": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
+     "summary": "Zákon omezí vývoz nejpokročilejších čipů pro umělou inteligenci a Kongresu dá dohled nad dalšími licencemi. Peking podle zpráv zvažuje odvetné omezení vývozu vzácných zemin.",
+     "published": "2026-12-24T18:58",
+     "why": "Odveta v podobě omezení vzácných zemin by zasáhla i evropský průmysl a euro."
+    },
+    {
+     "source": "Newsquawk",
+     "currency": "USD",
+     "title": "Kuvajt hlásí obranu proti nepřátelským dronům",
+     "url": "https://newsquawk.com/headlines/kuwait-army-says-it-is-responding-to-hostile-drone-attacks",
+     "summary": "Kuvajtská armáda oznámila, že reaguje na útok dronů. Cíle ani škody zatím nikdo nepotvrdil; Kuvajt patří k významným vývozcům ropy.",
+     "published": "2026-12-24T18:07",
+     "why": "Hrozba výpadku dodávek z Kuvajtu podporuje dolar a euru škodí."
+    },
     {
      "source": "investingLive",
      "currency": "USD",
@@ -186,45 +222,27 @@
      "summary": "Řecký člen Rady guvernérů chce plynulé úpravy sazeb, které nepoškodí ekonomiku. Trh dává únorové pauze asi 88 % a další zvýšení o 25 bb plně započítává do června.",
      "published": "2026-12-24T10:58",
      "why": "Únorová pauza ECB proti čekanému zvýšení Fedu euru nepomáhá."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Na Štědrý den se obchoduje zkráceně, zítra je většina trhů zavřená",
-     "url": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/",
-     "summary": "Burzy v Německu, Itálii a Švýcarsku dnes neotevřou, Londýn, Paříž, Madrid a New York končí dříve (akcie v USA v 19:00). V pátek stojí téměř všechny velké trhy, výjimkou jsou Japonsko a Čína.",
-     "published": "2026-12-24T08:14",
-     "why": "Tenký trh může zesílit pohyb eura, které je blízko minim od března 2025."
-    },
-    {
-     "source": "Newsquawk / FT",
-     "currency": "EUR",
-     "title": "USA chtějí do Evropy prodat LNG za 45 miliard dolarů",
-     "url": "https://www.newsquawk.com/headlines/us-is-targeting-usd-45bln-in-lng-sales-to-europe-over-the-next-13-years-seeking-to-fill-the-supply-gap-created-by-the-eus-ban-on-russian-lng-which-takes-effect-next-month-according-to-ft-citing-the-us-ambassador-to-belgium",
-     "summary": "Dodávky rozložené do 13 let mají nahradit ruské LNG, jehož dovoz EU od ledna zakazuje. Jde o cíl, který zmínil velvyslanec USA v Belgii, ne o podepsané smlouvy.",
-     "published": "2026-12-24T06:31",
-     "why": "Zajištění plynu by zmírnilo energetické riziko eurozóny, okamžitý dopad na euro je ale malý."
-    },
-    {
-     "source": "Newsquawk",
-     "currency": "USD",
-     "title": "Írán hlásí další čtyři hořící tankery u Hormuzu",
-     "url": "https://www.newsquawk.com/headlines/irans-army-says-four-more-tankers-caught-fire-after-hitting-mines-east-of-hormuz-and-that-11-vessels-hit-mines-in-the-past-two-days-adds-the-strait-remains-closed-to-non-compliant-vessels-according-to-tasnim-and-snn",
-     "summary": "Podle íránské armády najelo za dva dny na miny 11 lodí a průliv zůstává zavřený pro plavidla, která neplní její podmínky. Nezávislé potvrzení chybí.",
-     "published": "2026-12-24T05:36",
-     "why": "Dražší energie by euro zasáhly víc než dolar."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Příměří v obchodní válce USA a Číny platí do 10. července",
-     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/",
-     "summary": "Dohoda, která měla skončit 10. ledna, se prodlužuje o půl roku. Asijské akcie většinou rostly, jüan byl nejsilnější za týden a výnos amerického desetiletého dluhopisu se držel kolem 5,03 %.",
-     "published": "2026-12-24T04:50",
-     "why": "Klid v obchodních vztazích mírně nahrává euru proti dolaru."
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Wall Street před Vánoci rostla, S&P 500 přidal 0,7 %",
+     "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
+     "summary": "Zkrácené obchodování skončilo ziskem ve všech 11 sektorech, S&P 500 uzavřel na 7 431 bodech a Dow přidal 0,9 %. Za týden je S&P 500 výš o 1,8 %.",
+     "published": "2026-12-24T20:56",
+     "why": "Lepší nálada pomáhá zlotému i koruně, na jejich vzájemný kurz má malý vliv."
+    },
+    {
+     "source": "APA / UKMTO",
+     "currency": "USD",
+     "title": "Další tanker napaden v Hormuzském průlivu, posádka je v pořádku",
+     "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341",
+     "summary": "Britské námořní středisko UKMTO označilo za útok incident asi 19 námořních mil od ománského Chasabu, k němuž došlo při výjezdu tankeru z průlivu. Únik do moře hlášen není.",
+     "published": "2026-12-24T19:44",
+     "why": "Dražší ropa by oslabila zlotý i korunu podobně, kříž by se proto příliš nehnul."
+    },
     {
      "source": "Reuters / Yahoo Finance",
      "currency": "USD",
@@ -278,24 +296,6 @@
      "summary": "Únorový kontrakt odepsal 3,05 dolaru na barel. Předchozí den se ještě vyšplhal až k 85,08 dolaru, nad touto úrovní se ale neudržel.",
      "why": "Levnější ropa pomáhá koruně i zlotému, na jejich vzájemný kurz má proto malý vliv.",
      "published": "2026-12-23T21:00"
-    },
-    {
-     "source": "Kurzy.cz",
-     "currency": "CZK",
-     "title": "Koruna oslabila k euru i dolaru, pražská burza lehce rostla",
-     "url": "https://zpravy.kurzy.cz/886905-souhrn-23-12-evropa-v-predvanocni-rustove-nalade-bcpp-lehce-v-plusu-diky-bankam-us-trhy/",
-     "summary": "Dolar po datech o americké inflaci zpevnil. Evropské akcie před svátky rostly, zatímco trhy v USA byly kvůli riziku vyšších sazeb nejisté.",
-     "why": "Slabší koruna posouvá kurz PLN/CZK výš.",
-     "published": "2026-12-23T17:18"
-    },
-    {
-     "source": "Komerční banka / Kurzy.cz",
-     "currency": "CZK",
-     "title": "KB: silná data z USA nahrávají lednovému zvýšení sazeb Fedu",
-     "url": "https://zpravy.kurzy.cz/886895-lepsi-nalada-v-ceskem-prumyslu-a-silna-data-z-usa-komentar/",
-     "summary": "Zlotý a forint podle KB posílily, koruna zůstala blízko otevírací úrovně. Důvěra v českém průmyslu je nejvyšší od června 2022.",
-     "why": "Když zlotý posiluje a koruna stojí, kurz PLN/CZK roste.",
-     "published": "2026-12-23T15:28"
     }
    ]
   }
@@ -398,13 +398,13 @@
   },
   "USD": {
    "src": "US T-bill",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "basis": 365,
    "r": {
-    "1M": 4.21,
+    "1M": 4.23,
     "3M": 4.45,
     "6M": 4.67,
-    "12M": 4.76
+    "12M": 4.77
    }
   },
   "PLN": {
@@ -507,20 +507,20 @@
    {
     "id": "brent",
     "label": "Brent",
-    "value": 90.55,
+    "value": 90.46,
     "unit": "USD/bbl",
-    "chg1d": -0.1,
-    "chg1m": -0.1,
+    "chg1d": -0.2,
+    "chg1m": -0.2,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
     "date": "2026-12-24"
    },
    {
     "id": "ttf",
     "label": "Plyn TTF",
-    "value": 65.05,
+    "value": 64.75,
     "unit": "EUR/MWh",
-    "chg1d": -2.2,
-    "chg1m": -25.3,
+    "chg1d": -2.65,
+    "chg1m": -25.6,
     "why": "Koruna i zlotý jsou citlivé na ceny energií; drahý plyn je oslabuje.",
     "date": "2026-12-24"
    },
@@ -556,11 +556,11 @@
    {
     "id": "vix",
     "label": "VIX",
-    "value": 15.83,
+    "value": 14.83,
     "unit": "",
-    "chg1d": -8.76,
+    "chg1d": -5.4,
     "why": "Index strachu na akciích; nad 20–25 obvykle slábnou CZK, PLN a HUF.",
-    "date": "2026-12-23"
+    "date": "2026-12-24"
    }
   ]
  },
@@ -823,7 +823,7 @@
  },
  "summary": {
   "asOf": "2026-12-24",
-  "text": "Koruna podle fixingu ECB oslabila o 2,3 haléře na 24,49 Kč/EUR, za týden je ale beze změny. Trh čeká na zápis Fedu 30. 12.; jestřábí tón by posílil dolar, lednovému zvýšení sazeb dává trh asi 85 %."
+  "text": "Koruna podle fixingu ECB oslabila o 2,3 haléře na 24,49 Kč/EUR, za týden je ale beze změny. Nové útoky v Kuvajtu a u Hormuzu hrozí zdražit ropu, což by korunu oslabilo; Brent je zatím u 90 USD."
  },
  "outlook": {
   "asOf": "2026-12-23",
