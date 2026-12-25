@@ -1,8 +1,35 @@
 {
  "news": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "pairs": {
    "EUR/CZK": [
+    {
+     "source": "Yahoo Finance / Investing.com",
+     "currency": "USD",
+     "title": "Čína hrozí odvetou za čipový zákon, akcie vzácných zemin letí vzhůru",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/chinese-rare-earth-stocks-rally-045449513.html",
+     "summary": "Peking slíbil rázná protiopatření, konkrétní kroky ale neuvedl. Akcie čínských těžařů vzácných zemin v pátek vyskočily až o 10 %; na Čínu připadá 91 % jejich světového zpracování.",
+     "published": "2026-12-25T05:54",
+     "why": "Omezení dodávek by zasáhlo evropský i český průmysl, hlavně automobilky, a oslabilo by korunu."
+    },
+    {
+     "source": "Rudaw / Tasnim",
+     "currency": "USD",
+     "title": "Revoluční gardy hrozí zastavit těžbu ropy v regionu až na tři roky",
+     "url": "https://www.rudaw.net/english/categories/iran/1080768/iran-s-irgc-threatens-to-cripple-middle-east-oil-gas-production-in-christmas-message",
+     "summary": "Nové údery na Írán by podle gard vyřadily denní těžbu 25 milionů barelů ropy a 2 miliard m³ plynu. Trump předtím Teherán varoval, že pokud se nebude chovat slušně, dlouho nevydrží.",
+     "published": "2026-12-25",
+     "why": "Ropa se dnes neobchoduje; kdyby po svátcích zdražila, korunu by to oslabilo."
+    },
+    {
+     "source": "Gulf News",
+     "currency": "USD",
+     "title": "Írán hlásí výbuchy tří tankerů na minách, USA to popírají",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+     "summary": "Námořnictvo gard tvrdí, že tři tankery v Hormuzském průlivu najely na miny; Washington to odmítá a příčina je sporná. Írán hlásí i vyřazení tří amerických dronů, USA to nepotvrdily.",
+     "published": "2026-12-25",
+     "why": "Nejistota kolem Hormuzu drží v ceně ropy rizikovou přirážku, která korunu brzdí."
+    },
     {
      "source": "investingLive",
      "currency": "USD",
@@ -47,36 +74,45 @@
      "summary": "Brent se po středečním propadu o více než 3 % ustálil u 90,6 USD, když Trump vyloučil okamžitý úder na Írán. Zásoby ropy v USA nečekaně vzrostly o 828 tisíc barelů, útoky na tankery u Ománu ale pokračují.",
      "published": "2026-12-24T13:10",
      "why": "Stabilní ropa korunu dál netlačí dolů, nové útoky by ale náladu vůči ní mohly rychle zhoršit."
-    },
-    {
-     "source": "Newsquawk / UKMTO",
-     "currency": "USD",
-     "title": "Tanker u Ománu zasažen nebyl, náraz schytal remorkér",
-     "url": "https://newsquawk.com/headlines/ukmto-says-the-tanker-in-the-gulf-of-oman-was-not-struck-impact-was-to-a-tug-boat",
-     "summary": "Britské námořní středisko UKMTO upřesnilo ranní hlášení o incidentu poblíž ománského Šinásu. Tanker podle něj zásah neutrpěl.",
-     "published": "2026-12-24T11:17",
-     "why": "Mírnější verze incidentu ubírá důvod k růstu ropy, což je pro korunu příznivé."
-    },
-    {
-     "source": "investingLive",
-     "currency": "EUR",
-     "title": "Stournaras: ECB nemusí na inflaci reagovat razantněji",
-     "url": "https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/",
-     "summary": "Řecký člen Rady guvernérů chce plynulé úpravy sazeb, které nepoškodí ekonomiku. Trh dává únorové pauze asi 88 % a další zvýšení o 25 bb plně započítává do června.",
-     "published": "2026-12-24T10:58",
-     "why": "Pomalejší postup ECB drží sazbový náskok koruny před eurem."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Na Štědrý den se obchoduje zkráceně, zítra je většina trhů zavřená",
-     "url": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/",
-     "summary": "Burzy v Německu, Itálii a Švýcarsku dnes neotevřou, Londýn, Paříž, Madrid a New York končí dříve (akcie v USA v 19:00). V pátek stojí téměř všechny velké trhy, výjimkou jsou Japonsko a Čína.",
-     "published": "2026-12-24T08:14",
-     "why": "V tenkém trhu může korunou výrazněji pohnout i menší objednávka."
     }
    ],
    "USD/CZK": [
+    {
+     "source": "Yahoo Finance / Investing.com",
+     "currency": "USD",
+     "title": "Čína hrozí odvetou za čipový zákon, akcie vzácných zemin letí vzhůru",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/chinese-rare-earth-stocks-rally-045449513.html",
+     "summary": "Peking slíbil rázná protiopatření, konkrétní kroky ale neuvedl. Akcie čínských těžařů vzácných zemin v pátek vyskočily až o 10 %; na Čínu připadá 91 % jejich světového zpracování.",
+     "published": "2026-12-25T05:54",
+     "why": "Nové napětí mezi USA a Čínou by zvýšilo poptávku po bezpečí a tlačilo USD/CZK nahoru."
+    },
+    {
+     "source": "investingLive",
+     "currency": "JPY",
+     "title": "Jádrová inflace v Tokiu překonala 3 %, odhad ale nenaplnila",
+     "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
+     "summary": "Prosincová jádrová inflace stoupla z 2,9 na 3,1 % r/r, čekalo se 3,2 %. Japonská centrální banka zvýšila sazbu na 1,50 % 18. prosince a pro leden řada analytiků čeká pauzu.",
+     "published": "2026-12-25T00:34",
+     "why": "Data jenu příliš nepomáhají, a dolar tak zůstává silný; přímý dopad na korunu je malý."
+    },
+    {
+     "source": "Rudaw / Tasnim",
+     "currency": "USD",
+     "title": "Revoluční gardy hrozí zastavit těžbu ropy v regionu až na tři roky",
+     "url": "https://www.rudaw.net/english/categories/iran/1080768/iran-s-irgc-threatens-to-cripple-middle-east-oil-gas-production-in-christmas-message",
+     "summary": "Nové údery na Írán by podle gard vyřadily denní těžbu 25 milionů barelů ropy a 2 miliard m³ plynu. Trump předtím Teherán varoval, že pokud se nebude chovat slušně, dlouho nevydrží.",
+     "published": "2026-12-25",
+     "why": "Vyostření obvykle zdražuje ropu a posiluje dolar, tedy tlačí USD/CZK nahoru."
+    },
+    {
+     "source": "Gulf News",
+     "currency": "USD",
+     "title": "Írán hlásí výbuchy tří tankerů na minách, USA to popírají",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+     "summary": "Námořnictvo gard tvrdí, že tři tankery v Hormuzském průlivu najely na miny; Washington to odmítá a příčina je sporná. Írán hlásí i vyřazení tří amerických dronů, USA to nepotvrdily.",
+     "published": "2026-12-25",
+     "why": "Hrozba pro lodní dopravu podporuje dolar jako bezpečný přístav."
+    },
     {
      "source": "investingLive",
      "currency": "USD",
@@ -112,45 +148,45 @@
      "summary": "Kuvajtská armáda oznámila, že reaguje na útok dronů. Cíle ani škody zatím nikdo nepotvrdil; Kuvajt patří k významným vývozcům ropy.",
      "published": "2026-12-24T18:07",
      "why": "Rozšíření útoků v Zálivu by zvýšilo poptávku po dolaru na úkor koruny."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Dolar před Vánoci mírně ztrácí, euro je u 1,069",
-     "url": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/",
-     "summary": "Dolar slábne vůči šesti ze sedmi hlavních měn, euro přidává asi 0,2 % na 1,0693 USD. Výnos amerického desetiletého dluhopisu zůstává nad 5 %.",
-     "published": "2026-12-24T14:34",
-     "why": "Slabší dolar stahuje USD/CZK mírně dolů, vysoké americké výnosy ale pokles brzdí."
-    },
-    {
-     "source": "Newsquawk",
-     "currency": "USD",
-     "title": "Zápis Fedu 30. prosince ukáže, jak pevná je shoda na zvyšování",
-     "url": "https://newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est",
-     "summary": "Trh dává lednovému zvýšení sazeb asi 85 % a do září 2027 čeká růst zhruba o 61 bb. Z 18 členů vedení Fedu jich pro rok 2027 devět vidí zvýšení o 50 bb a osm o 75 bb.",
-     "published": "2026-12-24T14:15",
-     "why": "Jestřábí zápis by dolar podpořil a tlačil USD/CZK vzhůru."
-    },
-    {
-     "source": "Reuters / Yahoo Finance",
-     "currency": "USD",
-     "title": "Ropa se drží nad 90 dolary, útoky u Ománu brání poklesu",
-     "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html",
-     "summary": "Brent se po středečním propadu o více než 3 % ustálil u 90,6 USD, když Trump vyloučil okamžitý úder na Írán. Zásoby ropy v USA nečekaně vzrostly o 828 tisíc barelů, útoky na tankery u Ománu ale pokračují.",
-     "published": "2026-12-24T13:10",
-     "why": "Klidnější ropa snižuje poptávku po dolaru jako bezpečné měně, což koruně pomáhá."
-    },
-    {
-     "source": "Newsquawk / UKMTO",
-     "currency": "USD",
-     "title": "Tanker u Ománu zasažen nebyl, náraz schytal remorkér",
-     "url": "https://newsquawk.com/headlines/ukmto-says-the-tanker-in-the-gulf-of-oman-was-not-struck-impact-was-to-a-tug-boat",
-     "summary": "Britské námořní středisko UKMTO upřesnilo ranní hlášení o incidentu poblíž ománského Šinásu. Tanker podle něj zásah neutrpěl.",
-     "published": "2026-12-24T11:17",
-     "why": "Menší obavy o dodávky ropy snižují zájem o dolar jako bezpečný přístav."
     }
    ],
    "EUR/USD": [
+    {
+     "source": "Yahoo Finance / Investing.com",
+     "currency": "USD",
+     "title": "Čína hrozí odvetou za čipový zákon, akcie vzácných zemin letí vzhůru",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/chinese-rare-earth-stocks-rally-045449513.html",
+     "summary": "Peking slíbil rázná protiopatření, konkrétní kroky ale neuvedl. Akcie čínských těžařů vzácných zemin v pátek vyskočily až o 10 %; na Čínu připadá 91 % jejich světového zpracování.",
+     "published": "2026-12-25T05:54",
+     "why": "Výpadek vzácných zemin by poškodil německý průmysl, což je riziko spíš pro euro."
+    },
+    {
+     "source": "investingLive",
+     "currency": "JPY",
+     "title": "Jádrová inflace v Tokiu překonala 3 %, odhad ale nenaplnila",
+     "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
+     "summary": "Prosincová jádrová inflace stoupla z 2,9 na 3,1 % r/r, čekalo se 3,2 %. Japonská centrální banka zvýšila sazbu na 1,50 % 18. prosince a pro leden řada analytiků čeká pauzu.",
+     "published": "2026-12-25T00:34",
+     "why": "Slabší podpora jenu nahrává dolaru, na EUR/USD je ale vliv jen okrajový."
+    },
+    {
+     "source": "Rudaw / Tasnim",
+     "currency": "USD",
+     "title": "Revoluční gardy hrozí zastavit těžbu ropy v regionu až na tři roky",
+     "url": "https://www.rudaw.net/english/categories/iran/1080768/iran-s-irgc-threatens-to-cripple-middle-east-oil-gas-production-in-christmas-message",
+     "summary": "Nové údery na Írán by podle gard vyřadily denní těžbu 25 milionů barelů ropy a 2 miliard m³ plynu. Trump předtím Teherán varoval, že pokud se nebude chovat slušně, dlouho nevydrží.",
+     "published": "2026-12-25",
+     "why": "Dražší energie škodí eurozóně víc než USA, riziko je proto pro euro."
+    },
+    {
+     "source": "Gulf News",
+     "currency": "USD",
+     "title": "Írán hlásí výbuchy tří tankerů na minách, USA to popírají",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+     "summary": "Námořnictvo gard tvrdí, že tři tankery v Hormuzském průlivu najely na miny; Washington to odmítá a příčina je sporná. Írán hlásí i vyřazení tří amerických dronů, USA to nepotvrdily.",
+     "published": "2026-12-25",
+     "why": "Riziko dražší ropy zatěžuje euro, protože eurozóna energie dováží."
+    },
     {
      "source": "investingLive",
      "currency": "USD",
@@ -186,45 +222,18 @@
      "summary": "Kuvajtská armáda oznámila, že reaguje na útok dronů. Cíle ani škody zatím nikdo nepotvrdil; Kuvajt patří k významným vývozcům ropy.",
      "published": "2026-12-24T18:07",
      "why": "Hrozba výpadku dodávek z Kuvajtu podporuje dolar a euru škodí."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Dolar před Vánoci mírně ztrácí, euro je u 1,069",
-     "url": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-rise-and-the-usd-slips-as-traders-head-into-christmas/",
-     "summary": "Dolar slábne vůči šesti ze sedmi hlavních měn, euro přidává asi 0,2 % na 1,0693 USD. Výnos amerického desetiletého dluhopisu zůstává nad 5 %.",
-     "published": "2026-12-24T14:34",
-     "why": "Euro se odlepilo od minim od března 2025, v tenkém trhu má ale pohyb malou váhu."
-    },
-    {
-     "source": "Newsquawk",
-     "currency": "USD",
-     "title": "Zápis Fedu 30. prosince ukáže, jak pevná je shoda na zvyšování",
-     "url": "https://newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est",
-     "summary": "Trh dává lednovému zvýšení sazeb asi 85 % a do září 2027 čeká růst zhruba o 61 bb. Z 18 členů vedení Fedu jich pro rok 2027 devět vidí zvýšení o 50 bb a osm o 75 bb.",
-     "published": "2026-12-24T14:15",
-     "why": "Potvrzení dalšího zvyšování by brzdilo zotavení eura."
-    },
-    {
-     "source": "Reuters / Yahoo Finance",
-     "currency": "USD",
-     "title": "Ropa se drží nad 90 dolary, útoky u Ománu brání poklesu",
-     "url": "https://finance.yahoo.com/energy/articles/oil-steadies-trump-eases-iran-121026766.html",
-     "summary": "Brent se po středečním propadu o více než 3 % ustálil u 90,6 USD, když Trump vyloučil okamžitý úder na Írán. Zásoby ropy v USA nečekaně vzrostly o 828 tisíc barelů, útoky na tankery u Ománu ale pokračují.",
-     "published": "2026-12-24T13:10",
-     "why": "Levnější energie eurozóně pomáhají, riziko výpadků dodávek ale dál podporuje dolar."
-    },
-    {
-     "source": "investingLive",
-     "currency": "EUR",
-     "title": "Stournaras: ECB nemusí na inflaci reagovat razantněji",
-     "url": "https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/",
-     "summary": "Řecký člen Rady guvernérů chce plynulé úpravy sazeb, které nepoškodí ekonomiku. Trh dává únorové pauze asi 88 % a další zvýšení o 25 bb plně započítává do června.",
-     "published": "2026-12-24T10:58",
-     "why": "Únorová pauza ECB proti čekanému zvýšení Fedu euru nepomáhá."
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "Rudaw / Tasnim",
+     "currency": "USD",
+     "title": "Revoluční gardy hrozí zastavit těžbu ropy v regionu až na tři roky",
+     "url": "https://www.rudaw.net/english/categories/iran/1080768/iran-s-irgc-threatens-to-cripple-middle-east-oil-gas-production-in-christmas-message",
+     "summary": "Nové údery na Írán by podle gard vyřadily denní těžbu 25 milionů barelů ropy a 2 miliard m³ plynu. Trump předtím Teherán varoval, že pokud se nebude chovat slušně, dlouho nevydrží.",
+     "published": "2026-12-25",
+     "why": "Koruna i zlotý na dražší energie doplácejí podobně, dopad na pár by měl být malý."
+    },
     {
      "source": "investingLive",
      "currency": "USD",
@@ -271,6 +280,15 @@
      "why": "Zlotý i koruna mají o svátcích nízkou likviditu, kříž tak může krátkodobě kolísat."
     },
     {
+     "source": "Onet / Dziennik Gazeta Prawna",
+     "currency": "PLN",
+     "title": "BNP Paribas čeká zlotý v roce 2027 na 4,40–4,45 za euro",
+     "url": "https://www.onet.pl/informacje/dziennik-gazeta-prawna/polska-gospodarka-spowolni-w-2027-r-zloty-znajdzie-sie-pod-presja/dk7t708,0666d3f1",
+     "summary": "Hlavní ekonom polské pobočky Michał Dybuła vidí tlak na zlotý kvůli menšímu sazbovému náskoku před eurozónou a většímu deficitu běžného účtu. Růst HDP má zpomalit asi na 3 % a NBP v 1. čtvrtletí jednou zvýšit sazby o 25 bb.",
+     "published": "2026-12-24T08:00",
+     "why": "Zlotý bez prostoru k většímu zisku by držel PLN/CZK poblíž dnešních úrovní, před volbami spíš níž."
+    },
+    {
      "source": "Newsquawk / FT",
      "currency": "EUR",
      "title": "USA chtějí do Evropy prodat LNG za 45 miliard dolarů",
@@ -278,30 +296,12 @@
      "summary": "Dodávky rozložené do 13 let mají nahradit ruské LNG, jehož dovoz EU od ledna zakazuje. Jde o cíl, který zmínil velvyslanec USA v Belgii, ne o podepsané smlouvy.",
      "published": "2026-12-24T06:31",
      "why": "Jistější dodávky plynu by pomohly zlotému i koruně podobně."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Příměří v obchodní válce USA a Číny platí do 10. července",
-     "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-oil-shrugs-off-houthi-claims/",
-     "summary": "Dohoda, která měla skončit 10. ledna, se prodlužuje o půl roku. Asijské akcie většinou rostly, jüan byl nejsilnější za týden a výnos amerického desetiletého dluhopisu se držel kolem 5,03 %.",
-     "published": "2026-12-24T04:50",
-     "why": "Lepší nálada podporuje obě měny, na jejich vzájemný kurz má malý vliv."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Ropa WTI uzavřela o 3,6 % níž, na 81,29 USD",
-     "url": "https://investinglive.com/commodities/crude-oil-settles-down-3-62-sellers-regain-the-upper-hand-below-the-100-hour-ma/",
-     "summary": "Únorový kontrakt odepsal 3,05 dolaru na barel. Předchozí den se ještě vyšplhal až k 85,08 dolaru, nad touto úrovní se ale neudržel.",
-     "why": "Levnější ropa pomáhá koruně i zlotému, na jejich vzájemný kurz má proto malý vliv.",
-     "published": "2026-12-23T21:00"
     }
    ]
   }
  },
  "banks": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "banks": [
    {
     "id": "CNB",
@@ -354,7 +354,7 @@
     "next": "2027-01-13",
     "bias": "stabilita; prostor pro zvýšení sazeb se podle analytiků zmenšil",
     "outlook6m": "RPP 2. 12. 2026 ponechala referenční sazbu na 3,75 % (lombardní 4,25 %, depozitní 3,25 %), v souladu s očekáváním všech analytiků v anketě PAP Biznes. Sazby jsou beze změny od 5. 3. 2026. Guvernér Glapiński 3. 12. řekl, že rada je velmi opatrná a připravuje se na případné zvýšení sazeb, o kterém zatím nerozhodla; inflace v 1. pololetí 2027 může při konci programu „Ceny Paliw Niżej“ překročit 3,5 %.",
-    "expect": "Příští rozhodovací zasedání RPP je naplánováno na 13. 1. 2027; komentátoři (Bankier.pl, Bank BPS) čekají sazby beze změny i v nejbližších měsících. Trh FRA ale počítá asi s 1,5 zvýšení o 25 bb během roku 2027 (FXMAG, 22. 12.).",
+    "expect": "Příští rozhodovací zasedání RPP je naplánováno na 13. 1. 2027; komentátoři (Bankier.pl, Bank BPS) čekají sazby beze změny i v nejbližších měsících. Trh FRA ale počítá asi s 1,5 zvýšení o 25 bb během roku 2027 (FXMAG, 22. 12.). BNP Paribas čeká jedno zvýšení o 25 bb v 1. čtvrtletí 2027 a později v roce možný prostor pro snížení (DGP, 24. 12.).",
     "drivers": "Inflace a její jádrová složka, regulované ceny energií, mzdy, fiskální politika, růst HDP, sentiment vůči CEE a sazební diferenciál vůči ČNB a ECB.",
     "url": "https://nbp.pl/en/monetary-policy/schedule-of-mpc-meetings/",
     "source": "RPP/NBP – rozhodnutí 2. 12. 2026, tisková konference 3. 12. 2026 (finwire.pl, Bankier.pl, Bank BPS, Strefa Inwestorów)"
@@ -502,15 +502,15 @@
   ]
  },
  "risk": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "items": [
    {
     "id": "brent",
     "label": "Brent",
-    "value": 90.46,
+    "value": 90.8,
     "unit": "USD/bbl",
-    "chg1d": -0.2,
-    "chg1m": -0.2,
+    "chg1d": 0.2,
+    "chg1m": 0.2,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
     "date": "2026-12-24"
    },
@@ -565,39 +565,9 @@
   ]
  },
  "calendar": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "note": "Časy jsou pražské. Konsenzus podle veřejných kalendářů, orientačně.",
   "items": [
-   {
-    "at": "2026-12-22T09:30",
-    "country": "PL",
-    "event": "Maloobchodní tržby (listopad)",
-    "consensus": "4,2 % r/r",
-    "previous": "3,5 % r/r",
-    "actual": "5,4 % r/r",
-    "importance": 2,
-    "why": "Silnější spotřeba podporuje zlotý a tím PLN/CZK."
-   },
-   {
-    "at": "2026-12-22T16:00",
-    "country": "US",
-    "event": "Spotřebitelská důvěra Conference Board (prosinec)",
-    "consensus": "101,7",
-    "previous": "103,3",
-    "actual": "92,2",
-    "importance": 2,
-    "why": "Lepší důvěra obvykle posiluje dolar, slabší ho tlačí dolů."
-   },
-   {
-    "at": "2026-12-22T16:00",
-    "country": "US",
-    "event": "Index výrobní aktivity richmondského Fedu (prosinec)",
-    "consensus": "4",
-    "previous": "3",
-    "actual": "4",
-    "importance": 1,
-    "why": ""
-   },
    {
     "at": "2026-12-23T09:00",
     "country": "CZ",
@@ -822,8 +792,8 @@
   }
  },
  "summary": {
-  "asOf": "2026-12-24",
-  "text": "Koruna podle fixingu ECB oslabila o 2,3 haléře na 24,49 Kč/EUR, za týden je ale beze změny. Nové útoky v Kuvajtu a u Hormuzu hrozí zdražit ropu, což by korunu oslabilo; Brent je zatím u 90 USD."
+  "asOf": "2026-12-25",
+  "text": "Koruna je podle čtvrtečního fixingu ECB na 24,49 Kč/EUR, za týden beze změny; dnes trhy stojí. Írán hrozí při nových úderech výpadkem ropy z regionu, což by po svátcích mohlo korunu oslabit."
  },
  "outlook": {
   "asOf": "2026-12-23",
