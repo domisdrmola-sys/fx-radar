@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "Middle East Eye / UKMTO",
+     "currency": "USD",
+     "title": "Neznámá střela zasáhla tanker u saúdského Džubajlu",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says",
+     "summary": "Britské centrum UKMTO hlásí zásah asi 66 námořních mil severovýchodně od Džubajlu v Perském zálivu. Požár na palubě je uhašený, posádka je v bezpečí a únik do moře hlášen není.",
+     "published": "2026-12-25T16:38",
+     "why": "Útoky se posouvají i k saúdským vodám; dražší ropa po svátcích by korunu oslabila."
+    },
+    {
      "source": "IBTimes Australia",
      "currency": "USD",
      "title": "Britové potvrdili zásah dvou tankerů u Ománu, tvrzení o minách ne",
@@ -40,6 +49,15 @@
      "why": "Svátečně tenké trhy nedávají koruně nový směr, slabší nálada v Asii jí ale nepomáhá."
     },
     {
+     "source": "Iran International",
+     "currency": "USD",
+     "title": "Írán: Hormuz se otevře až po konci války",
+     "url": "https://www.iranintl.com/en/202612259263",
+     "summary": "Ministr zahraničí Arákčí řekl v Uzbekistánu, že otevření průlivu závisí na zastavení amerických útoků a konci války. Teherán prý své podmínky už předložil.",
+     "published": "2026-12-25T06:58",
+     "why": "Rychlé uvolnění dodávek ropy se nerýsuje, což je pro korunu spíš nepříznivé."
+    },
+    {
      "source": "Yahoo Finance / Investing.com",
      "currency": "USD",
      "title": "Čína hrozí odvetou za čipový zákon, akcie vzácných zemin letí vzhůru",
@@ -56,27 +74,18 @@
      "summary": "Nové údery na Írán by podle gard vyřadily denní těžbu 25 milionů barelů ropy a 2 miliard m³ plynu. Trump předtím Teherán varoval, že pokud se nebude chovat slušně, dlouho nevydrží.",
      "published": "2026-12-25",
      "why": "Ropa se dnes neobchoduje; kdyby po svátcích zdražila, korunu by to oslabilo."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Wall Street před Vánoci rostla, S&P 500 přidal 0,7 %",
-     "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
-     "summary": "Zkrácené obchodování skončilo ziskem ve všech 11 sektorech, S&P 500 uzavřel na 7 431 bodech a Dow přidal 0,9 %. Za týden je S&P 500 výš o 1,8 %.",
-     "published": "2026-12-24T20:56",
-     "why": "Dobrá nálada na akciích rizikovějším měnám včetně koruny obvykle pomáhá."
-    },
-    {
-     "source": "APA / UKMTO",
-     "currency": "USD",
-     "title": "Další tanker napaden v Hormuzském průlivu, posádka je v pořádku",
-     "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341",
-     "summary": "Britské námořní středisko UKMTO označilo za útok incident asi 19 námořních mil od ománského Chasabu, k němuž došlo při výjezdu tankeru z průlivu. Únik do moře hlášen není.",
-     "published": "2026-12-24T19:44",
-     "why": "Útoky u Hormuzu drží riziko dražší ropy, která korunu obvykle oslabuje."
     }
    ],
    "USD/CZK": [
+    {
+     "source": "Middle East Eye / UKMTO",
+     "currency": "USD",
+     "title": "Neznámá střela zasáhla tanker u saúdského Džubajlu",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says",
+     "summary": "Britské centrum UKMTO hlásí zásah asi 66 námořních mil severovýchodně od Džubajlu v Perském zálivu. Požár na palubě je uhašený, posádka je v bezpečí a únik do moře hlášen není.",
+     "published": "2026-12-25T16:38",
+     "why": "Vyšší napětí v zálivu obvykle podporuje dolar proti koruně."
+    },
     {
      "source": "IBTimes Australia",
      "currency": "USD",
@@ -123,6 +132,15 @@
      "why": "Dolar se drží blízko maxim k jenu; na USD/CZK to dnes velký vliv nemá."
     },
     {
+     "source": "Iran International",
+     "currency": "USD",
+     "title": "Írán: Hormuz se otevře až po konci války",
+     "url": "https://www.iranintl.com/en/202612259263",
+     "summary": "Ministr zahraničí Arákčí řekl v Uzbekistánu, že otevření průlivu závisí na zastavení amerických útoků a konci války. Teherán prý své podmínky už předložil.",
+     "published": "2026-12-25T06:58",
+     "why": "Bez dohody zůstává poptávka po dolaru jako bezpečném přístavu, USD/CZK to drží výš."
+    },
+    {
      "source": "Yahoo Finance / Investing.com",
      "currency": "USD",
      "title": "Čína hrozí odvetou za čipový zákon, akcie vzácných zemin letí vzhůru",
@@ -130,27 +148,18 @@
      "summary": "Peking slíbil rázná protiopatření, konkrétní kroky ale neuvedl. Akcie čínských těžařů vzácných zemin v pátek vyskočily až o 10 %; na Čínu připadá 91 % jejich světového zpracování.",
      "published": "2026-12-25T05:54",
      "why": "Nové napětí mezi USA a Čínou by zvýšilo poptávku po bezpečí a tlačilo USD/CZK nahoru."
-    },
-    {
-     "source": "investingLive",
-     "currency": "JPY",
-     "title": "Jádrová inflace v Tokiu překonala 3 %, odhad ale nenaplnila",
-     "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
-     "summary": "Prosincová jádrová inflace stoupla z 2,9 na 3,1 % r/r, čekalo se 3,2 %. Japonská centrální banka zvýšila sazbu na 1,50 % 18. prosince a pro leden řada analytiků čeká pauzu.",
-     "published": "2026-12-25T00:34",
-     "why": "Data jenu příliš nepomáhají, a dolar tak zůstává silný; přímý dopad na korunu je malý."
-    },
-    {
-     "source": "Rudaw / Tasnim",
-     "currency": "USD",
-     "title": "Revoluční gardy hrozí zastavit těžbu ropy v regionu až na tři roky",
-     "url": "https://www.rudaw.net/english/categories/iran/1080768/iran-s-irgc-threatens-to-cripple-middle-east-oil-gas-production-in-christmas-message",
-     "summary": "Nové údery na Írán by podle gard vyřadily denní těžbu 25 milionů barelů ropy a 2 miliard m³ plynu. Trump předtím Teherán varoval, že pokud se nebude chovat slušně, dlouho nevydrží.",
-     "published": "2026-12-25",
-     "why": "Vyostření obvykle zdražuje ropu a posiluje dolar, tedy tlačí USD/CZK nahoru."
     }
    ],
    "EUR/USD": [
+    {
+     "source": "Middle East Eye / UKMTO",
+     "currency": "USD",
+     "title": "Neznámá střela zasáhla tanker u saúdského Džubajlu",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says",
+     "summary": "Britské centrum UKMTO hlásí zásah asi 66 námořních mil severovýchodně od Džubajlu v Perském zálivu. Požár na palubě je uhašený, posádka je v bezpečí a únik do moře hlášen není.",
+     "published": "2026-12-25T16:38",
+     "why": "Riziko pro dodávky ze zálivu škodí víc euru, protože eurozóna energie dováží."
+    },
     {
      "source": "IBTimes Australia",
      "currency": "USD",
@@ -197,6 +206,15 @@
      "why": "Euro je v tenkém obchodování bez pohybu, impulz přijde nejdřív po svátcích."
     },
     {
+     "source": "Iran International",
+     "currency": "USD",
+     "title": "Írán: Hormuz se otevře až po konci války",
+     "url": "https://www.iranintl.com/en/202612259263",
+     "summary": "Ministr zahraničí Arákčí řekl v Uzbekistánu, že otevření průlivu závisí na zastavení amerických útoků a konci války. Teherán prý své podmínky už předložil.",
+     "published": "2026-12-25T06:58",
+     "why": "Delší omezení průlivu prodražuje energie v eurozóně a tíží euro."
+    },
+    {
      "source": "Yahoo Finance / Investing.com",
      "currency": "USD",
      "title": "Čína hrozí odvetou za čipový zákon, akcie vzácných zemin letí vzhůru",
@@ -204,27 +222,18 @@
      "summary": "Peking slíbil rázná protiopatření, konkrétní kroky ale neuvedl. Akcie čínských těžařů vzácných zemin v pátek vyskočily až o 10 %; na Čínu připadá 91 % jejich světového zpracování.",
      "published": "2026-12-25T05:54",
      "why": "Výpadek vzácných zemin by poškodil německý průmysl, což je riziko spíš pro euro."
-    },
-    {
-     "source": "investingLive",
-     "currency": "JPY",
-     "title": "Jádrová inflace v Tokiu překonala 3 %, odhad ale nenaplnila",
-     "url": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
-     "summary": "Prosincová jádrová inflace stoupla z 2,9 na 3,1 % r/r, čekalo se 3,2 %. Japonská centrální banka zvýšila sazbu na 1,50 % 18. prosince a pro leden řada analytiků čeká pauzu.",
-     "published": "2026-12-25T00:34",
-     "why": "Slabší podpora jenu nahrává dolaru, na EUR/USD je ale vliv jen okrajový."
-    },
-    {
-     "source": "Rudaw / Tasnim",
-     "currency": "USD",
-     "title": "Revoluční gardy hrozí zastavit těžbu ropy v regionu až na tři roky",
-     "url": "https://www.rudaw.net/english/categories/iran/1080768/iran-s-irgc-threatens-to-cripple-middle-east-oil-gas-production-in-christmas-message",
-     "summary": "Nové údery na Írán by podle gard vyřadily denní těžbu 25 milionů barelů ropy a 2 miliard m³ plynu. Trump předtím Teherán varoval, že pokud se nebude chovat slušně, dlouho nevydrží.",
-     "published": "2026-12-25",
-     "why": "Dražší energie škodí eurozóně víc než USA, riziko je proto pro euro."
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "Middle East Eye / UKMTO",
+     "currency": "USD",
+     "title": "Neznámá střela zasáhla tanker u saúdského Džubajlu",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says",
+     "summary": "Britské centrum UKMTO hlásí zásah asi 66 námořních mil severovýchodně od Džubajlu v Perském zálivu. Požár na palubě je uhašený, posádka je v bezpečí a únik do moře hlášen není.",
+     "published": "2026-12-25T16:38",
+     "why": "Koruna i zlotý na dražší ropu reagují podobně, kříž by se měl hnout málo."
+    },
     {
      "source": "IBTimes Australia",
      "currency": "USD",
@@ -269,15 +278,6 @@
      "summary": "Zkrácené obchodování skončilo ziskem ve všech 11 sektorech, S&P 500 uzavřel na 7 431 bodech a Dow přidal 0,9 %. Za týden je S&P 500 výš o 1,8 %.",
      "published": "2026-12-24T20:56",
      "why": "Lepší nálada pomáhá zlotému i koruně, na jejich vzájemný kurz má malý vliv."
-    },
-    {
-     "source": "APA / UKMTO",
-     "currency": "USD",
-     "title": "Další tanker napaden v Hormuzském průlivu, posádka je v pořádku",
-     "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341",
-     "summary": "Britské námořní středisko UKMTO označilo za útok incident asi 19 námořních mil od ománského Chasabu, k němuž došlo při výjezdu tankeru z průlivu. Únik do moře hlášen není.",
-     "published": "2026-12-24T19:44",
-     "why": "Dražší ropa by oslabila zlotý i korunu podobně, kříž by se proto příliš nehnul."
     },
     {
      "source": "Reuters / Yahoo Finance",
@@ -793,7 +793,7 @@
  },
  "summary": {
   "asOf": "2026-12-25",
-  "text": "Koruna je podle čtvrtečního fixingu ECB na 24,49 Kč/EUR, za týden beze změny; dnes trhy stojí. U Ománu byly potvrzeny zásahy dvou tankerů, miny v Hormuzu USA popírají; růst ropy by po svátcích korunu oslabil."
+  "text": "Koruna je podle čtvrtečního fixingu ECB na 24,49 Kč/EUR, za týden beze změny; dnes trhy stojí. Střela zasáhla tanker u Saúdské Arábie a Írán chce Hormuz otevřít až po konci války; dražší ropa by po svátcích korunu oslabila."
  },
  "outlook": {
   "asOf": "2026-12-23",
