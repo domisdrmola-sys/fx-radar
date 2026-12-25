@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "IBTimes Australia",
+     "currency": "USD",
+     "title": "Britové potvrdili zásah dvou tankerů u Ománu, tvrzení o minách ne",
+     "url": "https://ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866",
+     "summary": "Námořní centrum UKMTO eviduje dva čtvrteční zásahy u ománského pobřeží. Íránské složky se v počtu hořících tankerů rozcházejí (3 až 7) a provoz v Hormuzu je asi 80 % pod předválečnou úrovní.",
+     "published": "2026-12-25T16:05",
+     "why": "Riziko dražší ropy po svátcích trvá, což by korunu vůči euru oslabilo."
+    },
+    {
      "source": "The Defense Post",
      "currency": "USD",
      "title": "Bessent: Írán o minách v Hormuzu lže, průliv je otevřený",
@@ -65,18 +74,27 @@
      "summary": "Britské námořní středisko UKMTO označilo za útok incident asi 19 námořních mil od ománského Chasabu, k němuž došlo při výjezdu tankeru z průlivu. Únik do moře hlášen není.",
      "published": "2026-12-24T19:44",
      "why": "Útoky u Hormuzu drží riziko dražší ropy, která korunu obvykle oslabuje."
-    },
-    {
-     "source": "investingLive / NBC",
-     "currency": "USD",
-     "title": "Trump podepíše přísnější kontroly vývozu čipů do Číny",
-     "url": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
-     "summary": "Zákon omezí vývoz nejpokročilejších čipů pro umělou inteligenci a Kongresu dá dohled nad dalšími licencemi. Peking podle zpráv zvažuje odvetné omezení vývozu vzácných zemin.",
-     "published": "2026-12-24T18:58",
-     "why": "Nové napětí mezi USA a Čínou by mohlo zasáhnout evropský průmysl a nepřímo i korunu."
     }
    ],
    "USD/CZK": [
+    {
+     "source": "IBTimes Australia",
+     "currency": "USD",
+     "title": "Britové potvrdili zásah dvou tankerů u Ománu, tvrzení o minách ne",
+     "url": "https://ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866",
+     "summary": "Námořní centrum UKMTO eviduje dva čtvrteční zásahy u ománského pobřeží. Íránské složky se v počtu hořících tankerů rozcházejí (3 až 7) a provoz v Hormuzu je asi 80 % pod předválečnou úrovní.",
+     "published": "2026-12-25T16:05",
+     "why": "Nejistota kolem dopravy ropy nahrává dolaru proti koruně."
+    },
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Analytici čekají v roce 2027 další růst Wall Street",
+     "url": "https://investinglive.com/stocks/where-will-the-s-p-500-end-2027-we-put-the-wisdom-of-the-crowd-to-the-test/",
+     "summary": "Medián 34 odhadů vidí S&P 500 na konci roku 2027 na 8 300 bodech, na Štědrý den index zavřel na 7 431. UBS v prosinci svůj cíl snížila z 8 200 na 7 700 kvůli přísnějšímu Fedu.",
+     "published": "2026-12-25T15:40",
+     "why": "Optimismus na akciích koruně obvykle pomáhá, přísnější Fed by ale podpořil dolar."
+    },
     {
      "source": "The Defense Post",
      "currency": "USD",
@@ -130,27 +148,27 @@
      "summary": "Nové údery na Írán by podle gard vyřadily denní těžbu 25 milionů barelů ropy a 2 miliard m³ plynu. Trump předtím Teherán varoval, že pokud se nebude chovat slušně, dlouho nevydrží.",
      "published": "2026-12-25",
      "why": "Vyostření obvykle zdražuje ropu a posiluje dolar, tedy tlačí USD/CZK nahoru."
+    }
+   ],
+   "EUR/USD": [
+    {
+     "source": "IBTimes Australia",
+     "currency": "USD",
+     "title": "Britové potvrdili zásah dvou tankerů u Ománu, tvrzení o minách ne",
+     "url": "https://ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866",
+     "summary": "Námořní centrum UKMTO eviduje dva čtvrteční zásahy u ománského pobřeží. Íránské složky se v počtu hořících tankerů rozcházejí (3 až 7) a provoz v Hormuzu je asi 80 % pod předválečnou úrovní.",
+     "published": "2026-12-25T16:05",
+     "why": "Eurozóna energie dováží, delší omezení Hormuzu proto tíží spíš euro."
     },
     {
      "source": "investingLive",
      "currency": "USD",
-     "title": "Wall Street před Vánoci rostla, S&P 500 přidal 0,7 %",
-     "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
-     "summary": "Zkrácené obchodování skončilo ziskem ve všech 11 sektorech, S&P 500 uzavřel na 7 431 bodech a Dow přidal 0,9 %. Za týden je S&P 500 výš o 1,8 %.",
-     "published": "2026-12-24T20:56",
-     "why": "Chuť riskovat snižuje zájem o dolar jako bezpečný přístav a koruně mírně pomáhá."
+     "title": "Analytici čekají v roce 2027 další růst Wall Street",
+     "url": "https://investinglive.com/stocks/where-will-the-s-p-500-end-2027-we-put-the-wisdom-of-the-crowd-to-the-test/",
+     "summary": "Medián 34 odhadů vidí S&P 500 na konci roku 2027 na 8 300 bodech, na Štědrý den index zavřel na 7 431. UBS v prosinci svůj cíl snížila z 8 200 na 7 700 kvůli přísnějšímu Fedu.",
+     "published": "2026-12-25T15:40",
+     "why": "Růst amerických akcií láká kapitál do dolaru, dobrá nálada ale zároveň snižuje poptávku po něm jako bezpečném přístavu."
     },
-    {
-     "source": "APA / UKMTO",
-     "currency": "USD",
-     "title": "Další tanker napaden v Hormuzském průlivu, posádka je v pořádku",
-     "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341",
-     "summary": "Britské námořní středisko UKMTO označilo za útok incident asi 19 námořních mil od ománského Chasabu, k němuž došlo při výjezdu tankeru z průlivu. Únik do moře hlášen není.",
-     "published": "2026-12-24T19:44",
-     "why": "Vyhrocení u Hormuzu obvykle podporuje dolar a USD/CZK tlačí vzhůru."
-    }
-   ],
-   "EUR/USD": [
     {
      "source": "The Defense Post",
      "currency": "USD",
@@ -204,27 +222,18 @@
      "summary": "Nové údery na Írán by podle gard vyřadily denní těžbu 25 milionů barelů ropy a 2 miliard m³ plynu. Trump předtím Teherán varoval, že pokud se nebude chovat slušně, dlouho nevydrží.",
      "published": "2026-12-25",
      "why": "Dražší energie škodí eurozóně víc než USA, riziko je proto pro euro."
-    },
-    {
-     "source": "Arab News / AFP",
-     "currency": "USD",
-     "title": "Írán říká, že čínským lodím pomáhá proplout Hormuzem",
-     "url": "https://www.arabnews.com/middle-east/iran-says-facilitated-chinese-ships-passage-through-hormuz-3017752",
-     "summary": "Vyjednavač Ghalibaf uvedl, že Teherán přijal zvláštní opatření pro bezpečnou plavbu čínských lodí navzdory americké blokádě. Průlivem běžně prochází asi pětina světového vývozu ropy a LNG.",
-     "published": "2026-12-25",
-     "why": "Plynulejší doprava by zmírnila tlak na ceny energií a pomohla euru, jde ale jen o íránské tvrzení."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Wall Street před Vánoci rostla, S&P 500 přidal 0,7 %",
-     "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
-     "summary": "Zkrácené obchodování skončilo ziskem ve všech 11 sektorech, S&P 500 uzavřel na 7 431 bodech a Dow přidal 0,9 %. Za týden je S&P 500 výš o 1,8 %.",
-     "published": "2026-12-24T20:56",
-     "why": "Lepší nálada na trzích obvykle mírně nahrává euru proti dolaru."
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "IBTimes Australia",
+     "currency": "USD",
+     "title": "Britové potvrdili zásah dvou tankerů u Ománu, tvrzení o minách ne",
+     "url": "https://ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866",
+     "summary": "Námořní centrum UKMTO eviduje dva čtvrteční zásahy u ománského pobřeží. Íránské složky se v počtu hořících tankerů rozcházejí (3 až 7) a provoz v Hormuzu je asi 80 % pod předválečnou úrovní.",
+     "published": "2026-12-25T16:05",
+     "why": "Česko i Polsko ropu dovážejí, dopad na kříž by měl být malý."
+    },
     {
      "source": "The Defense Post",
      "currency": "USD",
@@ -287,15 +296,6 @@
      "summary": "Analytici XTB za tím vidí menší sazbový náskok před ECB (100 místo 200 bb) a deficit běžného účtu 1,7 % HDP. Poslední dva týdny přinesly první známky stabilizace.",
      "published": "2026-12-24T12:07",
      "why": "Zlotý letos vůči koruně výrazně ztratil; ustálení by pokles PLN/CZK mohlo zastavit."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Na Štědrý den se obchoduje zkráceně, zítra je většina trhů zavřená",
-     "url": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/",
-     "summary": "Burzy v Německu, Itálii a Švýcarsku dnes neotevřou, Londýn, Paříž, Madrid a New York končí dříve (akcie v USA v 19:00). V pátek stojí téměř všechny velké trhy, výjimkou jsou Japonsko a Čína.",
-     "published": "2026-12-24T08:14",
-     "why": "Zlotý i koruna mají o svátcích nízkou likviditu, kříž tak může krátkodobě kolísat."
     }
    ]
   }
@@ -793,7 +793,7 @@
  },
  "summary": {
   "asOf": "2026-12-25",
-  "text": "Koruna je podle čtvrtečního fixingu ECB na 24,49 Kč/EUR, za týden beze změny; dnes trhy stojí. USA odmítají íránská tvrzení o minách v Hormuzu; po svátcích rozhodne reakce ropy, její růst by korunu oslabil."
+  "text": "Koruna je podle čtvrtečního fixingu ECB na 24,49 Kč/EUR, za týden beze změny; dnes trhy stojí. U Ománu byly potvrzeny zásahy dvou tankerů, miny v Hormuzu USA popírají; růst ropy by po svátcích korunu oslabil."
  },
  "outlook": {
   "asOf": "2026-12-23",
