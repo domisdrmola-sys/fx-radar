@@ -5,6 +5,42 @@
    "EUR/CZK": [
     {
      "source": "XTB / FXstreet.cz",
+     "currency": "USD",
+     "title": "Přísnější limity na vývoz čipů do Číny začnou platit",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212488.html",
+     "summary": "Zákon nabude účinnosti i bez Trumpova podpisu a Peking hrozí odvetou včetně omezení vývozu vzácných zemin. Americké akcie večer mírně ztrácely a dolar držel zisky.",
+     "published": "2026-12-28T19:19",
+     "why": "Obchodní spor USA s Čínou by zhoršil vyhlídky exportního Česka a tížil korunu."
+    },
+    {
+     "source": "FXstreet.cz",
+     "currency": "USD",
+     "title": "Ropa po úderu na Kubu nakonec zlevnila",
+     "url": "https://www.fxstreet.cz/komodity-ceny-ropy-navzdory-utoku-na-kubu-klesaji-brent-sestoupil-pod-90-usd.html",
+     "summary": "Po úvodním růstu asi o dolar se Brent večer vrátil pod 90 USD za barel a americká WTI k 79,50 USD. Kuba není významným dodavatelem ropy a další údery USA podle Trumpa neplánují.",
+     "published": "2026-12-28T18:30",
+     "why": "Levnější ropa zlepšuje českou obchodní bilanci a tlak na korunu mírní."
+    },
+    {
+     "source": "Hospodářská komora / FXstreet.cz",
+     "currency": "CZK",
+     "title": "Téměř polovina českých exportérů získala nový trh",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212486.html",
+     "summary": "V říjnovém šetření Hospodářské komory a EGAP mezi 253 firmami hlásilo nový zahraniční trh za poslední rok 46 % z nich. Rostoucí obchodní bariéry trápí 27 % a geopolitická rizika 23 % firem.",
+     "published": "2026-12-28T18:13",
+     "why": "Širší odbytiště exportu korunu dlouhodobě podporují, okamžitý vliv na kurz je malý."
+    },
+    {
+     "source": "FXstreet.cz",
+     "currency": "USD",
+     "title": "Kuba přerušila diplomatické vztahy s USA",
+     "url": "https://www.fxstreet.cz/kuba-prerusuje-diplomaticke-vztahy-s-usa.html",
+     "summary": "Havana reaguje na americký úder a vyzve americké diplomaty k odjezdu. Trump podle Wall Street Journal další údery neplánuje, při kubánské odvetě se to ale může změnit.",
+     "published": "2026-12-28T16:58",
+     "why": "Přetrvávající napětí drží investory opatrné, což koruně škodí."
+    },
+    {
+     "source": "XTB / FXstreet.cz",
      "currency": "EUR",
      "title": "EU od 1. ledna zakáže dovoz ruského LNG",
      "url": "https://www.fxstreet.cz/zpravodajstvi-212480.html",
@@ -38,45 +74,36 @@
      "summary": "První lednové aukce proběhnou 13. ledna, další 20. a 27. ledna. Ministerstvo počítá i s možností nového eurového dluhopisu podle českého práva.",
      "published": "2026-12-28T14:00",
      "why": "Velká nabídka může zvedat české výnosy; silný zájem zahraničí by koruně pomohl, slabý by ji oslabil."
-    },
-    {
-     "source": "Reuters / BNN Bloomberg",
-     "currency": "EUR",
-     "title": "Výnosy v eurozóně zůstávají u třítýdenních maxim",
-     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/",
-     "summary": "Desetiletý Bund nesl dopoledne 3,27 %, francouzský dluhopis 4,71 % a italský 4,33 %. Trh mírně snížil sázky na další zvýšení sazeb ECB v březnu, zhruba na 50 %.",
-     "published": "2026-12-28T11:34",
-     "why": "Menší sázky na ECB brzdí euro, a koruně tak mírně pomáhají."
-    },
-    {
-     "source": "Reuters / Yahoo",
-     "currency": "USD",
-     "title": "Írán odmítl jednat s USA, dokud trvá blokáda a sankce",
-     "url": "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
-     "summary": "Mluvčí íránské diplomacie Baghájí uvedl, že americká nabídka přímých rozhovorů vynechala blokádu i sankce. Teherán podmiňuje jednání a otevření Hormuzu splněním sedmi podmínek.",
-     "published": "2026-12-28T11:22",
-     "why": "Bez dohody zůstává ropa drahá, což korunu vůči euru spíš oslabuje."
-    },
-    {
-     "source": "Komerční banka / Kurzy.cz",
-     "currency": "CZK",
-     "title": "Češi před Vánoci utráceli kartami výrazně víc",
-     "url": "https://zpravy.kurzy.cz/887080-predvanocni-nakupy-nabraly-na-obratkach-klienti-komercni-banky-utratili-kartami-o-23--vice-nez-v/",
-     "summary": "Klienti Komerční banky zaplatili od 1. do 21. prosince kartami o 23 % víc než ve stejném období října a o 15 % víc než v listopadu. Průměrná platba proti říjnu vzrostla o 12 %.",
-     "published": "2026-12-28T11:06",
-     "why": "Růst před svátky je z velké části sezonní; silná spotřeba by podpořila vyšší sazby ČNB a korunu."
-    },
-    {
-     "source": "Bloomberg / SWI swissinfo.ch",
-     "currency": "USD",
-     "title": "Dolar po úderu na Kubu posílil, akcie klesají",
-     "url": "https://www.swissinfo.ch/eng/dollar-gains-as-us-announces-cuba-strike:-markets-wrap/92602665",
-     "summary": "Dolarový index Bloombergu přidal 0,3 %, euro o 0,3 % kleslo a futures na Nasdaq 100 ztrácely 1,4 %. Investory vedle Kuby znepokojují i přísnější pravidla pro vývoz čipů, ropa Brent se téměř nehnula.",
-     "published": "2026-12-28T08:50",
-     "why": "Horší nálada na trzích obvykle korunu vůči euru mírně oslabuje."
     }
    ],
    "USD/CZK": [
+    {
+     "source": "XTB / FXstreet.cz",
+     "currency": "USD",
+     "title": "Přísnější limity na vývoz čipů do Číny začnou platit",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212488.html",
+     "summary": "Zákon nabude účinnosti i bez Trumpova podpisu a Peking hrozí odvetou včetně omezení vývozu vzácných zemin. Americké akcie večer mírně ztrácely a dolar držel zisky.",
+     "published": "2026-12-28T19:19",
+     "why": "Opatrnost investorů nahrává dolaru, a drží tak USD/CZK výš."
+    },
+    {
+     "source": "FXstreet.cz",
+     "currency": "USD",
+     "title": "Ropa po úderu na Kubu nakonec zlevnila",
+     "url": "https://www.fxstreet.cz/komodity-ceny-ropy-navzdory-utoku-na-kubu-klesaji-brent-sestoupil-pod-90-usd.html",
+     "summary": "Po úvodním růstu asi o dolar se Brent večer vrátil pod 90 USD za barel a americká WTI k 79,50 USD. Kuba není významným dodavatelem ropy a další údery USA podle Trumpa neplánují.",
+     "published": "2026-12-28T18:30",
+     "why": "Levnější ropa koruně mírně pomáhá a růst USD/CZK může brzdit."
+    },
+    {
+     "source": "FXstreet.cz",
+     "currency": "USD",
+     "title": "Kuba přerušila diplomatické vztahy s USA",
+     "url": "https://www.fxstreet.cz/kuba-prerusuje-diplomaticke-vztahy-s-usa.html",
+     "summary": "Havana reaguje na americký úder a vyzve americké diplomaty k odjezdu. Trump podle Wall Street Journal další údery neplánuje, při kubánské odvetě se to ale může změnit.",
+     "published": "2026-12-28T16:58",
+     "why": "Hrozba odvety podporuje poptávku po dolaru jako bezpečném přístavu."
+    },
     {
      "source": "Dallas Fed / StockAnalysis",
      "currency": "USD",
@@ -121,36 +148,36 @@
      "summary": "Mluvčí íránské diplomacie Baghájí uvedl, že americká nabídka přímých rozhovorů vynechala blokádu i sankce. Teherán podmiňuje jednání a otevření Hormuzu splněním sedmi podmínek.",
      "published": "2026-12-28T11:22",
      "why": "Trvající konflikt drží poptávku po dolaru a USD/CZK výš."
-    },
-    {
-     "source": "Bloomberg / SWI swissinfo.ch",
-     "currency": "USD",
-     "title": "Dolar po úderu na Kubu posílil, akcie klesají",
-     "url": "https://www.swissinfo.ch/eng/dollar-gains-as-us-announces-cuba-strike:-markets-wrap/92602665",
-     "summary": "Dolarový index Bloombergu přidal 0,3 %, euro o 0,3 % kleslo a futures na Nasdaq 100 ztrácely 1,4 %. Investory vedle Kuby znepokojují i přísnější pravidla pro vývoz čipů, ropa Brent se téměř nehnula.",
-     "published": "2026-12-28T08:50",
-     "why": "Silnější dolar a opatrnost investorů tlačí USD/CZK nahoru."
-    },
-    {
-     "source": "ČSOB / Kurzy.cz",
-     "currency": "EUR",
-     "title": "Eurodolar může do konce roku stagnovat, čeká se na zápis Fedu",
-     "url": "https://zpravy.kurzy.cz/887050-eurodolar-zakoncuje-rok-pobliz-1-07-eur-usd/",
-     "summary": "ČSOB čeká, že se euro v tenkém svátečním obchodování udrží poblíž 1,07 USD. Hlavní událostí týdne je středeční zápis z jednání Fedu.",
-     "published": "2026-12-28T08:34",
-     "why": "Zápis Fedu může v tenkém trhu rozhýbat dolar, a tím i USD/CZK."
-    },
-    {
-     "source": "CBS News",
-     "currency": "USD",
-     "title": "USA zaútočily na sklady vojenských dronů v Havaně",
-     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-     "summary": "Letouny F-35 zasáhly čtyři sklady, kde měla kubánská armáda podle Washingtonu útočné drony. Operace byla podle amerických představitelů omezená a další údery se nechystají.",
-     "published": "2026-12-28T08:17",
-     "why": "Geopolitické napětí zvyšuje poptávku po dolaru a tlačí USD/CZK nahoru."
     }
    ],
    "EUR/USD": [
+    {
+     "source": "XTB / FXstreet.cz",
+     "currency": "USD",
+     "title": "Přísnější limity na vývoz čipů do Číny začnou platit",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212488.html",
+     "summary": "Zákon nabude účinnosti i bez Trumpova podpisu a Peking hrozí odvetou včetně omezení vývozu vzácných zemin. Americké akcie večer mírně ztrácely a dolar držel zisky.",
+     "published": "2026-12-28T19:19",
+     "why": "Nervozita kolem Číny podporuje dolar a drží euro pod tlakem."
+    },
+    {
+     "source": "FXstreet.cz",
+     "currency": "USD",
+     "title": "Ropa po úderu na Kubu nakonec zlevnila",
+     "url": "https://www.fxstreet.cz/komodity-ceny-ropy-navzdory-utoku-na-kubu-klesaji-brent-sestoupil-pod-90-usd.html",
+     "summary": "Po úvodním růstu asi o dolar se Brent večer vrátil pod 90 USD za barel a americká WTI k 79,50 USD. Kuba není významným dodavatelem ropy a další údery USA podle Trumpa neplánují.",
+     "published": "2026-12-28T18:30",
+     "why": "Levnější energie jsou pro eurozónu úlevou, a tedy mírnou podporou eura."
+    },
+    {
+     "source": "FXstreet.cz",
+     "currency": "USD",
+     "title": "Kuba přerušila diplomatické vztahy s USA",
+     "url": "https://www.fxstreet.cz/kuba-prerusuje-diplomaticke-vztahy-s-usa.html",
+     "summary": "Havana reaguje na americký úder a vyzve americké diplomaty k odjezdu. Trump podle Wall Street Journal další údery neplánuje, při kubánské odvetě se to ale může změnit.",
+     "published": "2026-12-28T16:58",
+     "why": "Geopolitická nejistota nahrává dolaru proti euru."
+    },
     {
      "source": "Dallas Fed / StockAnalysis",
      "currency": "USD",
@@ -195,36 +222,27 @@
      "summary": "Listopadový deficit dosáhl 162,7 mld. USD po 149,7 mld. v říjnu, trh čekal asi 146 mld. Vývoz klesl o 3,0 % a dovoz stoupl o 1,8 %, hlavně kvůli investičnímu zboží.",
      "published": "2026-12-28T14:37",
      "why": "Vyšší schodek je pro dolar mírně negativní, a tedy lehká podpora pro euro."
-    },
-    {
-     "source": "Reuters / BNN Bloomberg",
-     "currency": "EUR",
-     "title": "Výnosy v eurozóně zůstávají u třítýdenních maxim",
-     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/",
-     "summary": "Desetiletý Bund nesl dopoledne 3,27 %, francouzský dluhopis 4,71 % a italský 4,33 %. Trh mírně snížil sázky na další zvýšení sazeb ECB v březnu, zhruba na 50 %.",
-     "published": "2026-12-28T11:34",
-     "why": "Slábnoucí sázky na březnové zvýšení ECB euru proti dolaru nepomáhají."
-    },
-    {
-     "source": "Reuters / Yahoo",
-     "currency": "USD",
-     "title": "Írán odmítl jednat s USA, dokud trvá blokáda a sankce",
-     "url": "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
-     "summary": "Mluvčí íránské diplomacie Baghájí uvedl, že americká nabídka přímých rozhovorů vynechala blokádu i sankce. Teherán podmiňuje jednání a otevření Hormuzu splněním sedmi podmínek.",
-     "published": "2026-12-28T11:22",
-     "why": "Drahé energie škodí eurozóně víc než USA, euro zůstává pod tlakem."
-    },
-    {
-     "source": "Bloomberg / SWI swissinfo.ch",
-     "currency": "USD",
-     "title": "Dolar po úderu na Kubu posílil, akcie klesají",
-     "url": "https://www.swissinfo.ch/eng/dollar-gains-as-us-announces-cuba-strike:-markets-wrap/92602665",
-     "summary": "Dolarový index Bloombergu přidal 0,3 %, euro o 0,3 % kleslo a futures na Nasdaq 100 ztrácely 1,4 %. Investory vedle Kuby znepokojují i přísnější pravidla pro vývoz čipů, ropa Brent se téměř nehnula.",
-     "published": "2026-12-28T08:50",
-     "why": "Poptávka po bezpečí nahrává dolaru a tlačí EUR/USD dolů."
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "XTB / FXstreet.cz",
+     "currency": "USD",
+     "title": "Přísnější limity na vývoz čipů do Číny začnou platit",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212488.html",
+     "summary": "Zákon nabude účinnosti i bez Trumpova podpisu a Peking hrozí odvetou včetně omezení vývozu vzácných zemin. Americké akcie večer mírně ztrácely a dolar držel zisky.",
+     "published": "2026-12-28T19:19",
+     "why": "Horší nálada na trzích tíží obě měny podobně, vliv na kříž je malý."
+    },
+    {
+     "source": "PAP / Forsal.pl",
+     "currency": "PLN",
+     "title": "PKO BP: euro může do konce roku otestovat 4,45 zlotého",
+     "url": "https://forsal.pl/finanse/waluty/artykuly/11422960,ile-kosztuja-dolar-euro-i-frank-kursy-walut-28122026.html",
+     "summary": "Stratég PKO BP Mirosław Budzicki vidí zlotý pod tlakem geopolitiky. Středeční zápis Fedu podle něj nejspíš posílí očekávání dalšího zvyšování amerických sazeb, což zlotému nesvědčí.",
+     "published": "2026-12-28T17:50",
+     "why": "Slabší zlotý by při stabilní koruně tlačil PLN/CZK dolů."
+    },
     {
      "source": "XTB / FXstreet.cz",
      "currency": "EUR",
@@ -278,24 +296,6 @@
      "summary": "Dolarový index Bloombergu přidal 0,3 %, euro o 0,3 % kleslo a futures na Nasdaq 100 ztrácely 1,4 %. Investory vedle Kuby znepokojují i přísnější pravidla pro vývoz čipů, ropa Brent se téměř nehnula.",
      "published": "2026-12-28T08:50",
      "why": "Opatrnost investorů tíží zlotý i korunu, zlotý ráno ztrácel."
-    },
-    {
-     "source": "CBS News",
-     "currency": "USD",
-     "title": "USA zaútočily na sklady vojenských dronů v Havaně",
-     "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
-     "summary": "Letouny F-35 zasáhly čtyři sklady, kde měla kubánská armáda podle Washingtonu útočné drony. Operace byla podle amerických představitelů omezená a další údery se nechystají.",
-     "published": "2026-12-28T08:17",
-     "why": "Na zlotý i korunu působí horší nálada podobně, vliv na kříž je malý."
-    },
-    {
-     "source": "fxmag.pl / Goldman Sachs",
-     "currency": "USD",
-     "title": "Goldman Sachs: dolar má v roce 2027 znovu mírně slábnout",
-     "url": "https://www.fxmag.pl/waluty/kurs-dolara-przed-oslabieniem-w-2027-usd-powinien-wznowic-swoj-lagodny-spadek-prognozy-dla-usdpln-i-euro-eurusd-kursy-walut",
-     "summary": "V nejbližších měsících podle banky převažují faktory ve prospěch dolaru a kolísání měn má růst. Během roku 2027 by se měl dolar vrátit k pozvolnému poklesu.",
-     "published": "2026-12-28T07:52",
-     "why": "Slabší dolar by pomohl oběma měnám, zlotému obvykle o něco víc."
     }
    ]
   }
@@ -507,31 +507,31 @@
    {
     "id": "brent",
     "label": "Brent",
-    "value": 89.78,
+    "value": 90.49,
     "unit": "USD/bbl",
-    "chg1d": -1.1,
-    "chg1m": -0.7,
+    "chg1d": -0.3,
+    "chg1m": 0.1,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
     "date": "2026-12-28"
    },
    {
     "id": "ttf",
     "label": "Plyn TTF",
-    "value": 66.78,
+    "value": 66.19,
     "unit": "EUR/MWh",
-    "chg1d": 3.1,
-    "chg1m": -22.2,
+    "chg1d": 2.2,
+    "chg1m": -22.9,
     "why": "Koruna i zlotý jsou citlivé na ceny energií; drahý plyn je oslabuje.",
     "date": "2026-12-28"
    },
    {
     "id": "czbund",
     "label": "Spread ČR 10Y–Bund",
-    "value": 203,
+    "value": 202,
     "unit": "bb",
     "prev1m": 202,
     "cz": 5.28,
-    "de": 3.25,
+    "de": 3.26,
     "date": "2026-12-28",
     "why": "O kolik víc platí Česko za desetiletý dluh než Německo; rozšiřování obvykle oslabuje korunu."
    },
@@ -556,9 +556,9 @@
    {
     "id": "vix",
     "label": "VIX",
-    "value": 16.18,
+    "value": 15.57,
     "unit": "",
-    "chg1d": 9.2,
+    "chg1d": 5.1,
     "why": "Index strachu na akciích; nad 20–25 obvykle slábnou CZK, PLN a HUF.",
     "date": "2026-12-28"
    }
@@ -582,7 +582,7 @@
     "at": "2026-12-28T16:30",
     "country": "US",
     "event": "Průmyslový index dallaského Fedu (prosinec)",
-    "consensus": "",
+    "consensus": "5,0",
     "previous": "6,8",
     "actual": "−1,9",
     "importance": 1,
@@ -602,7 +602,7 @@
     "at": "2026-12-30T15:45",
     "country": "US",
     "event": "Chicago PMI (prosinec)",
-    "consensus": "",
+    "consensus": "asi 56",
     "previous": "57,4",
     "actual": "",
     "importance": 1,
@@ -763,7 +763,7 @@
  },
  "summary": {
   "asOf": "2026-12-28",
-  "text": "Koruna oslabila: fixing ECB 24,518 Kč/EUR po čtvrtečních 24,493, během dne byla podle KB nejslabší od března (24,53). Úder USA na Kubu posílil dolar k 1,067 za euro; ve středu ho může dál podpořit zápis Fedu."
+  "text": "Koruna oslabila: fixing ECB 24,518 Kč/EUR po čtvrtečních 24,493, v 17 h byla u 24,53, nejslabší od března. Dolar po úderu na Kubu drží zisky (1,067 za euro); ve středu ho může podpořit zápis Fedu."
  },
  "outlook": {
   "asOf": "2026-12-28",
