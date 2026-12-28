@@ -4,6 +4,42 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "Ministerstvo financí / Kurzy.cz",
+     "currency": "CZK",
+     "title": "Stát chce v 1. čtvrtletí prodat dluhopisy za 100–120 mld. Kč",
+     "url": "https://zpravy.kurzy.cz/887119-emisni-kalendar-strednedobych-a-dlouhodobych-statnich-dluhopisu-leden-2027/",
+     "summary": "První lednové aukce proběhnou 13. ledna, další 20. a 27. ledna. Ministerstvo počítá i s možností nového eurového dluhopisu podle českého práva.",
+     "published": "2026-12-28T14:00",
+     "why": "Velká nabídka může zvedat české výnosy; silný zájem zahraničí by koruně pomohl, slabý by ji oslabil."
+    },
+    {
+     "source": "Reuters / BNN Bloomberg",
+     "currency": "EUR",
+     "title": "Výnosy v eurozóně zůstávají u třítýdenních maxim",
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/",
+     "summary": "Desetiletý Bund nesl dopoledne 3,27 %, francouzský dluhopis 4,71 % a italský 4,33 %. Trh mírně snížil sázky na další zvýšení sazeb ECB v březnu, zhruba na 50 %.",
+     "published": "2026-12-28T11:34",
+     "why": "Menší sázky na ECB brzdí euro, a koruně tak mírně pomáhají."
+    },
+    {
+     "source": "Reuters / Yahoo",
+     "currency": "USD",
+     "title": "Írán odmítl jednat s USA, dokud trvá blokáda a sankce",
+     "url": "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
+     "summary": "Mluvčí íránské diplomacie Baghájí uvedl, že americká nabídka přímých rozhovorů vynechala blokádu i sankce. Teherán podmiňuje jednání a otevření Hormuzu splněním sedmi podmínek.",
+     "published": "2026-12-28T11:22",
+     "why": "Bez dohody zůstává ropa drahá, což korunu vůči euru spíš oslabuje."
+    },
+    {
+     "source": "Komerční banka / Kurzy.cz",
+     "currency": "CZK",
+     "title": "Češi před Vánoci utráceli kartami výrazně víc",
+     "url": "https://zpravy.kurzy.cz/887080-predvanocni-nakupy-nabraly-na-obratkach-klienti-komercni-banky-utratili-kartami-o-23--vice-nez-v/",
+     "summary": "Klienti Komerční banky zaplatili od 1. do 21. prosince kartami o 23 % víc než ve stejném období října a o 15 % víc než v listopadu. Průměrná platba proti říjnu vzrostla o 12 %.",
+     "published": "2026-12-28T11:06",
+     "why": "Růst před svátky je z velké části sezonní; silná spotřeba by podpořila vyšší sazby ČNB a korunu."
+    },
+    {
      "source": "Bloomberg / SWI swissinfo.ch",
      "currency": "USD",
      "title": "Dolar po úderu na Kubu posílil, akcie klesají",
@@ -31,15 +67,6 @@
      "why": "Nový konflikt zhoršuje náladu na trzích; při eskalaci by koruna oslabila."
     },
     {
-     "source": "Arab News",
-     "currency": "USD",
-     "title": "Ropa mírně klesá, ve hře jsou přímé rozhovory USA s Íránem",
-     "url": "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
-     "summary": "Brent ráno klesl o 0,1 % na 90,67 USD. Teherán na návrh viceprezidenta Vance zatím neodpověděl a u ománského Chasabu byl zasažen další tanker.",
-     "published": "2026-12-28T08:07",
-     "why": "Dohoda by ropu zlevnila a koruně pomohla, útoky na tankery ale riziko drží."
-    },
-    {
      "source": "CNBC",
      "currency": "USD",
      "title": "Trump označil Fed za nejnebezpečnějšího nepřítele USA",
@@ -47,36 +74,27 @@
      "summary": "Prezident znovu žádá nižší sazby a poukazuje na úrokové náklady vlády, které za fiskální rok 2026 dosáhly 1,05 bilionu USD. Fed přitom 9. 12. sazby zvýšil na 4,00–4,25 % a inflace je 3,7 %.",
      "published": "2026-12-28T03:28",
      "why": "Na korunu k euru má spor jen nepřímý vliv přes náladu na trzích."
-    },
-    {
-     "source": "CNBC",
-     "currency": "USD",
-     "title": "Trump nechá zákon o vývozu čipů do Číny platit bez podpisu",
-     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-     "summary": "Zákon zakazuje prodej čipů Nvidia Blackwell do Číny a zpřísňuje kontrolu vývozu. Peking hrozí odvetou a podle zpráv zvažuje i úplný zákaz vývozu vzácných zemin.",
-     "published": "2026-12-27T23:40",
-     "why": "Zákaz vývozu vzácných zemin by zasáhl automobilky a oslabil korunu."
-    },
-    {
-     "source": "Middle East Eye / UKMTO",
-     "currency": "USD",
-     "title": "Neznámá střela zasáhla tanker u saúdského Džubajlu",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says",
-     "summary": "Britské centrum UKMTO hlásí zásah asi 66 námořních mil severovýchodně od Džubajlu v Perském zálivu. Požár na palubě je uhašený, posádka je v bezpečí a únik do moře hlášen není.",
-     "published": "2026-12-25T16:38",
-     "why": "Útoky se posouvají i k saúdským vodám; dražší ropa po svátcích by korunu oslabila."
-    },
-    {
-     "source": "IBTimes Australia",
-     "currency": "USD",
-     "title": "Britové potvrdili zásah dvou tankerů u Ománu, tvrzení o minách ne",
-     "url": "https://ibtimes.com.au/iran-attacks-shipping-strait-hormuz-1881866",
-     "summary": "Námořní centrum UKMTO eviduje dva čtvrteční zásahy u ománského pobřeží. Íránské složky se v počtu hořících tankerů rozcházejí (3 až 7) a provoz v Hormuzu je asi 80 % pod předválečnou úrovní.",
-     "published": "2026-12-25T16:05",
-     "why": "Riziko dražší ropy po svátcích trvá, což by korunu vůči euru oslabilo."
     }
    ],
    "USD/CZK": [
+    {
+     "source": "ActionForex",
+     "currency": "USD",
+     "title": "Schodek obchodu USA se zbožím nečekaně narostl",
+     "url": "https://www.actionforex.com/live-comments/665256-us-goods-trade-deficit-widens-to-usd-162-7b-as-capital-goods-imports-surge/",
+     "summary": "Listopadový deficit dosáhl 162,7 mld. USD po 149,7 mld. v říjnu, trh čekal asi 146 mld. Vývoz klesl o 3,0 % a dovoz stoupl o 1,8 %, hlavně kvůli investičnímu zboží.",
+     "published": "2026-12-28T14:37",
+     "why": "Horší obchod ubírá růstu HDP a dolaru mírně škodí, USD/CZK by mohl brzdit."
+    },
+    {
+     "source": "Reuters / Yahoo",
+     "currency": "USD",
+     "title": "Írán odmítl jednat s USA, dokud trvá blokáda a sankce",
+     "url": "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
+     "summary": "Mluvčí íránské diplomacie Baghájí uvedl, že americká nabídka přímých rozhovorů vynechala blokádu i sankce. Teherán podmiňuje jednání a otevření Hormuzu splněním sedmi podmínek.",
+     "published": "2026-12-28T11:22",
+     "why": "Trvající konflikt drží poptávku po dolaru a USD/CZK výš."
+    },
     {
      "source": "Bloomberg / SWI swissinfo.ch",
      "currency": "USD",
@@ -105,15 +123,6 @@
      "why": "Geopolitické napětí zvyšuje poptávku po dolaru a tlačí USD/CZK nahoru."
     },
     {
-     "source": "Arab News",
-     "currency": "USD",
-     "title": "Ropa mírně klesá, ve hře jsou přímé rozhovory USA s Íránem",
-     "url": "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
-     "summary": "Brent ráno klesl o 0,1 % na 90,67 USD. Teherán na návrh viceprezidenta Vance zatím neodpověděl a u ománského Chasabu byl zasažen další tanker.",
-     "published": "2026-12-28T08:07",
-     "why": "Pokrok v rozhovorech by oslabil dolar jako bezpečný přístav, zatím se nerýsuje."
-    },
-    {
      "source": "fxmag.pl / Goldman Sachs",
      "currency": "USD",
      "title": "Goldman Sachs: dolar má v roce 2027 znovu mírně slábnout",
@@ -139,18 +148,45 @@
      "summary": "Zákon zakazuje prodej čipů Nvidia Blackwell do Číny a zpřísňuje kontrolu vývozu. Peking hrozí odvetou a podle zpráv zvažuje i úplný zákaz vývozu vzácných zemin.",
      "published": "2026-12-27T23:40",
      "why": "Obchodní napětí s Čínou zvyšuje poptávku po bezpečí a tlačí USD/CZK nahoru."
-    },
-    {
-     "source": "Middle East Eye / UKMTO",
-     "currency": "USD",
-     "title": "Neznámá střela zasáhla tanker u saúdského Džubajlu",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says",
-     "summary": "Britské centrum UKMTO hlásí zásah asi 66 námořních mil severovýchodně od Džubajlu v Perském zálivu. Požár na palubě je uhašený, posádka je v bezpečí a únik do moře hlášen není.",
-     "published": "2026-12-25T16:38",
-     "why": "Vyšší napětí v zálivu obvykle podporuje dolar proti koruně."
     }
    ],
    "EUR/USD": [
+    {
+     "source": "Parkiet / XTB",
+     "currency": "PLN",
+     "title": "XTB čeká v roce 2027 silnější zlotý",
+     "url": "https://www.parkiet.com/waluty/art45689371-zloty-wsrod-najslabszych-walut-2026-r-co-czeka-nas-w-2027-r",
+     "summary": "Zlotý letos ztratil asi 5 % k euru a 14 % k dolaru, hlavně kvůli pádu eurodolaru. Analytik XTB čeká v roce 2027 obrat dolaru a žádné zvýšení sazeb NBP, rizikem je blokáda Hormuzu a volby ve Francii i Polsku.",
+     "published": "2026-12-28T15:13",
+     "why": "Slabší dolar je v základním scénáři podporou pro euro, v 1. čtvrtletí ale může ještě posílit."
+    },
+    {
+     "source": "ActionForex",
+     "currency": "USD",
+     "title": "Schodek obchodu USA se zbožím nečekaně narostl",
+     "url": "https://www.actionforex.com/live-comments/665256-us-goods-trade-deficit-widens-to-usd-162-7b-as-capital-goods-imports-surge/",
+     "summary": "Listopadový deficit dosáhl 162,7 mld. USD po 149,7 mld. v říjnu, trh čekal asi 146 mld. Vývoz klesl o 3,0 % a dovoz stoupl o 1,8 %, hlavně kvůli investičnímu zboží.",
+     "published": "2026-12-28T14:37",
+     "why": "Vyšší schodek je pro dolar mírně negativní, a tedy lehká podpora pro euro."
+    },
+    {
+     "source": "Reuters / BNN Bloomberg",
+     "currency": "EUR",
+     "title": "Výnosy v eurozóně zůstávají u třítýdenních maxim",
+     "url": "https://www.bnnbloomberg.ca/business/international/2026/12/28/euro-zone-yields-hold-steady-all-eyes-on-fallout-from-us-strikes-on-cuba/",
+     "summary": "Desetiletý Bund nesl dopoledne 3,27 %, francouzský dluhopis 4,71 % a italský 4,33 %. Trh mírně snížil sázky na další zvýšení sazeb ECB v březnu, zhruba na 50 %.",
+     "published": "2026-12-28T11:34",
+     "why": "Slábnoucí sázky na březnové zvýšení ECB euru proti dolaru nepomáhají."
+    },
+    {
+     "source": "Reuters / Yahoo",
+     "currency": "USD",
+     "title": "Írán odmítl jednat s USA, dokud trvá blokáda a sankce",
+     "url": "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
+     "summary": "Mluvčí íránské diplomacie Baghájí uvedl, že americká nabídka přímých rozhovorů vynechala blokádu i sankce. Teherán podmiňuje jednání a otevření Hormuzu splněním sedmi podmínek.",
+     "published": "2026-12-28T11:22",
+     "why": "Drahé energie škodí eurozóně víc než USA, euro zůstává pod tlakem."
+    },
     {
      "source": "Bloomberg / SWI swissinfo.ch",
      "currency": "USD",
@@ -179,15 +215,6 @@
      "why": "Dolar slouží jako bezpečný přístav, eskalace by euro dál oslabila."
     },
     {
-     "source": "Arab News",
-     "currency": "USD",
-     "title": "Ropa mírně klesá, ve hře jsou přímé rozhovory USA s Íránem",
-     "url": "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
-     "summary": "Brent ráno klesl o 0,1 % na 90,67 USD. Teherán na návrh viceprezidenta Vance zatím neodpověděl a u ománského Chasabu byl zasažen další tanker.",
-     "published": "2026-12-28T08:07",
-     "why": "Levnější ropa by pomohla euru, protože eurozóna energie dováží."
-    },
-    {
      "source": "fxmag.pl / Goldman Sachs",
      "currency": "USD",
      "title": "Goldman Sachs: dolar má v roce 2027 znovu mírně slábnout",
@@ -195,36 +222,27 @@
      "summary": "V nejbližších měsících podle banky převažují faktory ve prospěch dolaru a kolísání měn má růst. Během roku 2027 by se měl dolar vrátit k pozvolnému poklesu.",
      "published": "2026-12-28T07:52",
      "why": "Nejdřív spíš tlak na euro, později v roce 2027 prostor k jeho růstu."
-    },
-    {
-     "source": "CNBC",
-     "currency": "USD",
-     "title": "Trump označil Fed za nejnebezpečnějšího nepřítele USA",
-     "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-     "summary": "Prezident znovu žádá nižší sazby a poukazuje na úrokové náklady vlády, které za fiskální rok 2026 dosáhly 1,05 bilionu USD. Fed přitom 9. 12. sazby zvýšil na 4,00–4,25 % a inflace je 3,7 %.",
-     "published": "2026-12-28T03:28",
-     "why": "Politický tlak na Fed je pro dolar riziko a euru by mohl pomoci."
-    },
-    {
-     "source": "CNBC",
-     "currency": "USD",
-     "title": "Trump nechá zákon o vývozu čipů do Číny platit bez podpisu",
-     "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-     "summary": "Zákon zakazuje prodej čipů Nvidia Blackwell do Číny a zpřísňuje kontrolu vývozu. Peking hrozí odvetou a podle zpráv zvažuje i úplný zákaz vývozu vzácných zemin.",
-     "published": "2026-12-27T23:40",
-     "why": "Výpadek vzácných zemin by poškodil hlavně německý průmysl, riziko je spíš pro euro."
-    },
-    {
-     "source": "Middle East Eye / UKMTO",
-     "currency": "USD",
-     "title": "Neznámá střela zasáhla tanker u saúdského Džubajlu",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says",
-     "summary": "Britské centrum UKMTO hlásí zásah asi 66 námořních mil severovýchodně od Džubajlu v Perském zálivu. Požár na palubě je uhašený, posádka je v bezpečí a únik do moře hlášen není.",
-     "published": "2026-12-25T16:38",
-     "why": "Riziko pro dodávky ze zálivu škodí víc euru, protože eurozóna energie dováží."
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "Parkiet / XTB",
+     "currency": "PLN",
+     "title": "XTB čeká v roce 2027 silnější zlotý",
+     "url": "https://www.parkiet.com/waluty/art45689371-zloty-wsrod-najslabszych-walut-2026-r-co-czeka-nas-w-2027-r",
+     "summary": "Zlotý letos ztratil asi 5 % k euru a 14 % k dolaru, hlavně kvůli pádu eurodolaru. Analytik XTB čeká v roce 2027 obrat dolaru a žádné zvýšení sazeb NBP, rizikem je blokáda Hormuzu a volby ve Francii i Polsku.",
+     "published": "2026-12-28T15:13",
+     "why": "Zotavení zlotého by při stabilní koruně tlačilo PLN/CZK nahoru."
+    },
+    {
+     "source": "Reuters / Yahoo",
+     "currency": "USD",
+     "title": "Írán odmítl jednat s USA, dokud trvá blokáda a sankce",
+     "url": "https://www.yahoo.com/news/articles/iran-says-no-talks-us-102211908.html",
+     "summary": "Mluvčí íránské diplomacie Baghájí uvedl, že americká nabídka přímých rozhovorů vynechala blokádu i sankce. Teherán podmiňuje jednání a otevření Hormuzu splněním sedmi podmínek.",
+     "published": "2026-12-28T11:22",
+     "why": "Dražší ropa tíží korunu i zlotý podobně, vliv na kříž je malý."
+    },
     {
      "source": "fxmag.pl",
      "currency": "PLN",
@@ -253,15 +271,6 @@
      "why": "Na zlotý i korunu působí horší nálada podobně, vliv na kříž je malý."
     },
     {
-     "source": "Arab News",
-     "currency": "USD",
-     "title": "Ropa mírně klesá, ve hře jsou přímé rozhovory USA s Íránem",
-     "url": "https://www.arabnews.com/energy/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks-3018003",
-     "summary": "Brent ráno klesl o 0,1 % na 90,67 USD. Teherán na návrh viceprezidenta Vance zatím neodpověděl a u ománského Chasabu byl zasažen další tanker.",
-     "published": "2026-12-28T08:07",
-     "why": "Česko i Polsko ropu dovážejí, dopad na kříž je malý."
-    },
-    {
      "source": "fxmag.pl / Goldman Sachs",
      "currency": "USD",
      "title": "Goldman Sachs: dolar má v roce 2027 znovu mírně slábnout",
@@ -287,15 +296,6 @@
      "summary": "Zákon zakazuje prodej čipů Nvidia Blackwell do Číny a zpřísňuje kontrolu vývozu. Peking hrozí odvetou a podle zpráv zvažuje i úplný zákaz vývozu vzácných zemin.",
      "published": "2026-12-27T23:40",
      "why": "Český průmysl je na dodávky pro automobilky citlivější, PLN/CZK by mohl mírně růst."
-    },
-    {
-     "source": "Middle East Eye / UKMTO",
-     "currency": "USD",
-     "title": "Neznámá střela zasáhla tanker u saúdského Džubajlu",
-     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-saudi-arabia-ukmto-says",
-     "summary": "Britské centrum UKMTO hlásí zásah asi 66 námořních mil severovýchodně od Džubajlu v Perském zálivu. Požár na palubě je uhašený, posádka je v bezpečí a únik do moře hlášen není.",
-     "published": "2026-12-25T16:38",
-     "why": "Koruna i zlotý na dražší ropu reagují podobně, kříž by se měl hnout málo."
     }
    ]
   }
@@ -326,7 +326,7 @@
     "next": "2027-02-04",
     "bias": "po třetím letošním zvýšení bez závazku; další krok závisí na datech",
     "outlook6m": "ECB 17. 12. 2026 zvýšila sazby o 25 bb: depozitní 2,75 %, hlavní refinanční 2,90 %, mezní 3,15 % (od 23. 12.). Projekce: inflace 3,1 % v 2026 i 2027, 2,3 % v 2028 a 2,0 % v 2029; HDP 1,1 % a 1,4 %. Lagardeová označila výhled inflace za velmi nejistý.",
-    "expect": "Příští zasedání s rozhodnutím je 4. 2. 2027, poslední před odchodem Lagardeové 7. 2. 2027; ECB se k dalšímu kroku nezavazuje. 18. 12. Kocher a Kazimír připustili další zvýšení v roce 2027 podle mzdových dohod (Reuters), 22. 12. mluvil o možném dalším zvýšení i Kazaks a 23. 12. Šimkus, podle kterého růst sazeb nejspíš nekončí (Newsquawk). Goldman Sachs AM vidí možné zvýšení už v březnu, jeho pravděpodobnost se odhaduje na 60–80 % (investingLive, 22. 12.). Stournaras 24. 12. nevidí potřebu razantnější reakce a Schnabelová uvedla, že o březnu rozhodnou data. Trh dává únorové pauze asi 88 %, pro březen je blízko 50–60 % a do června plně započítává zvýšení o 25 bb (investingLive, Trading Economics, 24. 12.).",
+    "expect": "Příští zasedání s rozhodnutím je 4. 2. 2027, poslední před odchodem Lagardeové 7. 2. 2027; ECB se k dalšímu kroku nezavazuje. 18. 12. Kocher a Kazimír připustili další zvýšení v roce 2027 podle mzdových dohod (Reuters), 22. 12. mluvil o možném dalším zvýšení i Kazaks a 23. 12. Šimkus, podle kterého růst sazeb nejspíš nekončí (Newsquawk). Goldman Sachs AM vidí možné zvýšení už v březnu, jeho pravděpodobnost se odhaduje na 60–80 % (investingLive, 22. 12.). Stournaras 24. 12. nevidí potřebu razantnější reakce a Schnabelová uvedla, že o březnu rozhodnou data. Trh dává únorové pauze asi 88 %, do června plně započítává zvýšení o 25 bb (investingLive, Trading Economics, 24. 12.); březnové zvýšení cení asi na 50 % (Reuters, 28. 12.).",
     "drivers": "Energie a ropa, jádrová inflace, mzdy, dlouhé výnosy, růst eurozóny, fiskální rizika ve Francii a Itálii a kurz eura.",
     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
     "source": "ECB – rozhodnutí a projekce 17. 12. 2026; Reuters (tisková konference)"
@@ -340,7 +340,7 @@
     "next": "2027-01-27",
     "bias": "jestřábí; po prosincovém zvýšení dot plot signalizuje další zvýšení v roce 2027",
     "outlook6m": "Fed 9. 12. 2026 jednomyslně (12:0) zvýšil pásmo o 25 bb na 4,00–4,25 %, druhé zvýšení letos po září. Medián projekcí vidí sazbu 4,6 % na konci roku 2027 (asi dvě další zvýšení), jádrovou PCE inflaci 2,7 % a růst HDP 2,5 %.",
-    "expect": "Další zasedání FOMC končí 27. 1. 2027. Předseda Warsh označil trh práce za vyvážený a inflaci za příliš vysokou; 17 z 18 členů čeká sazby na konci roku 2027 výš než dnes. 18. 12. Williams (NY Fed) i Hammacková (Cleveland) uvedli, že sazby bude v roce 2027 nejspíš nutné dál zvýšit. Trh 23. 12. večer cenil lednové zvýšení asi na 85 % a pro celý rok 2027 dvě zvýšení s možností třetího (XTB). Spotřebitelská důvěra v prosinci nečekaně klesla na 92,2 bodu (konsenzus 102). Jádrová PCE inflace v listopadu stoupla na 3,4 % r/r podle očekávání, celková byla 3,8 % (konsenzus 3,7 %). Stephen Parker (JPMorgan Private Bank) čeká už jen lednové zvýšení a pak pauzu (Patria, 25. 12.). Trump 27. 12. označil Fed za nejnebezpečnějšího nepřítele země a znovu žádal nižší sazby (CNBC). Zápis z prosincového zasedání vyjde 30. 12.",
+    "expect": "Další zasedání FOMC končí 27. 1. 2027. Předseda Warsh označil trh práce za vyvážený a inflaci za příliš vysokou; 17 z 18 členů čeká sazby na konci roku 2027 výš než dnes. 18. 12. Williams (NY Fed) i Hammacková (Cleveland) uvedli, že sazby bude v roce 2027 nejspíš nutné dál zvýšit. Trh cení lednové zvýšení asi na 85 % (CME FedWatch, 28. 12.) a pro celý rok 2027 dvě zvýšení s možností třetího (XTB, 23. 12.). Spotřebitelská důvěra v prosinci nečekaně klesla na 92,2 bodu (konsenzus 102). Jádrová PCE inflace v listopadu stoupla na 3,4 % r/r podle očekávání, celková byla 3,8 % (konsenzus 3,7 %). Stephen Parker (JPMorgan Private Bank) čeká už jen lednové zvýšení a pak pauzu (Patria, 25. 12.). Trump 27. 12. označil Fed za nejnebezpečnějšího nepřítele země a znovu žádal nižší sazby (CNBC). Zápis z prosincového zasedání vyjde 30. 12.",
     "drivers": "CPI/PCE, trh práce, dlouhé výnosy amerických dluhopisů, ropa, fiskální politika, finanční podmínky a geopolitika.",
     "url": "https://www.federalreserve.gov/monetarypolicy.htm",
     "source": "Fed – rozhodnutí FOMC 9. 12. 2026 (StockAnalysis, CNBC)"
@@ -354,7 +354,7 @@
     "next": "2027-01-13",
     "bias": "stabilita; prostor pro zvýšení sazeb se podle analytiků zmenšil",
     "outlook6m": "RPP 2. 12. 2026 ponechala referenční sazbu na 3,75 % (lombardní 4,25 %, depozitní 3,25 %), v souladu s očekáváním všech analytiků v anketě PAP Biznes. Sazby jsou beze změny od 5. 3. 2026. Guvernér Glapiński 3. 12. řekl, že rada je velmi opatrná a připravuje se na případné zvýšení sazeb, o kterém zatím nerozhodla; inflace v 1. pololetí 2027 může při konci programu „Ceny Paliw Niżej“ překročit 3,5 %.",
-    "expect": "Příští rozhodovací zasedání RPP je naplánováno na 13. 1. 2027; komentátoři (Bankier.pl, Bank BPS) čekají sazby beze změny i v nejbližších měsících. Trh FRA ale počítá asi s 1,5 zvýšení o 25 bb během roku 2027 (FXMAG, 22. 12.). BNP Paribas čeká jedno zvýšení o 25 bb v 1. čtvrtletí 2027 a později v roce možný prostor pro snížení (DGP, 24. 12.).",
+    "expect": "Příští rozhodovací zasedání RPP je naplánováno na 13. 1. 2027; komentátoři (Bankier.pl, Bank BPS) čekají sazby beze změny i v nejbližších měsících. Trh FRA ale počítá asi s 1,5 zvýšení o 25 bb během roku 2027 (FXMAG, 22. 12.). BNP Paribas čeká jedno zvýšení o 25 bb v 1. čtvrtletí 2027 a později v roce možný prostor pro snížení (DGP, 24. 12.). XTB v základním scénáři nečeká v roce 2027 žádné zvýšení (Parkiet, 28. 12.).",
     "drivers": "Inflace a její jádrová složka, regulované ceny energií, mzdy, fiskální politika, růst HDP, sentiment vůči CEE a sazební diferenciál vůči ČNB a ECB.",
     "url": "https://nbp.pl/en/monetary-policy/schedule-of-mpc-meetings/",
     "source": "RPP/NBP – rozhodnutí 2. 12. 2026, tisková konference 3. 12. 2026 (finwire.pl, Bankier.pl, Bank BPS, Strefa Inwestorów)"
@@ -362,27 +362,27 @@
   ]
  },
  "cnb": {
-  "date": "2026-12-23",
+  "date": "2026-12-28",
   "source": "ČNB – kurzy devizového trhu",
   "rates": {
-   "EUR": 24.47,
-   "USD": 22.915,
+   "EUR": 24.52,
+   "USD": 22.963,
    "PLN": 5.522,
-   "HUF100": 6.675
+   "HUF100": 6.7
   }
  },
  "mm": {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-28",
   "note": "Mezibankové sazby p.a. v %, pro orientační výpočet forwardů. WIBOR 1M a 12M jsou z 10. 12.",
   "CZK": {
    "src": "PRIBOR",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "basis": 360,
    "r": {
     "1M": 4.07,
-    "3M": 4.1,
+    "3M": 4.11,
     "6M": 4.2,
-    "12M": 4.36
+    "12M": 4.37
    }
   },
   "EUR": {
@@ -507,20 +507,20 @@
    {
     "id": "brent",
     "label": "Brent",
-    "value": 90.72,
+    "value": 90.47,
     "unit": "USD/bbl",
-    "chg1d": -0.1,
-    "chg1m": 0.3,
+    "chg1d": -0.4,
+    "chg1m": 0.0,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
     "date": "2026-12-28"
    },
    {
     "id": "ttf",
     "label": "Plyn TTF",
-    "value": 65.3,
+    "value": 66.32,
     "unit": "EUR/MWh",
-    "chg1d": 0.85,
-    "chg1m": -23.9,
+    "chg1d": 2.4,
+    "chg1m": -22.7,
     "why": "Koruna i zlotý jsou citlivé na ceny energií; drahý plyn je oslabuje.",
     "date": "2026-12-28"
    },
@@ -538,7 +538,7 @@
    {
     "id": "btp",
     "label": "Spread BTP–Bund 10Y",
-    "value": 107,
+    "value": 108,
     "unit": "bb",
     "prev1m": 105,
     "date": "2026-12-28",
@@ -547,20 +547,20 @@
    {
     "id": "oat",
     "label": "Spread OAT–Bund 10Y",
-    "value": 141.6,
+    "value": 144.1,
     "unit": "bb",
-    "prev1m": 153.1,
-    "date": "2026-12-23",
+    "prev1m": 145.1,
+    "date": "2026-12-28",
     "why": "Francouzské fiskální napětí je teď hlavní evropské riziko pro EUR."
    },
    {
     "id": "vix",
     "label": "VIX",
-    "value": 14.83,
+    "value": 16.86,
     "unit": "",
-    "chg1d": -5.4,
+    "chg1d": 13.8,
     "why": "Index strachu na akciích; nad 20–25 obvykle slábnou CZK, PLN a HUF.",
-    "date": "2026-12-24"
+    "date": "2026-12-28"
    }
   ]
  },
@@ -574,7 +574,7 @@
     "event": "Obchodní bilance zboží, předběžně (listopad)",
     "consensus": "asi −145,8 mld. USD",
     "previous": "−149,7 mld. USD",
-    "actual": "",
+    "actual": "−162,7 mld. USD",
     "importance": 1,
     "why": ""
    },
@@ -743,7 +743,7 @@
  },
  "summary": {
   "asOf": "2026-12-28",
-  "text": "Koruna byla na posledním fixingu ECB (24. 12.) na 24,49 Kč/EUR, za týden beze změny. Po americkém úderu na Kubu ráno posílil dolar a euro kleslo pod 1,07 USD; ve středu čeká trhy zápis Fedu, jestřábí tón by dolaru pomohl."
+  "text": "Koruna slábne: ČNB dnes vyhlásila 24,52 Kč/EUR po 24,47 z 23. 12. Schodek obchodu USA se zbožím byl vyšší (162,7 vs. asi 146 mld. USD), dolar ale drží u 1,07 za euro; ve středu ho může podpořit zápis Fedu."
  },
  "outlook": {
   "asOf": "2026-12-28",
