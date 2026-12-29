@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "XTB / FXstreet.cz",
+     "currency": "USD",
+     "title": "Výnosy v USA krátce přes 5,10 %, akcie klesají druhý den",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212539.html",
+     "summary": "Desetiletý výnos se poté vrátil k 5,06 %, akcie tíží i krádež kódu modelů AI u Googlu. Trh dává lednovému zvýšení sazeb Fedu asi 85 % a dalšímu v březnu 64 %.",
+     "published": "2026-12-29T19:40",
+     "why": "Vysoké americké výnosy a horší nálada na akciích korunu spíš oslabují."
+    },
+    {
      "source": "Fio banka / FXstreet.cz",
      "currency": "CZK",
      "title": "Pražská burza rostla poosmé v řadě",
@@ -20,6 +29,24 @@
      "summary": "Kurz se podle KB dostal těsně pod 24,55 Kč/EUR, zhruba na úroveň z konce března, a dolar u 23 Kč je nejdražší od dubna 2025. Trh plně započítává dvě další zvýšení sazeb Fedu v 1. pololetí 2027.",
      "published": "2026-12-29T17:14",
      "why": "Zbytek týdne bez důležitých dat určí směr koruny hlavně geopolitika."
+    },
+    {
+     "source": "FXstreet.cz",
+     "currency": "CZK",
+     "title": "Koruna odpoledne umazala část ztrát vůči euru",
+     "url": "https://www.fxstreet.cz/forex-koruna-mirne-posilila-vuci-euru-k-dolaru-stagnovala.html",
+     "summary": "V 17 hodin se obchodovala za 24,51 Kč/EUR, o dva haléře silnější než v pondělí. K dolaru zůstala na 22,98 Kč.",
+     "published": "2026-12-29T17:00",
+     "why": "Jde jen o malou korekci, koruna zůstává poblíž nejslabších úrovní od konce března."
+    },
+    {
+     "source": "Kurzy.cz",
+     "currency": "CZK",
+     "title": "Kybernetické útoky omezily služby českých bank",
+     "url": "https://zpravy.kurzy.cz/887205-kyberneticke-utoky-na-firmy-vcetne-ceskych-bank-problemy-trvaji/",
+     "summary": "J&T Banka dočasně omezila internetové bankovnictví a zpracování transakcí. Článek zmiňuje i útoky na další banky, Česká spořitelna ale mluví o technickém výpadku plateb bez ohrožení peněz a dat klientů.",
+     "published": "2026-12-29T16:58",
+     "why": "Přímý dopad na korunu zatím vidět není, delší výpadky by ale mohly zhoršit náladu vůči domácím bankám."
     },
     {
      "source": "XTB / FXstreet.cz",
@@ -47,36 +74,36 @@
      "summary": "Vůči libře koruna oslabila asi o 6 %, k zlotému naopak zhruba o 4 % posílila. Martin Komrska z UniCredit ji přesto označuje za překvapivě odolnou a nejstabilnější měnu regionu.",
      "published": "2026-12-29T11:21",
      "why": "Kurz se většinu roku držel mezi 24,10 a 24,50; nyní je nad horní hranou pásma."
-    },
+    }
+   ],
+   "USD/CZK": [
     {
-     "source": "Patria Finance / Kurzy.cz",
-     "currency": "EUR",
-     "title": "Americký zákon o čipech může zasáhnout i ASML",
-     "url": "https://zpravy.kurzy.cz/887159-nova-americka-omezeni-ohrozuji-evropske-vyrobce-a-zvysuji-riziko-cinske-odvety-rozbresk/",
-     "summary": "Pokud Nizozemsko do 150 dnů nesladí vývozní pravidla s USA, může Washington vyžadovat licenci i na stroje vyrobené v Evropě. JPMorgan odhaduje dopad asi na 10 % očekávaných tržeb ASML v roce 2028.",
-     "why": "Český kalendář je dnes prázdný, korunu tak podle Patrie povedou geopolitika a nálada na trzích.",
-     "published": "2026-12-29T08:55"
-    },
-    {
-     "source": "IW / FXstreet.cz",
-     "currency": "EUR",
-     "title": "Nálada německých firemních svazů se zlepšuje",
-     "url": "https://www.fxstreet.cz/iw-duvera-v-nemeckou-ekonomiku-roste.html",
-     "summary": "Téměř polovina z 50 svazů v anketě institutu IW čeká příští rok růst produkce, více než polovina ale pokles zaměstnanosti. Dařit se má strojírenství a farmacii, automobilový sektor má dál klesat.",
-     "published": "2026-12-29T08:07",
-     "why": "Silnější německá poptávka by pomohla českému exportu i koruně, slabé autoprůmyslové vyhlídky ale zisk omezují."
+     "source": "Global Eye 24",
+     "currency": "USD",
+     "title": "Dolar vystoupil na nejvyšší úroveň od března 2025",
+     "url": "https://globaleye24.com/news/dollar-index-hits-highest-since-march-2025-7543",
+     "summary": "Dolarový index se večer dostal na 106,77 bodu, asi 11 % nad lednové minimum. Euro kleslo k 1,063 USD, zatímco koncem ledna stálo kolem 1,20.",
+     "published": "2026-12-29T20:41",
+     "why": "Nové maximum dolaru drží USD/CZK nad 23 korunami."
     },
     {
      "source": "XTB / FXstreet.cz",
      "currency": "USD",
-     "title": "Asijské akcie rostou, nálada se po úderu na Kubu uklidnila",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212490.html",
-     "summary": "Korejský KOSPI ráno přidával téměř 2 %, japonský Nikkei asi 1,4 % a futures na americké indexy mírně rostly. Většina měn rozvíjejících se trhů přesto oslabila a Trump další vojenský zásah nevyloučil.",
-     "why": "Klidnější trhy by měly tlumit tlak na korunu, riziko dalšího zásahu ale trvá.",
-     "published": "2026-12-29T07:56"
-    }
-   ],
-   "USD/CZK": [
+     "title": "Výnosy v USA krátce přes 5,10 %, akcie klesají druhý den",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212539.html",
+     "summary": "Desetiletý výnos se poté vrátil k 5,06 %, akcie tíží i krádež kódu modelů AI u Googlu. Trh dává lednovému zvýšení sazeb Fedu asi 85 % a dalšímu v březnu 64 %.",
+     "published": "2026-12-29T19:40",
+     "why": "Rostoucí sázky na vyšší sazby Fedu podporují dolar vůči koruně."
+    },
+    {
+     "source": "Helious",
+     "currency": "USD",
+     "title": "Aukce sedmiletých dluhopisů USA skončila slabou poptávkou",
+     "url": "https://helious.io/news/auc-91282CSE2-2026-12-29/7-year-note-auction-weak",
+     "summary": "Ministerstvo financí prodalo dluhopisy za 44 mld. USD s výnosem 4,985 %, o 1,5 bb výš, než trh čekal. Nepřímí zájemci, k nimž patří zahraniční investoři, odebrali 50,5 % proti průměru 60,3 %.",
+     "published": "2026-12-29T19:03",
+     "why": "Vyšší výnosy teď dolar podporují, slábnoucí zahraniční poptávka je ale pro něj dlouhodobým rizikem."
+    },
     {
      "source": "Fio banka / FXstreet.cz",
      "currency": "USD",
@@ -96,6 +123,15 @@
      "why": "Středeční zápis Fedu rozhodne, zda se dolar udrží nad 23 korunami."
     },
     {
+     "source": "FXstreet.cz",
+     "currency": "CZK",
+     "title": "Koruna odpoledne umazala část ztrát vůči euru",
+     "url": "https://www.fxstreet.cz/forex-koruna-mirne-posilila-vuci-euru-k-dolaru-stagnovala.html",
+     "summary": "V 17 hodin se obchodovala za 24,51 Kč/EUR, o dva haléře silnější než v pondělí. K dolaru zůstala na 22,98 Kč.",
+     "published": "2026-12-29T17:00",
+     "why": "Dolar odpoledne narážel na hranici 23 korun, kterou večer překonal."
+    },
+    {
      "source": "investingLive",
      "currency": "USD",
      "title": "Euro uvízlo mezi 1,0662 a 1,0690 USD",
@@ -112,45 +148,36 @@
      "summary": "Index Case-Shiller pro 20 metropolí v říjnu vzrostl meziročně o 2,4 % po zářijových 2,6 %, přesně podle očekávání. Meziměsíčně ceny po sezonním očištění přidaly 0,2 %.",
      "published": "2026-12-29T15:18",
      "why": "Údaj odpovídá konsenzu, na dolar vůči koruně má jen malý vliv."
-    },
+    }
+   ],
+   "EUR/USD": [
     {
-     "source": "Goldman Sachs / investingLive",
+     "source": "Global Eye 24",
      "currency": "USD",
-     "title": "Goldman: AI teď zvyšuje americkou inflaci, efekt ale vyprchá",
-     "url": "https://investinglive.com/stocks/goldman-sachs-ai-is-adding-half-a-point-to-us-core-inflation-but-it-won-t-last/",
-     "summary": "Boom umělé inteligence podle banky přidává k jádrové PCE inflaci asi 0,5 procentního bodu, z toho 0,2 bodu je jen zkreslení měření. Na konci roku 2027 má jít už jen o 0,15 bodu.",
-     "published": "2026-12-29T15:18",
-     "why": "Pokud tlak na ceny odezní, Fed bude mít méně důvodů zvyšovat sazby a dolar může ztratit část podpory."
-    },
-    {
-     "source": "Economies.com",
-     "currency": "USD",
-     "title": "Dolar míří k nejlepšímu roku od roku 2022",
-     "url": "https://www.economies.com/stocks/united-states-news/us-dollar-maintains-strength-near-annual-highs-ahead-of-fed-minutes-51401",
-     "summary": "Dolarový index se drží u 106,46 a letos přidává přes 8 %, euro bylo odpoledne u 1,0667 USD. Trh dává lednovému zvýšení sazeb Fedu asi 83 % a dalšímu v březnu 63 %.",
-     "published": "2026-12-29T14:38",
-     "why": "Silná sázka na další růst amerických sazeb drží USD/CZK u 23 korun."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Výnos amerického desetiletého dluhopisu je zpět nad 5 %",
-     "url": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/",
-     "summary": "Desetiletý výnos stoupl asi o 5 bb na 5,08 % a dvouletý na 4,89 %. Pohyby měn jsou v řídkém předsilvestrovském obchodování malé.",
-     "published": "2026-12-29T14:32",
-     "why": "Vyšší výnosy zvyšují atraktivitu dolaru a tlačí USD/CZK vzhůru."
+     "title": "Dolar vystoupil na nejvyšší úroveň od března 2025",
+     "url": "https://globaleye24.com/news/dollar-index-hits-highest-since-march-2025-7543",
+     "summary": "Dolarový index se večer dostal na 106,77 bodu, asi 11 % nad lednové minimum. Euro kleslo k 1,063 USD, zatímco koncem ledna stálo kolem 1,20.",
+     "published": "2026-12-29T20:41",
+     "why": "Euro prolomilo dosavadní prosincové minimum u 1,066, což otevírá prostor k dalšímu poklesu."
     },
     {
      "source": "XTB / FXstreet.cz",
      "currency": "USD",
-     "title": "Čína znovu nakoupila americkou sóju",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212514.html",
-     "summary": "Podle obchodníků objednala přes noc více než 700 tisíc tun, poprvé ve větším objemu od prosincové schůzky Trumpa se Si Ťin-pchingem. Peking přitom dál hrozí odvetou za limity na vývoz čipů.",
-     "published": "2026-12-29T11:55",
-     "why": "Menší obava z obchodní odvety zlepšuje náladu na trzích a mírně pomáhá koruně."
-    }
-   ],
-   "EUR/USD": [
+     "title": "Výnosy v USA krátce přes 5,10 %, akcie klesají druhý den",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212539.html",
+     "summary": "Desetiletý výnos se poté vrátil k 5,06 %, akcie tíží i krádež kódu modelů AI u Googlu. Trh dává lednovému zvýšení sazeb Fedu asi 85 % a dalšímu v březnu 64 %.",
+     "published": "2026-12-29T19:40",
+     "why": "Vyšší americké výnosy zvětšují náskok dolaru, euro odpoledne ztrácelo asi 0,3 %."
+    },
+    {
+     "source": "Helious",
+     "currency": "USD",
+     "title": "Aukce sedmiletých dluhopisů USA skončila slabou poptávkou",
+     "url": "https://helious.io/news/auc-91282CSE2-2026-12-29/7-year-note-auction-weak",
+     "summary": "Ministerstvo financí prodalo dluhopisy za 44 mld. USD s výnosem 4,985 %, o 1,5 bb výš, než trh čekal. Nepřímí zájemci, k nimž patří zahraniční investoři, odebrali 50,5 % proti průměru 60,3 %.",
+     "published": "2026-12-29T19:03",
+     "why": "Krátkodobě pomáhají vyšší výnosy dolaru, trvale slabý zájem o americký dluh by nahrával euru."
+    },
     {
      "source": "Fio banka / FXstreet.cz",
      "currency": "USD",
@@ -195,36 +222,27 @@
      "summary": "Boom umělé inteligence podle banky přidává k jádrové PCE inflaci asi 0,5 procentního bodu, z toho 0,2 bodu je jen zkreslení měření. Na konci roku 2027 má jít už jen o 0,15 bodu.",
      "published": "2026-12-29T15:18",
      "why": "Slábnoucí inflační tlak v USA by v průběhu roku 2027 pomohl euru."
-    },
-    {
-     "source": "Economies.com",
-     "currency": "USD",
-     "title": "Dolar míří k nejlepšímu roku od roku 2022",
-     "url": "https://www.economies.com/stocks/united-states-news/us-dollar-maintains-strength-near-annual-highs-ahead-of-fed-minutes-51401",
-     "summary": "Dolarový index se drží u 106,46 a letos přidává přes 8 %, euro bylo odpoledne u 1,0667 USD. Trh dává lednovému zvýšení sazeb Fedu asi 83 % a dalšímu v březnu 63 %.",
-     "published": "2026-12-29T14:38",
-     "why": "Euro zůstává těsně nad 21měsíčním minimem 1,0661 a jestřábí zápis Fedu by ho mohl prolomit."
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Výnos amerického desetiletého dluhopisu je zpět nad 5 %",
-     "url": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/",
-     "summary": "Desetiletý výnos stoupl asi o 5 bb na 5,08 % a dvouletý na 4,89 %. Pohyby měn jsou v řídkém předsilvestrovském obchodování malé.",
-     "published": "2026-12-29T14:32",
-     "why": "Vyšší americké výnosy podporují dolar proti euru."
-    },
-    {
-     "source": "XTB / FXstreet.cz",
-     "currency": "USD",
-     "title": "Čína znovu nakoupila americkou sóju",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212514.html",
-     "summary": "Podle obchodníků objednala přes noc více než 700 tisíc tun, poprvé ve větším objemu od prosincové schůzky Trumpa se Si Ťin-pchingem. Peking přitom dál hrozí odvetou za limity na vývoz čipů.",
-     "published": "2026-12-29T11:55",
-     "why": "Uklidnění obchodního sporu snižuje poptávku po dolaru jako bezpečném přístavu."
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "Global Eye 24",
+     "currency": "USD",
+     "title": "Dolar vystoupil na nejvyšší úroveň od března 2025",
+     "url": "https://globaleye24.com/news/dollar-index-hits-highest-since-march-2025-7543",
+     "summary": "Dolarový index se večer dostal na 106,77 bodu, asi 11 % nad lednové minimum. Euro kleslo k 1,063 USD, zatímco koncem ledna stálo kolem 1,20.",
+     "published": "2026-12-29T20:41",
+     "why": "Silný dolar obvykle tíží zlotý o něco víc než korunu."
+    },
+    {
+     "source": "FXstreet.cz",
+     "currency": "USD",
+     "title": "Ropa zlevňuje navzdory napětí kolem Íránu a Kuby",
+     "url": "https://www.fxstreet.cz/komodity-ropa-navzdory-geopolitickemu-napeti-mirne-zlevnuje.html",
+     "summary": "Brent večer klesal asi o 0,5 % pod 90 USD za barel. Trh uklidňují signály, že další americké údery na Írán jsou nepravděpodobné, a Kuba není významným dodavatelem.",
+     "published": "2026-12-29T19:00",
+     "why": "Levnější ropa mírně pomáhá oběma měnám, kříž téměř nemění."
+    },
     {
      "source": "Komerční banka / FXstreet.cz",
      "currency": "CZK",
@@ -278,24 +296,6 @@
      "summary": "V pondělí zlotý po americkém úderu na Kubu ztratil asi 1 groš k euru a 2 groše k dolaru, v úterý ráno se už téměř nehýbal. Výnosy polských dluhopisů mírně rostly, desetiletý byl u 5,45 %.",
      "published": "2026-12-29T09:41",
      "why": "Stabilní zlotý a slábnoucí koruna znamenají mírně vyšší PLN/CZK."
-    },
-    {
-     "source": "Patria Finance / Kurzy.cz",
-     "currency": "EUR",
-     "title": "Americký zákon o čipech může zasáhnout i ASML",
-     "url": "https://zpravy.kurzy.cz/887159-nova-americka-omezeni-ohrozuji-evropske-vyrobce-a-zvysuji-riziko-cinske-odvety-rozbresk/",
-     "summary": "Pokud Nizozemsko do 150 dnů nesladí vývozní pravidla s USA, může Washington vyžadovat licenci i na stroje vyrobené v Evropě. JPMorgan odhaduje dopad asi na 10 % očekávaných tržeb ASML v roce 2028.",
-     "why": "Obchodní napětí kolem evropského průmyslu škodí koruně i zlotému podobně, kříž by měl reagovat málo.",
-     "published": "2026-12-29T08:55"
-    },
-    {
-     "source": "EconoTimes",
-     "currency": "USD",
-     "title": "Dolar je u 21měsíčního maxima a čeká na zápis Fedu",
-     "url": "https://econotimes.com/Asia-Roundup-Dollar-holds-gains-yen-on-intervention-watch-Asia-shares-rise-Gold-rises-Dec-29th-2026-1790370",
-     "summary": "Dolarový index se ráno téměř nehnul a euro mírně sláblo. Trh dává lednovému zvýšení sazeb Fedu pravděpodobnost asi 83 %, zápis z prosincového zasedání vyjde ve středu.",
-     "why": "Silný dolar obvykle tíží zlotý víc než korunu.",
-     "published": "2026-12-29T08:13"
     }
    ]
   }
@@ -340,7 +340,7 @@
     "next": "2027-01-27",
     "bias": "jestřábí; po prosincovém zvýšení dot plot signalizuje další zvýšení v roce 2027",
     "outlook6m": "Fed 9. 12. 2026 jednomyslně (12:0) zvýšil pásmo o 25 bb na 4,00–4,25 %, druhé zvýšení letos po září. Medián projekcí vidí sazbu 4,6 % na konci roku 2027 (asi dvě další zvýšení), jádrovou PCE inflaci 2,7 % a růst HDP 2,5 %.",
-    "expect": "Další zasedání FOMC končí 27. 1. 2027. Předseda Warsh označil trh práce za vyvážený a inflaci za příliš vysokou; 17 z 18 členů čeká sazby na konci roku 2027 výš než dnes. 18. 12. Williams (NY Fed) i Hammacková (Cleveland) uvedli, že sazby bude v roce 2027 nejspíš nutné dál zvýšit. Trh cení lednové zvýšení asi na 83 %, další v březnu asi na 63 % (Economies.com, 29. 12.) a pro celý rok 2027 dvě zvýšení s možností třetího (XTB, 23. 12.). Spotřebitelská důvěra v prosinci nečekaně klesla na 92,2 bodu (konsenzus 102). Jádrová PCE inflace v listopadu stoupla na 3,4 % r/r podle očekávání, celková byla 3,8 % (konsenzus 3,7 %). Stephen Parker (JPMorgan Private Bank) čeká už jen lednové zvýšení a pak pauzu (Patria, 25. 12.). Goldman Sachs čeká lednové zvýšení a první snížení v listopadu 2027 (investingLive, 29. 12.). Trump 27. 12. označil Fed za nejnebezpečnějšího nepřítele země a znovu žádal nižší sazby (CNBC). Zápis z prosincového zasedání vyjde 30. 12.",
+    "expect": "Další zasedání FOMC končí 27. 1. 2027. Předseda Warsh označil trh práce za vyvážený a inflaci za příliš vysokou; 17 z 18 členů čeká sazby na konci roku 2027 výš než dnes. 18. 12. Williams (NY Fed) i Hammacková (Cleveland) uvedli, že sazby bude v roce 2027 nejspíš nutné dál zvýšit. Trh cení lednové zvýšení asi na 85 %, další v březnu asi na 64 % (XTB, 29. 12.) a pro celý rok 2027 dvě zvýšení s možností třetího (XTB, 23. 12.). Spotřebitelská důvěra v prosinci nečekaně klesla na 92,2 bodu (konsenzus 102). Jádrová PCE inflace v listopadu stoupla na 3,4 % r/r podle očekávání, celková byla 3,8 % (konsenzus 3,7 %). Stephen Parker (JPMorgan Private Bank) čeká už jen lednové zvýšení a pak pauzu (Patria, 25. 12.). Goldman Sachs čeká lednové zvýšení a první snížení v listopadu 2027 (investingLive, 29. 12.). Trump 27. 12. označil Fed za nejnebezpečnějšího nepřítele země a znovu žádal nižší sazby (CNBC). Zápis z prosincového zasedání vyjde 30. 12.",
     "drivers": "CPI/PCE, trh práce, dlouhé výnosy amerických dluhopisů, ropa, fiskální politika, finanční podmínky a geopolitika.",
     "url": "https://www.federalreserve.gov/monetarypolicy.htm",
     "source": "Fed – rozhodnutí FOMC 9. 12. 2026 (StockAnalysis, CNBC)"
@@ -507,20 +507,20 @@
    {
     "id": "brent",
     "label": "Brent",
-    "value": 89.92,
+    "value": 89.19,
     "unit": "USD/bbl",
-    "chg1d": -0.3,
-    "chg1m": -0.6,
+    "chg1d": -1.1,
+    "chg1m": -1.4,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
     "date": "2026-12-29"
    },
    {
     "id": "ttf",
     "label": "Plyn TTF",
-    "value": 64.05,
+    "value": 64.4,
     "unit": "EUR/MWh",
-    "chg1d": -4.3,
-    "chg1m": -25.4,
+    "chg1d": -3.8,
+    "chg1m": -25.0,
     "why": "Koruna i zlotý jsou citlivé na ceny energií; drahý plyn je oslabuje.",
     "date": "2026-12-29"
    },
@@ -556,9 +556,9 @@
    {
     "id": "vix",
     "label": "VIX",
-    "value": 15.65,
+    "value": 15.53,
     "unit": "",
-    "chg1d": 1.4,
+    "chg1d": 0.6,
     "why": "Index strachu na akciích; nad 20–25 obvykle slábnou CZK, PLN a HUF.",
     "date": "2026-12-29"
    }
@@ -803,7 +803,7 @@
  },
  "summary": {
   "asOf": "2026-12-29",
-  "text": "Koruna je nejslabší od konce března: fixing ECB 24,544 Kč/EUR, za týden ztratila asi 11 haléřů. Dolar stojí kolem 23 Kč a ve středu ve 20 h ho může dál posílit zápis Fedu, pokud potvrdí růst sazeb."
+  "text": "Koruna je nejslabší od konce března: fixing ECB 24,544 Kč/EUR, za týden ztratila asi 11 haléřů. Dolar večer vystoupil na maximum od března 2025 a stojí přes 23 Kč; dál ho může posílit středeční zápis Fedu (20 h)."
  },
  "outlook": {
   "asOf": "2026-12-28",
