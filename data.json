@@ -4,6 +4,24 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "Fio banka / FXstreet.cz",
+     "currency": "CZK",
+     "title": "Pražská burza rostla poosmé v řadě",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212534.html",
+     "summary": "Index PX přidal 0,17 % na 2 628 bodů, dařilo se hlavně CSG a Monetě. ČEZ naopak ztratil 1,23 %.",
+     "published": "2026-12-29T17:16",
+     "why": "Domácí akcie drží dobrou náladu, slabost koruny tak táhne spíš geopolitika a silný dolar."
+    },
+    {
+     "source": "Komerční banka / FXstreet.cz",
+     "currency": "CZK",
+     "title": "Koruna se vrátila na letošní minimum vůči euru",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212530.html",
+     "summary": "Kurz se podle KB dostal těsně pod 24,55 Kč/EUR, zhruba na úroveň z konce března, a dolar u 23 Kč je nejdražší od dubna 2025. Trh plně započítává dvě další zvýšení sazeb Fedu v 1. pololetí 2027.",
+     "published": "2026-12-29T17:14",
+     "why": "Zbytek týdne bez důležitých dat určí směr koruny hlavně geopolitika."
+    },
+    {
      "source": "XTB / FXstreet.cz",
      "currency": "EUR",
      "title": "Ruská ropa se prodává s rekordní slevou",
@@ -56,27 +74,36 @@
      "summary": "Korejský KOSPI ráno přidával téměř 2 %, japonský Nikkei asi 1,4 % a futures na americké indexy mírně rostly. Většina měn rozvíjejících se trhů přesto oslabila a Trump další vojenský zásah nevyloučil.",
      "why": "Klidnější trhy by měly tlumit tlak na korunu, riziko dalšího zásahu ale trvá.",
      "published": "2026-12-29T07:56"
+    }
+   ],
+   "USD/CZK": [
+    {
+     "source": "Fio banka / FXstreet.cz",
+     "currency": "USD",
+     "title": "Ceny domů v USA podle FHFA nečekaně klesly",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212532.html",
+     "summary": "Index FHFA v říjnu klesl meziměsíčně o 0,6 %, trh přitom čekal růst o 0,1 %. Zářijový údaj byl zpřesněn na +0,1 %.",
+     "published": "2026-12-29T17:15",
+     "why": "Slabší trh s bydlením mluví proti rychlému růstu sazeb Fedu, což by dolar mírně brzdilo."
     },
     {
-     "source": "E15",
+     "source": "Komerční banka / FXstreet.cz",
      "currency": "CZK",
-     "title": "Koruna končí rok slabší, než analytici čekali",
-     "url": "https://e15.cz/ekonomika/pad-bitcoinu-sok-u-ropy-i-drahe-hypoteky-kde-se-predpovedi-na-rok-2026-trefily-a-kde-totalne-selhaly-1438358",
-     "summary": "Analytici před rokem čekali 24,15 Kč/EUR, v prosinci je kurz u 24,49. Obě letošní zvýšení sazeb ČNB nikdo z nich nepředpověděl a podle celé bankovní rady zatím dosavadní zpřísnění stačí.",
-     "why": "Pauza ČNB ubírá koruně podporu, kterou jí letos dávala očekávání vyšších sazeb.",
-     "published": "2026-12-29T06:00"
+     "title": "Koruna se vrátila na letošní minimum vůči euru",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212530.html",
+     "summary": "Kurz se podle KB dostal těsně pod 24,55 Kč/EUR, zhruba na úroveň z konce března, a dolar u 23 Kč je nejdražší od dubna 2025. Trh plně započítává dvě další zvýšení sazeb Fedu v 1. pololetí 2027.",
+     "published": "2026-12-29T17:14",
+     "why": "Středeční zápis Fedu rozhodne, zda se dolar udrží nad 23 korunami."
     },
     {
      "source": "investingLive",
      "currency": "USD",
-     "title": "Ropa mírně roste po útocích na tankery u Hormuzu",
-     "url": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
-     "summary": "Dva tankery byly v pondělí zasaženy poblíž Ománu a Brent ráno přidal asi 0,5 % nad 90,50 USD za barel. Americké strategické zásoby klesly zhruba na 256 mil. barelů, nejméně od roku 1982.",
-     "why": "Dražší ropa zhoršuje českou obchodní bilanci a korunu spíš oslabuje.",
-     "published": "2026-12-29T02:57"
-    }
-   ],
-   "USD/CZK": [
+     "title": "Euro uvízlo mezi 1,0662 a 1,0690 USD",
+     "url": "https://investinglive.com/education/eurusd-consolidates-between-the-200-hour-ma-and-the-floor-at-1-0662-which-way-will-it-break/",
+     "summary": "Prodejci opakovaně brání růstu, pod 1,0662 se ale kurz zatím neudržel. Při proražení dolů je další technická úroveň u 1,0601, nahoře u 1,0721.",
+     "published": "2026-12-29T16:34",
+     "why": "Pokles eura pod 1,0662 by dolar vůči koruně dál zdražil."
+    },
     {
      "source": "EconoTimes",
      "currency": "USD",
@@ -121,36 +148,36 @@
      "summary": "Podle obchodníků objednala přes noc více než 700 tisíc tun, poprvé ve větším objemu od prosincové schůzky Trumpa se Si Ťin-pchingem. Peking přitom dál hrozí odvetou za limity na vývoz čipů.",
      "published": "2026-12-29T11:55",
      "why": "Menší obava z obchodní odvety zlepšuje náladu na trzích a mírně pomáhá koruně."
-    },
-    {
-     "source": "FXstreet.cz",
-     "currency": "CZK",
-     "title": "Koruna letos ztratila k dolaru přes 11 %, k euru asi 1 %",
-     "url": "https://www.fxstreet.cz/ceska-mena-letos-oslabila-k-dolaru-o-11-procent.html",
-     "summary": "Vůči libře koruna oslabila asi o 6 %, k zlotému naopak zhruba o 4 % posílila. Martin Komrska z UniCredit ji přesto označuje za překvapivě odolnou a nejstabilnější měnu regionu.",
-     "published": "2026-12-29T11:21",
-     "why": "Ztráta k dolaru podle Portu odráží hlavně slabost eura, další směr tak určí EUR/USD."
-    },
-    {
-     "source": "XTB / FXstreet.cz",
-     "currency": "USD",
-     "title": "Čína má na odvetu za čipy víc než jen vzácné zeminy",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212491.html",
-     "summary": "Peking může přitvrdit i u optických součástek, fosfidu india nebo baterií; od 29. prosince navíc platí jeho nové kontroly vývozu vybraných robotických technologií. Obory závislé na vzácných zeminách tvoří podle Bloomberg Economics asi 4 % HDP USA.",
-     "why": "Vyostření sporu by zhoršilo náladu na trzích, což obvykle oslabuje korunu vůči dolaru.",
-     "published": "2026-12-29T08:22"
-    },
-    {
-     "source": "EconoTimes",
-     "currency": "USD",
-     "title": "Dolar je u 21měsíčního maxima a čeká na zápis Fedu",
-     "url": "https://econotimes.com/Asia-Roundup-Dollar-holds-gains-yen-on-intervention-watch-Asia-shares-rise-Gold-rises-Dec-29th-2026-1790370",
-     "summary": "Dolarový index se ráno téměř nehnul a euro mírně sláblo. Trh dává lednovému zvýšení sazeb Fedu pravděpodobnost asi 83 %, zápis z prosincového zasedání vyjde ve středu.",
-     "why": "Jestřábí zápis by dolar dál podpořil a tlačil USD/CZK vzhůru.",
-     "published": "2026-12-29T08:13"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "Fio banka / FXstreet.cz",
+     "currency": "USD",
+     "title": "Ceny domů v USA podle FHFA nečekaně klesly",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212532.html",
+     "summary": "Index FHFA v říjnu klesl meziměsíčně o 0,6 %, trh přitom čekal růst o 0,1 %. Zářijový údaj byl zpřesněn na +0,1 %.",
+     "published": "2026-12-29T17:15",
+     "why": "Slabý údaj je pro dolar mírně negativní, trh ale čeká hlavně na zápis Fedu."
+    },
+    {
+     "source": "Komerční banka / FXstreet.cz",
+     "currency": "CZK",
+     "title": "Koruna se vrátila na letošní minimum vůči euru",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212530.html",
+     "summary": "Kurz se podle KB dostal těsně pod 24,55 Kč/EUR, zhruba na úroveň z konce března, a dolar u 23 Kč je nejdražší od dubna 2025. Trh plně započítává dvě další zvýšení sazeb Fedu v 1. pololetí 2027.",
+     "published": "2026-12-29T17:14",
+     "why": "Očekávané zvyšování amerických sazeb drží euro u spodní hrany pásma."
+    },
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Euro uvízlo mezi 1,0662 a 1,0690 USD",
+     "url": "https://investinglive.com/education/eurusd-consolidates-between-the-200-hour-ma-and-the-floor-at-1-0662-which-way-will-it-break/",
+     "summary": "Prodejci opakovaně brání růstu, pod 1,0662 se ale kurz zatím neudržel. Při proražení dolů je další technická úroveň u 1,0601, nahoře u 1,0721.",
+     "published": "2026-12-29T16:34",
+     "why": "Impulzem k opuštění úzkého pásma může být středeční zápis Fedu."
+    },
     {
      "source": "EconoTimes",
      "currency": "USD",
@@ -195,36 +222,18 @@
      "summary": "Podle obchodníků objednala přes noc více než 700 tisíc tun, poprvé ve větším objemu od prosincové schůzky Trumpa se Si Ťin-pchingem. Peking přitom dál hrozí odvetou za limity na vývoz čipů.",
      "published": "2026-12-29T11:55",
      "why": "Uklidnění obchodního sporu snižuje poptávku po dolaru jako bezpečném přístavu."
-    },
-    {
-     "source": "Patria Finance / Kurzy.cz",
-     "currency": "EUR",
-     "title": "Americký zákon o čipech může zasáhnout i ASML",
-     "url": "https://zpravy.kurzy.cz/887159-nova-americka-omezeni-ohrozuji-evropske-vyrobce-a-zvysuji-riziko-cinske-odvety-rozbresk/",
-     "summary": "Pokud Nizozemsko do 150 dnů nesladí vývozní pravidla s USA, může Washington vyžadovat licenci i na stroje vyrobené v Evropě. JPMorgan odhaduje dopad asi na 10 % očekávaných tržeb ASML v roce 2028.",
-     "why": "Riziko pro evropský průmysl a dodávky vzácných zemin je pro euro mírně negativní.",
-     "published": "2026-12-29T08:55"
-    },
-    {
-     "source": "XTB / FXstreet.cz",
-     "currency": "USD",
-     "title": "Čína má na odvetu za čipy víc než jen vzácné zeminy",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212491.html",
-     "summary": "Peking může přitvrdit i u optických součástek, fosfidu india nebo baterií; od 29. prosince navíc platí jeho nové kontroly vývozu vybraných robotických technologií. Obory závislé na vzácných zeminách tvoří podle Bloomberg Economics asi 4 % HDP USA.",
-     "why": "Obchodní odveta by zasáhla USA i Evropu; při útěku od rizika obvykle získává dolar.",
-     "published": "2026-12-29T08:22"
-    },
-    {
-     "source": "EconoTimes",
-     "currency": "USD",
-     "title": "Dolar je u 21měsíčního maxima a čeká na zápis Fedu",
-     "url": "https://econotimes.com/Asia-Roundup-Dollar-holds-gains-yen-on-intervention-watch-Asia-shares-rise-Gold-rises-Dec-29th-2026-1790370",
-     "summary": "Dolarový index se ráno téměř nehnul a euro mírně sláblo. Trh dává lednovému zvýšení sazeb Fedu pravděpodobnost asi 83 %, zápis z prosincového zasedání vyjde ve středu.",
-     "why": "Jestřábí zápis by zvýšil tlak na euro, mírnější tón by mu mohl ulevit.",
-     "published": "2026-12-29T08:13"
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "Komerční banka / FXstreet.cz",
+     "currency": "CZK",
+     "title": "Koruna se vrátila na letošní minimum vůči euru",
+     "url": "https://www.fxstreet.cz/zpravodajstvi-212530.html",
+     "summary": "Kurz se podle KB dostal těsně pod 24,55 Kč/EUR, zhruba na úroveň z konce března, a dolar u 23 Kč je nejdražší od dubna 2025. Trh plně započítává dvě další zvýšení sazeb Fedu v 1. pololetí 2027.",
+     "published": "2026-12-29T17:14",
+     "why": "Slabší koruna při stabilním zlotém posouvá PLN/CZK mírně vzhůru."
+    },
     {
      "source": "XTB / FXstreet.cz",
      "currency": "EUR",
@@ -262,6 +271,15 @@
      "why": "Slabší zlotý by při stabilní koruně tlačil PLN/CZK dolů."
     },
     {
+     "source": "PAP / Forsal.pl",
+     "currency": "PLN",
+     "title": "Zlotý se po pondělní ztrátě ustálil",
+     "url": "https://forsal.pl/finanse/waluty/artykuly/11423069,cena-euro-dolara-i-franka-kursy-walut-29122026.html",
+     "summary": "V pondělí zlotý po americkém úderu na Kubu ztratil asi 1 groš k euru a 2 groše k dolaru, v úterý ráno se už téměř nehýbal. Výnosy polských dluhopisů mírně rostly, desetiletý byl u 5,45 %.",
+     "published": "2026-12-29T09:41",
+     "why": "Stabilní zlotý a slábnoucí koruna znamenají mírně vyšší PLN/CZK."
+    },
+    {
      "source": "Patria Finance / Kurzy.cz",
      "currency": "EUR",
      "title": "Americký zákon o čipech může zasáhnout i ASML",
@@ -278,24 +296,6 @@
      "summary": "Dolarový index se ráno téměř nehnul a euro mírně sláblo. Trh dává lednovému zvýšení sazeb Fedu pravděpodobnost asi 83 %, zápis z prosincového zasedání vyjde ve středu.",
      "why": "Silný dolar obvykle tíží zlotý víc než korunu.",
      "published": "2026-12-29T08:13"
-    },
-    {
-     "source": "XTB / FXstreet.cz",
-     "currency": "USD",
-     "title": "Asijské akcie rostou, nálada se po úderu na Kubu uklidnila",
-     "url": "https://www.fxstreet.cz/zpravodajstvi-212490.html",
-     "summary": "Korejský KOSPI ráno přidával téměř 2 %, japonský Nikkei asi 1,4 % a futures na americké indexy mírně rostly. Většina měn rozvíjejících se trhů přesto oslabila a Trump další vojenský zásah nevyloučil.",
-     "why": "Lepší nálada pomáhá zlotému i koruně, slabost rozvíjejících se měn ale zatím přetrvává.",
-     "published": "2026-12-29T07:56"
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Ropa mírně roste po útocích na tankery u Hormuzu",
-     "url": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
-     "summary": "Dva tankery byly v pondělí zasaženy poblíž Ománu a Brent ráno přidal asi 0,5 % nad 90,50 USD za barel. Americké strategické zásoby klesly zhruba na 256 mil. barelů, nejméně od roku 1982.",
-     "why": "Dražší ropa škodí oběma měnám, dopad na kříž bývá malý.",
-     "published": "2026-12-29T02:57"
     }
    ]
   }
@@ -507,31 +507,31 @@
    {
     "id": "brent",
     "label": "Brent",
-    "value": 90.05,
+    "value": 89.92,
     "unit": "USD/bbl",
-    "chg1d": -0.1,
-    "chg1m": -0.4,
+    "chg1d": -0.3,
+    "chg1m": -0.6,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
     "date": "2026-12-29"
    },
    {
     "id": "ttf",
     "label": "Plyn TTF",
-    "value": 63.86,
+    "value": 64.05,
     "unit": "EUR/MWh",
-    "chg1d": -4.6,
-    "chg1m": -25.6,
+    "chg1d": -4.3,
+    "chg1m": -25.4,
     "why": "Koruna i zlotý jsou citlivé na ceny energií; drahý plyn je oslabuje.",
     "date": "2026-12-29"
    },
    {
     "id": "czbund",
     "label": "Spread ČR 10Y–Bund",
-    "value": 203,
+    "value": 202,
     "unit": "bb",
     "prev1m": 200,
-    "cz": 5.32,
-    "de": 3.29,
+    "cz": 5.3,
+    "de": 3.28,
     "date": "2026-12-29",
     "why": "O kolik víc platí Česko za desetiletý dluh než Německo; rozšiřování obvykle oslabuje korunu."
    },
@@ -556,9 +556,9 @@
    {
     "id": "vix",
     "label": "VIX",
-    "value": 15.71,
+    "value": 15.65,
     "unit": "",
-    "chg1d": 1.8,
+    "chg1d": 1.4,
     "why": "Index strachu na akciích; nad 20–25 obvykle slábnou CZK, PLN a HUF.",
     "date": "2026-12-29"
    }
@@ -595,6 +595,16 @@
     "consensus": "2,4 % r/r",
     "previous": "2,6 % r/r",
     "actual": "2,4 % r/r",
+    "importance": 1,
+    "why": ""
+   },
+   {
+    "at": "2026-12-29T15:00",
+    "country": "US",
+    "event": "Ceny domů FHFA (říjen)",
+    "consensus": "+0,1 % m/m",
+    "previous": "+0,1 % m/m",
+    "actual": "−0,6 % m/m",
     "importance": 1,
     "why": ""
    },
@@ -793,7 +803,7 @@
  },
  "summary": {
   "asOf": "2026-12-29",
-  "text": "Koruna dál slábne: kurz ČNB je dnes 24,545 Kč/EUR po pondělním fixingu ECB 24,518 (před týdnem 24,491). Dolar u 23 Kč podporují americké výnosy nad 5 %; ve středu ve 20 h ho může posílit jestřábí zápis Fedu."
+  "text": "Koruna je nejslabší od konce března: fixing ECB 24,544 Kč/EUR, za týden ztratila asi 11 haléřů. Dolar stojí kolem 23 Kč a ve středu ve 20 h ho může dál posílit zápis Fedu, pokud potvrdí růst sazeb."
  },
  "outlook": {
   "asOf": "2026-12-28",
