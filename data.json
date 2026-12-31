@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Výnosy v USA končí rok prudkým růstem, desetiletý je nad 5,2 %",
+     "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+     "summary": "Dvouletý výnos se blíží 5 % a za rok přidal asi 152 bb, desetiletý kolem 103 bb. Fed letos zvýšil sazby dvakrát na 4,00–4,25 % a pro rok 2027 počítá s dalšími dvěma kroky.",
+     "why": "Vyšší americké výnosy odvádějí kapitál z menších měn, a korunu tak spíš oslabují.",
+     "published": "2026-12-31T20:10"
+    },
+    {
      "source": "Yahoo Finance",
      "currency": "USD",
      "title": "Wall Street v poslední den roku klesá asi o 1 %",
@@ -13,6 +22,15 @@
      "published": "2026-12-31T17:12"
     },
     {
+     "source": "FXstreet.cz / ČTK",
+     "currency": "CZK",
+     "title": "Koruna letos ztratila k dolaru asi 11 %, k euru jen 1,3 %",
+     "url": "https://www.fxstreet.cz/forex-koruna-posledni-den-roku-nepatrne-posilila-k-euru-a-oslabila-k-dolaru.html",
+     "summary": "Poslední den roku koruna k euru o haléř zpevnila a k dolaru osm haléřů ztratila. Rozdíl mezi letošním nejsilnějším a nejslabším kurzem k euru nedosáhl ani 50 haléřů.",
+     "why": "Nízká volatilita ukazuje, že koruna k euru drží úzké pásmo i při napětí na trzích.",
+     "published": "2026-12-31T17:00"
+    },
+    {
      "source": "Komerční banka / Kurzy.cz",
      "currency": "CZK",
      "title": "KB: koruna může v roce 2027 zpevňovat k 24 za euro",
@@ -20,15 +38,6 @@
      "summary": "Podmínkou je zmírnění geopolitických rizik. Sazbu ČNB čeká banka stabilně na 4 % s rizikem dalšího zvýšení, inflace by se v únoru mohla přiblížit 4 %. Letos koruna k euru ztratila asi 1,3 %, zlotý 5,1 %.",
      "why": "Výhled mluví pro mírně silnější korunu, hlavním rizikem zůstává geopolitika.",
      "published": "2026-12-31T15:17"
-    },
-    {
-     "source": "FXstreet.cz / ČTK",
-     "currency": "USD",
-     "title": "Výnos desetiletých dluhopisů USA je nad 5,1 %",
-     "url": "https://www.fxstreet.cz/vynos-desetiletych-americkych-dluhopisu-prekrocil-51-procenta.html",
-     "summary": "Výnos stoupl o 8 bb na 5,139 %, když dražší ropa posílila obavy z inflace. Pokud se udrží, zakončí rok nad 5,1 % poprvé od roku 2000.",
-     "why": "Vyšší americké výnosy zvyšují přitažlivost dolaru a tlačí na euro i středoevropské měny.",
-     "published": "2026-12-31T12:52"
     },
     {
      "source": "FXstreet.cz / ČTK",
@@ -65,18 +74,27 @@
      "summary": "Banka pro rok 2027 počítá s růstem české ekonomiky nad 2 % a s průměrnou inflací mírně nad 3 %, začátkem roku i blízko 4 %. Riziko dalšího zvýšení sazeb nepodceňuje, rozhodne jádrová inflace.",
      "why": "Stabilní sazby s rizikem růstu jsou pro korunu spíš oporou.",
      "published": "2026-12-31T08:34"
-    },
-    {
-     "source": "ČSOB / Kurzy.cz",
-     "currency": "CZK",
-     "title": "Koruna letos k euru ztratila asi procento",
-     "url": "https://zpravy.kurzy.cz/887405-koruna-letos-mirne-ztracela/",
-     "summary": "Kurz se celý rok držel v úzkém pásmu 24,08–24,56 Kč za euro a končí ho poblíž 24,50. Koruna ustála krizi kolem Hormuzu, dražší energie i silnější dolar.",
-     "why": "Malé výkyvy ukazují na odolnost koruny, kurz je ale u slabšího okraje letošního pásma.",
-     "published": "2026-12-31T08:25"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Výnosy v USA končí rok prudkým růstem, desetiletý je nad 5,2 %",
+     "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+     "summary": "Dvouletý výnos se blíží 5 % a za rok přidal asi 152 bb, desetiletý kolem 103 bb. Fed letos zvýšil sazby dvakrát na 4,00–4,25 % a pro rok 2027 počítá s dalšími dvěma kroky.",
+     "why": "Vyšší výnosy podporují dolar, a tlačí tak kurz USD/CZK vzhůru.",
+     "published": "2026-12-31T20:10"
+    },
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Euro je na novém ročním minimu 1,0554 USD",
+     "url": "https://investinglive.com/technical-analysis/eurusd-extends-the-break-lower-sellers-target-levels-from-2024-and-2025/",
+     "summary": "Euro po devíti dnech prolomilo pásmo 1,0662–1,0721 směrem dolů. Další technický cíl je 1,0530, tlak by zmírnil až návrat nad 1,0600–1,0616.",
+     "why": "Slabší euro obvykle znamená dražší dolar i vůči koruně.",
+     "published": "2026-12-31T17:41"
+    },
     {
      "source": "Yahoo Finance",
      "currency": "USD",
@@ -85,6 +103,15 @@
      "summary": "Dow Jones i S&P 500 ztrácely kolem 1 %, Nasdaq asi 1,2 %. Ropa zdražovala zhruba o 6 % po zprávách, že USA zvažují nové údery na Írán.",
      "why": "Útěk od rizika a dražší ropa nahrávají dolaru proti koruně.",
      "published": "2026-12-31T17:12"
+    },
+    {
+     "source": "FXstreet.cz / ČTK",
+     "currency": "CZK",
+     "title": "Koruna letos ztratila k dolaru asi 11 %, k euru jen 1,3 %",
+     "url": "https://www.fxstreet.cz/forex-koruna-posledni-den-roku-nepatrne-posilila-k-euru-a-oslabila-k-dolaru.html",
+     "summary": "Poslední den roku koruna k euru o haléř zpevnila a k dolaru osm haléřů ztratila. Rozdíl mezi letošním nejsilnějším a nejslabším kurzem k euru nedosáhl ani 50 haléřů.",
+     "why": "Ztráta k dolaru odráží hlavně sílu dolaru, ne slabost koruny.",
+     "published": "2026-12-31T17:00"
     },
     {
      "source": "Patria / Kurzy.cz",
@@ -114,15 +141,6 @@
      "published": "2026-12-31T14:30"
     },
     {
-     "source": "FXstreet.cz / ČTK",
-     "currency": "USD",
-     "title": "Výnos desetiletých dluhopisů USA je nad 5,1 %",
-     "url": "https://www.fxstreet.cz/vynos-desetiletych-americkych-dluhopisu-prekrocil-51-procenta.html",
-     "summary": "Výnos stoupl o 8 bb na 5,139 %, když dražší ropa posílila obavy z inflace. Pokud se udrží, zakončí rok nad 5,1 % poprvé od roku 2000.",
-     "why": "Vyšší americké výnosy zvyšují přitažlivost dolaru a tlačí na euro i středoevropské měny.",
-     "published": "2026-12-31T12:52"
-    },
-    {
      "source": "investingLive",
      "currency": "USD",
      "title": "Írán varuje USA před novými údery, ropa dál roste",
@@ -130,27 +148,27 @@
      "summary": "Ministr zahraničí Arakčí uvedl, že nový útok by ohrozil celý region i snahy o ukončení války. Americká ropa WTI přidávala asi 5 % a dostala se nad 80 USD, pohyb může zesilovat nízká likvidita.",
      "why": "Dražší ropa a nejistota nahrávají dolaru a zhoršují výhled koruny, zlotého i eura.",
      "published": "2026-12-31T10:15"
-    },
-    {
-     "source": "investingLive",
-     "currency": "EUR",
-     "title": "Euro míří k 1,05 USD, klesá 15. týden ze 17",
-     "url": "https://investinglive.com/technical-analysis/chart-of-the-day-eur-usd-just-can-t-catch-a-break-as-1-0500-looms/",
-     "summary": "Pár prolomil rostoucí trendovou linii vedoucí od minim z roku 2022. Další důležitá hranice je u 1,05, skutečný test ale přijde až s návratem obchodníků v lednu.",
-     "why": "Trvalý pokles pod 1,05 by posílil sázky na slabší euro a zvedl i kurz dolaru ke koruně.",
-     "published": "2026-12-31T09:56"
-    },
-    {
-     "source": "Reuters / Yahoo Finance",
-     "currency": "USD",
-     "title": "Ropa skočila o více než 4 % kvůli možným úderům na Írán",
-     "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html",
-     "summary": "Brent se ráno obchodoval kolem 88 USD za barel poté, co New York Times napsal, že Trump zvažuje nové útoky na Írán; rozhodnuto zatím není. K obavám přispívají útoky Húsíů na saúdskou energetiku.",
-     "why": "Dražší ropa zhoršuje obchodní bilanci zemí, které ji dovážejí, a obvykle škodí koruně, zlotému i euru vůči dolaru.",
-     "published": "2026-12-31T08:41"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Výnosy v USA končí rok prudkým růstem, desetiletý je nad 5,2 %",
+     "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+     "summary": "Dvouletý výnos se blíží 5 % a za rok přidal asi 152 bb, desetiletý kolem 103 bb. Fed letos zvýšil sazby dvakrát na 4,00–4,25 % a pro rok 2027 počítá s dalšími dvěma kroky.",
+     "why": "Rostoucí výnosový náskok USA hraje proti euru.",
+     "published": "2026-12-31T20:10"
+    },
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Euro je na novém ročním minimu 1,0554 USD",
+     "url": "https://investinglive.com/technical-analysis/eurusd-extends-the-break-lower-sellers-target-levels-from-2024-and-2025/",
+     "summary": "Euro po devíti dnech prolomilo pásmo 1,0662–1,0721 směrem dolů. Další technický cíl je 1,0530, tlak by zmírnil až návrat nad 1,0600–1,0616.",
+     "why": "Pod 1,0616 mají podle analýzy převahu prodejci, další pokles by otevřel cestu k 1,0530.",
+     "published": "2026-12-31T17:41"
+    },
     {
      "source": "Yahoo Finance",
      "currency": "USD",
@@ -179,15 +197,6 @@
      "published": "2026-12-31T14:30"
     },
     {
-     "source": "FXstreet.cz / ČTK",
-     "currency": "USD",
-     "title": "Výnos desetiletých dluhopisů USA je nad 5,1 %",
-     "url": "https://www.fxstreet.cz/vynos-desetiletych-americkych-dluhopisu-prekrocil-51-procenta.html",
-     "summary": "Výnos stoupl o 8 bb na 5,139 %, když dražší ropa posílila obavy z inflace. Pokud se udrží, zakončí rok nad 5,1 % poprvé od roku 2000.",
-     "why": "Vyšší americké výnosy zvyšují přitažlivost dolaru a tlačí na euro i středoevropské měny.",
-     "published": "2026-12-31T12:52"
-    },
-    {
      "source": "investingLive",
      "currency": "USD",
      "title": "Írán varuje USA před novými údery, ropa dál roste",
@@ -213,18 +222,18 @@
      "summary": "Brent se ráno obchodoval kolem 88 USD za barel poté, co New York Times napsal, že Trump zvažuje nové útoky na Írán; rozhodnuto zatím není. K obavám přispívají útoky Húsíů na saúdskou energetiku.",
      "why": "Dražší ropa zhoršuje obchodní bilanci zemí, které ji dovážejí, a obvykle škodí koruně, zlotému i euru vůči dolaru.",
      "published": "2026-12-31T08:41"
-    },
-    {
-     "source": "ČSOB / Kurzy.cz",
-     "currency": "USD",
-     "title": "Dolar po zápisu Fedu zpevnil až pod 1,06 za euro",
-     "url": "https://zpravy.kurzy.cz/887400-dolar-tezi-z-jestrabiho-vyzneni-zapisu-fedu/",
-     "summary": "Zápis podpořil sázky na více zvýšení amerických sazeb v příštím roce a hlavní akciové indexy v USA klesly. Dnes se čeká hlavně na žádosti o podporu v USA a na polskou inflaci.",
-     "why": "Očekávání vyšších sazeb Fedu drží dolar silný vůči euru i koruně.",
-     "published": "2026-12-31T08:17"
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Výnosy v USA končí rok prudkým růstem, desetiletý je nad 5,2 %",
+     "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+     "summary": "Dvouletý výnos se blíží 5 % a za rok přidal asi 152 bb, desetiletý kolem 103 bb. Fed letos zvýšil sazby dvakrát na 4,00–4,25 % a pro rok 2027 počítá s dalšími dvěma kroky.",
+     "why": "Vyšší americké výnosy škodí zlotému i koruně, na vzájemný kurz je dopad omezený.",
+     "published": "2026-12-31T20:10"
+    },
     {
      "source": "Yahoo Finance",
      "currency": "USD",
@@ -242,15 +251,6 @@
      "summary": "Podmínkou je zmírnění geopolitických rizik. Sazbu ČNB čeká banka stabilně na 4 % s rizikem dalšího zvýšení, inflace by se v únoru mohla přiblížit 4 %. Letos koruna k euru ztratila asi 1,3 %, zlotý 5,1 %.",
      "why": "Koruna letos obstála lépe než zlotý a její případné zpevnění by kurz PLN/CZK dál snižovalo.",
      "published": "2026-12-31T15:17"
-    },
-    {
-     "source": "FXstreet.cz / ČTK",
-     "currency": "USD",
-     "title": "Výnos desetiletých dluhopisů USA je nad 5,1 %",
-     "url": "https://www.fxstreet.cz/vynos-desetiletych-americkych-dluhopisu-prekrocil-51-procenta.html",
-     "summary": "Výnos stoupl o 8 bb na 5,139 %, když dražší ropa posílila obavy z inflace. Pokud se udrží, zakončí rok nad 5,1 % poprvé od roku 2000.",
-     "why": "Vyšší americké výnosy zvyšují přitažlivost dolaru a tlačí na euro i středoevropské měny.",
-     "published": "2026-12-31T12:52"
     },
     {
      "source": "investingLive",
@@ -398,13 +398,13 @@
   },
   "USD": {
    "src": "US T-bill",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "basis": 365,
    "r": {
-    "1M": 4.18,
+    "1M": 4.25,
     "3M": 4.43,
-    "6M": 4.66,
-    "12M": 4.73
+    "6M": 4.7,
+    "12M": 4.82
    }
   },
   "PLN": {
@@ -507,30 +507,30 @@
    {
     "id": "brent",
     "label": "Brent",
-    "value": 89.87,
+    "value": 90.11,
     "unit": "USD/bbl",
-    "chg1d": 6.58,
-    "chg1m": -5.19,
+    "chg1d": 6.87,
+    "chg1m": -4.93,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
     "date": "2026-12-31"
    },
    {
     "id": "ttf",
     "label": "Plyn TTF",
-    "value": 66.89,
+    "value": 66.75,
     "unit": "EUR/MWh",
-    "chg1d": 4.66,
-    "chg1m": -20.12,
+    "chg1d": 4.44,
+    "chg1m": -20.28,
     "why": "Koruna i zlotý jsou citlivé na ceny energií; drahý plyn je oslabuje.",
     "date": "2026-12-31"
    },
    {
     "id": "czbund",
     "label": "Spread ČR 10Y–Bund",
-    "value": 203,
+    "value": 202,
     "unit": "bb",
     "prev1m": 197,
-    "cz": 5.32,
+    "cz": 5.31,
     "de": 3.29,
     "date": "2026-12-31",
     "why": "O kolik víc platí Česko za desetiletý dluh než Německo; rozšiřování obvykle oslabuje korunu."
@@ -556,9 +556,9 @@
    {
     "id": "vix",
     "label": "VIX",
-    "value": 18.65,
+    "value": 18.15,
     "unit": "",
-    "chg1d": 1.83,
+    "chg1d": 7.9,
     "why": "Index strachu na akciích; nad 20–25 obvykle slábnou CZK, PLN a HUF.",
     "date": "2026-12-31"
    }
@@ -853,7 +853,7 @@
  },
  "summary": {
   "asOf": "2026-12-31",
-  "text": "Koruna zakončila rok na 24,504 Kč/EUR (fixing ECB), proti středě o 1,5 haléře slabší. Brent roste asi o 6,5 % kvůli hrozbě úderů na Írán a výnosy v USA stoupají, což nahrává dolaru; 7. 1. vyjde česká inflace."
+  "text": "Koruna uzavřela rok na 24,504 Kč/EUR (fixing ECB), o 1,5 haléře slabší než ve středu. Euro kleslo na roční minimum 1,0554 USD, protože ropa i výnosy v USA rostou; dolar má dál navrch, 7. 1. vyjde česká inflace."
  },
  "outlook": {
   "asOf": "2026-12-28",
