@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "Euronews",
+     "currency": "USD",
+     "title": "Írán hlásí zásahy tankerů minami v Hormuzu, USA údery popírají",
+     "url": "https://euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+     "summary": "Podle Teheránu najely v Hormuzském průlivu na miny další dva tankery; nezávisle to potvrzeno není. Na jihu Íránu a u Isfahánu byly v noci hlášeny výbuchy, americké velení jakoukoli vojenskou akci popřelo.",
+     "why": "Riziko pro dopravu ropy Hormuzem může po svátku zvednout její cenu a oslabit korunu.",
+     "published": "2027-01-01T13:12"
+    },
+    {
      "source": "ČTK / České noviny",
      "currency": "CZK",
      "title": "Nafta na části čerpacích stanic zdražila asi o 2 Kč",
@@ -29,15 +38,6 @@
      "summary": "Podle Íránu přijedou šéfové diplomacie Pákistánu, Turecka, Egypta, Saúdské Arábie a Kataru. Íránské námořnictvo zároveň tvrdí, že u Hormuzského průlivu najely na miny čtyři tankery.",
      "why": "Pokrok v jednání by zlevnil ropu a pomohl koruně, další útoky na tankery by ji oslabily.",
      "published": "2027-01-01"
-    },
-    {
-     "source": "FXstreet.cz / ČTK",
-     "currency": "USD",
-     "title": "Americké akcie mají za sebou nejslabší růst od roku 2022",
-     "url": "https://www.fxstreet.cz/akcie-v-usa-letos-posilily-jejich-rust-byl-ale-nejslabsi-od-roku-2022.html",
-     "summary": "Index S&P 500 za rok 2026 přidal 6,1 %, v poslední den ale ztratil 0,9 %. Trh znervózňují výdaje na umělou inteligenci, vyšší sazby a napětí kolem Íránu.",
-     "why": "Opatrnost investorů na začátku roku korunu spíš brzdí.",
-     "published": "2026-12-31T22:52"
     },
     {
      "source": "FXstreet.cz / ČTK",
@@ -87,6 +87,15 @@
      "published": "2027-01-01T15:10"
     },
     {
+     "source": "Euronews",
+     "currency": "USD",
+     "title": "Írán hlásí zásahy tankerů minami v Hormuzu, USA údery popírají",
+     "url": "https://euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+     "summary": "Podle Teheránu najely v Hormuzském průlivu na miny další dva tankery; nezávisle to potvrzeno není. Na jihu Íránu a u Isfahánu byly v noci hlášeny výbuchy, americké velení jakoukoli vojenskou akci popřelo.",
+     "why": "Obavy o dodávky ropy obvykle nahrávají dolaru jako bezpečnému přístavu, pár by tlačily vzhůru.",
+     "published": "2027-01-01T13:12"
+    },
+    {
      "source": "Reuters / Yahoo Finance",
      "currency": "USD",
      "title": "Trump: úder na Írán bezprostředně nehrozí",
@@ -112,15 +121,6 @@
      "summary": "Dosud platilo 25 %, Trump dříve hrozil až 50 %. Kanadský premiér Carney označil krok za neodůvodněný a zvažuje protiopatření.",
      "why": "Obchodní napětí zvyšuje nejistotu a může zdražit dovoz do USA, což spíš nahrává vyšším sazbám a dolaru.",
      "published": "2026-12-31T23:15"
-    },
-    {
-     "source": "FXstreet.cz / ČTK",
-     "currency": "USD",
-     "title": "Americké akcie mají za sebou nejslabší růst od roku 2022",
-     "url": "https://www.fxstreet.cz/akcie-v-usa-letos-posilily-jejich-rust-byl-ale-nejslabsi-od-roku-2022.html",
-     "summary": "Index S&P 500 za rok 2026 přidal 6,1 %, v poslední den ale ztratil 0,9 %. Trh znervózňují výdaje na umělou inteligenci, vyšší sazby a napětí kolem Íránu.",
-     "why": "Nervozita na akciích obvykle podporuje dolar vůči koruně.",
-     "published": "2026-12-31T22:52"
     },
     {
      "source": "FXstreet.cz / ČTK",
@@ -161,6 +161,15 @@
      "published": "2027-01-01T15:10"
     },
     {
+     "source": "Euronews",
+     "currency": "USD",
+     "title": "Írán hlásí zásahy tankerů minami v Hormuzu, USA údery popírají",
+     "url": "https://euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+     "summary": "Podle Teheránu najely v Hormuzském průlivu na miny další dva tankery; nezávisle to potvrzeno není. Na jihu Íránu a u Isfahánu byly v noci hlášeny výbuchy, americké velení jakoukoli vojenskou akci popřelo.",
+     "why": "Dražší ropa škodí eurozóně jako dovozci energií a podporuje dolar, pro pár je to tlak dolů.",
+     "published": "2027-01-01T13:12"
+    },
+    {
      "source": "investingLive",
      "currency": "EUR",
      "title": "Euro kleslo ve 14 z posledních 16 týdnů",
@@ -188,22 +197,13 @@
      "published": "2027-01-01"
     },
     {
-     "source": "ČTK / České noviny",
-     "currency": "USD",
-     "title": "USA zvyšují cla na kanadská auta a díly na 35 %",
-     "url": "https://www.ceskenoviny.cz/zpravy/kanadsky-premier-carney-kritizoval-chystana-americka-cla-na-auta-a-soucastky/2921430",
-     "summary": "Dosud platilo 25 %, Trump dříve hrozil až 50 %. Kanadský premiér Carney označil krok za neodůvodněný a zvažuje protiopatření.",
-     "why": "Cla mohou v USA zvýšit ceny a podpořit dolar; eura se toto opatření přímo netýká.",
-     "published": "2026-12-31T23:15"
-    },
-    {
-     "source": "FXstreet.cz / ČTK",
-     "currency": "USD",
-     "title": "Americké akcie mají za sebou nejslabší růst od roku 2022",
-     "url": "https://www.fxstreet.cz/akcie-v-usa-letos-posilily-jejich-rust-byl-ale-nejslabsi-od-roku-2022.html",
-     "summary": "Index S&P 500 za rok 2026 přidal 6,1 %, v poslední den ale ztratil 0,9 %. Trh znervózňují výdaje na umělou inteligenci, vyšší sazby a napětí kolem Íránu.",
-     "why": "Nervozita na trzích podporuje poptávku po dolaru na úkor eura.",
-     "published": "2026-12-31T22:52"
+     "source": "Bloomberg / GlobeVerge",
+     "currency": "EUR",
+     "title": "Lagardeová vstupuje do posledních týdnů v ECB s inflací nad cílem",
+     "url": "https://globeverge.com/world/lagarde-enters-2027-with-inflation-still-far-from-ecb-s-2-goal-mjc6ly",
+     "summary": "Inflace v eurozóně se má pohybovat kolem 3,6 %, tedy daleko od 2% cíle ECB. Její zkrocení tak zůstane na nástupci Pablu Hernándezovi de Cosovi.",
+     "why": "Inflace nad cílem udržuje ve hře další zvýšení sazeb ECB, což je pro euro mírná podpora.",
+     "published": "2027-01-01"
     },
     {
      "source": "FXstreet.cz / ČTK",
@@ -225,6 +225,15 @@
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "Euronews",
+     "currency": "USD",
+     "title": "Írán hlásí zásahy tankerů minami v Hormuzu, USA údery popírají",
+     "url": "https://euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+     "summary": "Podle Teheránu najely v Hormuzském průlivu na miny další dva tankery; nezávisle to potvrzeno není. Na jihu Íránu a u Isfahánu byly v noci hlášeny výbuchy, americké velení jakoukoli vojenskou akci popřelo.",
+     "why": "Dražší ropa obvykle oslabuje zlotý i korunu, dopad na vzájemný kurz bývá malý.",
+     "published": "2027-01-01T13:12"
+    },
     {
      "source": "Reuters / Yahoo Finance",
      "currency": "USD",
@@ -278,15 +287,6 @@
      "summary": "Podmínkou je zmírnění geopolitických rizik. Sazbu ČNB čeká banka stabilně na 4 % s rizikem dalšího zvýšení, inflace by se v únoru mohla přiblížit 4 %. Letos koruna k euru ztratila asi 1,3 %, zlotý 5,1 %.",
      "why": "Koruna letos obstála lépe než zlotý a její případné zpevnění by kurz PLN/CZK dál snižovalo.",
      "published": "2026-12-31T15:17"
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Írán varuje USA před novými údery, ropa dál roste",
-     "url": "https://investinglive.com/commodities/oil-prices-surge-as-iran-warns-against-fresh-us-military-strikes/",
-     "summary": "Ministr zahraničí Arakčí uvedl, že nový útok by ohrozil celý region i snahy o ukončení války. Americká ropa WTI přidávala asi 5 % a dostala se nad 80 USD, pohyb může zesilovat nízká likvidita.",
-     "why": "Dražší ropa a nejistota nahrávají dolaru a zhoršují výhled koruny, zlotého i eura.",
-     "published": "2026-12-31T10:15"
     },
     {
      "source": "Rzeczpospolita",
@@ -883,7 +883,7 @@
  },
  "summary": {
   "asOf": "2027-01-01",
-  "text": "Koruna vstupuje do roku na 24,504 Kč/EUR (fixing ECB z 31. 12.), za týden o haléř slabší; dnes se nefixuje. Dolar drží sílu, euro skončilo rok na 1,054 USD; pro korunu bude klíčová česká inflace 7. 1. a vývoj kolem Íránu."
+  "text": "Koruna vstupuje do roku na 24,504 Kč/EUR (fixing ECB z 31. 12.), za týden o haléř slabší; dnes se nefixuje. Írán hlásí další zásahy tankerů v Hormuzu, po svátku to může zdražit ropu a korunu oslabit; 7. 1. vyjde česká inflace."
  },
  "outlook": {
   "asOf": "2026-12-28",
