@@ -1,8 +1,35 @@
 {
  "news": {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "pairs": {
    "EUR/CZK": [
+    {
+     "source": "Reuters / Yahoo Finance",
+     "currency": "USD",
+     "title": "Trump: úder na Írán bezprostředně nehrozí",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-nothing-imminent-iran-025808782.html",
+     "summary": "Americký prezident na Silvestra uvedl, že se nic bezprostředního nechystá, chování Íránu ale kritizoval. Teherán se hlásí jako připravený na válku a zároveň chystá schůzku s ministry zemí regionu.",
+     "why": "Menší riziko okamžité eskalace může koruně ulevit, nejistota ale trvá.",
+     "published": "2027-01-01T03:58"
+    },
+    {
+     "source": "FXstreet.cz / ČTK",
+     "currency": "USD",
+     "title": "Americké akcie mají za sebou nejslabší růst od roku 2022",
+     "url": "https://www.fxstreet.cz/akcie-v-usa-letos-posilily-jejich-rust-byl-ale-nejslabsi-od-roku-2022.html",
+     "summary": "Index S&P 500 za rok 2026 přidal 6,1 %, v poslední den ale ztratil 0,9 %. Trh znervózňují výdaje na umělou inteligenci, vyšší sazby a napětí kolem Íránu.",
+     "why": "Opatrnost investorů na začátku roku korunu spíš brzdí.",
+     "published": "2026-12-31T22:52"
+    },
+    {
+     "source": "FXstreet.cz / ČTK",
+     "currency": "USD",
+     "title": "Ropa Brent uzavřela rok nad 90 USD za barel",
+     "url": "https://www.fxstreet.cz/komodity-cena-ropy-brent-se-dnes-zvysila-o-sedm-procent-za-rok-stoupla-temer-o-polovinu.html",
+     "summary": "Ve čtvrtek zdražila o 7,1 % na 90,33 USD a za celý rok asi o 48 %, nejvíc od roku 2021. Důvodem byly zprávy, že USA zvažují obnovení útoků na Írán.",
+     "why": "Dražší ropa zhoršuje českou obchodní bilanci a korunu obvykle oslabuje.",
+     "published": "2026-12-31T21:30"
+    },
     {
      "source": "investingLive",
      "currency": "USD",
@@ -11,15 +38,6 @@
      "summary": "Dvouletý výnos se blíží 5 % a za rok přidal asi 152 bb, desetiletý kolem 103 bb. Fed letos zvýšil sazby dvakrát na 4,00–4,25 % a pro rok 2027 počítá s dalšími dvěma kroky.",
      "why": "Vyšší americké výnosy odvádějí kapitál z menších měn, a korunu tak spíš oslabují.",
      "published": "2026-12-31T20:10"
-    },
-    {
-     "source": "Yahoo Finance",
-     "currency": "USD",
-     "title": "Wall Street v poslední den roku klesá asi o 1 %",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
-     "summary": "Dow Jones i S&P 500 ztrácely kolem 1 %, Nasdaq asi 1,2 %. Ropa zdražovala zhruba o 6 % po zprávách, že USA zvažují nové údery na Írán.",
-     "why": "Horší nálada na trzích a dražší ropa obvykle korunu vůči euru oslabují.",
-     "published": "2026-12-31T17:12"
     },
     {
      "source": "FXstreet.cz / ČTK",
@@ -56,27 +74,36 @@
      "summary": "Ministr zahraničí Arakčí uvedl, že nový útok by ohrozil celý region i snahy o ukončení války. Americká ropa WTI přidávala asi 5 % a dostala se nad 80 USD, pohyb může zesilovat nízká likvidita.",
      "why": "Dražší ropa a nejistota nahrávají dolaru a zhoršují výhled koruny, zlotého i eura.",
      "published": "2026-12-31T10:15"
-    },
-    {
-     "source": "Reuters / Yahoo Finance",
-     "currency": "USD",
-     "title": "Ropa skočila o více než 4 % kvůli možným úderům na Írán",
-     "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html",
-     "summary": "Brent se ráno obchodoval kolem 88 USD za barel poté, co New York Times napsal, že Trump zvažuje nové útoky na Írán; rozhodnuto zatím není. K obavám přispívají útoky Húsíů na saúdskou energetiku.",
-     "why": "Dražší ropa zhoršuje obchodní bilanci zemí, které ji dovážejí, a obvykle škodí koruně, zlotému i euru vůči dolaru.",
-     "published": "2026-12-31T08:41"
-    },
-    {
-     "source": "ČSOB / Kurzy.cz",
-     "currency": "CZK",
-     "title": "ČSOB čeká sazby ČNB delší dobu na 4 %",
-     "url": "https://zpravy.kurzy.cz/887404-novy-rok-stara-rizika-makroekonomicke-otazky-roku-2027/",
-     "summary": "Banka pro rok 2027 počítá s růstem české ekonomiky nad 2 % a s průměrnou inflací mírně nad 3 %, začátkem roku i blízko 4 %. Riziko dalšího zvýšení sazeb nepodceňuje, rozhodne jádrová inflace.",
-     "why": "Stabilní sazby s rizikem růstu jsou pro korunu spíš oporou.",
-     "published": "2026-12-31T08:34"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "Reuters / Yahoo Finance",
+     "currency": "USD",
+     "title": "Trump: úder na Írán bezprostředně nehrozí",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-nothing-imminent-iran-025808782.html",
+     "summary": "Americký prezident na Silvestra uvedl, že se nic bezprostředního nechystá, chování Íránu ale kritizoval. Teherán se hlásí jako připravený na válku a zároveň chystá schůzku s ministry zemí regionu.",
+     "why": "Uklidnění by ubralo dolaru část podpory z role bezpečného přístavu.",
+     "published": "2027-01-01T03:58"
+    },
+    {
+     "source": "FXstreet.cz / ČTK",
+     "currency": "USD",
+     "title": "Americké akcie mají za sebou nejslabší růst od roku 2022",
+     "url": "https://www.fxstreet.cz/akcie-v-usa-letos-posilily-jejich-rust-byl-ale-nejslabsi-od-roku-2022.html",
+     "summary": "Index S&P 500 za rok 2026 přidal 6,1 %, v poslední den ale ztratil 0,9 %. Trh znervózňují výdaje na umělou inteligenci, vyšší sazby a napětí kolem Íránu.",
+     "why": "Nervozita na akciích obvykle podporuje dolar vůči koruně.",
+     "published": "2026-12-31T22:52"
+    },
+    {
+     "source": "FXstreet.cz / ČTK",
+     "currency": "USD",
+     "title": "Ropa Brent uzavřela rok nad 90 USD za barel",
+     "url": "https://www.fxstreet.cz/komodity-cena-ropy-brent-se-dnes-zvysila-o-sedm-procent-za-rok-stoupla-temer-o-polovinu.html",
+     "summary": "Ve čtvrtek zdražila o 7,1 % na 90,33 USD a za celý rok asi o 48 %, nejvíc od roku 2021. Důvodem byly zprávy, že USA zvažují obnovení útoků na Írán.",
+     "why": "Dražší ropa zvyšuje inflační tlaky v USA a podporuje dolar proti koruně.",
+     "published": "2026-12-31T21:30"
+    },
     {
      "source": "investingLive",
      "currency": "USD",
@@ -87,6 +114,15 @@
      "published": "2026-12-31T20:10"
     },
     {
+     "source": "FXstreet.cz / Reuters",
+     "currency": "USD",
+     "title": "Dolar má nejsilnější rok od roku 2015",
+     "url": "https://www.fxstreet.cz/forex-dolar-letos-vykazuje-nejsilnejsi-rust-za-vice-nez-deset-let.html",
+     "summary": "Dolarový index za rok 2026 přidal asi 9 %, euro k dolaru ztratilo zhruba 10 %. Dolaru pomohly vyšší sazby Fedu, investice do umělé inteligence a zájem o bezpečná aktiva.",
+     "why": "Silný dolar drží kurz USD/CZK vysoko, další směr určí hlavně Fed.",
+     "published": "2026-12-31T18:30"
+    },
+    {
      "source": "investingLive",
      "currency": "USD",
      "title": "Euro je na novém ročním minimu 1,0554 USD",
@@ -94,15 +130,6 @@
      "summary": "Euro po devíti dnech prolomilo pásmo 1,0662–1,0721 směrem dolů. Další technický cíl je 1,0530, tlak by zmírnil až návrat nad 1,0600–1,0616.",
      "why": "Slabší euro obvykle znamená dražší dolar i vůči koruně.",
      "published": "2026-12-31T17:41"
-    },
-    {
-     "source": "Yahoo Finance",
-     "currency": "USD",
-     "title": "Wall Street v poslední den roku klesá asi o 1 %",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
-     "summary": "Dow Jones i S&P 500 ztrácely kolem 1 %, Nasdaq asi 1,2 %. Ropa zdražovala zhruba o 6 % po zprávách, že USA zvažují nové údery na Írán.",
-     "why": "Útěk od rizika a dražší ropa nahrávají dolaru proti koruně.",
-     "published": "2026-12-31T17:12"
     },
     {
      "source": "FXstreet.cz / ČTK",
@@ -121,36 +148,36 @@
      "summary": "Bývalý šéf atlantského Fedu v rozhovoru pro Bloomberg uvedl, že inflace přetrvává a trh práce problém nemá. Přílišné utažení měnové politiky je podle něj menší chyba než předčasné uvolnění.",
      "why": "Vyšší americké sazby by dolar vůči koruně dál podpořily.",
      "published": "2026-12-31T15:50"
-    },
-    {
-     "source": "Komerční banka / Kurzy.cz",
-     "currency": "CZK",
-     "title": "KB: koruna může v roce 2027 zpevňovat k 24 za euro",
-     "url": "https://zpravy.kurzy.cz/887482-silny-dolar-vyssi-sazby-a-geopoliticka-rizika-dominovaly-roku-2026-komentar/",
-     "summary": "Podmínkou je zmírnění geopolitických rizik. Sazbu ČNB čeká banka stabilně na 4 % s rizikem dalšího zvýšení, inflace by se v únoru mohla přiblížit 4 %. Letos koruna k euru ztratila asi 1,3 %, zlotý 5,1 %.",
-     "why": "Silnější koruna k euru by tlumila růst dolaru, zvýšení sazeb Fedu působí opačně.",
-     "published": "2026-12-31T15:17"
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Americké žádosti o podporu zůstaly nízké",
-     "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
-     "summary": "Nových žádostí bylo za týden 188 tisíc, o 6 tisíc víc než předtím, ale mírně pod odhadem 190 tisíc. Pokračujících žádostí ubylo na 1,637 milionu.",
-     "why": "Odolný trh práce nechává Fedu prostor zvyšovat sazby, a to podporuje dolar vůči euru i koruně.",
-     "published": "2026-12-31T14:30"
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Írán varuje USA před novými údery, ropa dál roste",
-     "url": "https://investinglive.com/commodities/oil-prices-surge-as-iran-warns-against-fresh-us-military-strikes/",
-     "summary": "Ministr zahraničí Arakčí uvedl, že nový útok by ohrozil celý region i snahy o ukončení války. Americká ropa WTI přidávala asi 5 % a dostala se nad 80 USD, pohyb může zesilovat nízká likvidita.",
-     "why": "Dražší ropa a nejistota nahrávají dolaru a zhoršují výhled koruny, zlotého i eura.",
-     "published": "2026-12-31T10:15"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "Reuters / Yahoo Finance",
+     "currency": "USD",
+     "title": "Trump: úder na Írán bezprostředně nehrozí",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-nothing-imminent-iran-025808782.html",
+     "summary": "Americký prezident na Silvestra uvedl, že se nic bezprostředního nechystá, chování Íránu ale kritizoval. Teherán se hlásí jako připravený na válku a zároveň chystá schůzku s ministry zemí regionu.",
+     "why": "Zmírnění obav z dražší ropy by euru pomohlo, eskalace by ho dál oslabila.",
+     "published": "2027-01-01T03:58"
+    },
+    {
+     "source": "FXstreet.cz / ČTK",
+     "currency": "USD",
+     "title": "Americké akcie mají za sebou nejslabší růst od roku 2022",
+     "url": "https://www.fxstreet.cz/akcie-v-usa-letos-posilily-jejich-rust-byl-ale-nejslabsi-od-roku-2022.html",
+     "summary": "Index S&P 500 za rok 2026 přidal 6,1 %, v poslední den ale ztratil 0,9 %. Trh znervózňují výdaje na umělou inteligenci, vyšší sazby a napětí kolem Íránu.",
+     "why": "Nervozita na trzích podporuje poptávku po dolaru na úkor eura.",
+     "published": "2026-12-31T22:52"
+    },
+    {
+     "source": "FXstreet.cz / ČTK",
+     "currency": "USD",
+     "title": "Ropa Brent uzavřela rok nad 90 USD za barel",
+     "url": "https://www.fxstreet.cz/komodity-cena-ropy-brent-se-dnes-zvysila-o-sedm-procent-za-rok-stoupla-temer-o-polovinu.html",
+     "summary": "Ve čtvrtek zdražila o 7,1 % na 90,33 USD a za celý rok asi o 48 %, nejvíc od roku 2021. Důvodem byly zprávy, že USA zvažují obnovení útoků na Írán.",
+     "why": "Eurozóna energie dováží, dražší ropa proto euro oslabuje.",
+     "published": "2026-12-31T21:30"
+    },
     {
      "source": "investingLive",
      "currency": "USD",
@@ -161,6 +188,15 @@
      "published": "2026-12-31T20:10"
     },
     {
+     "source": "FXstreet.cz / Reuters",
+     "currency": "USD",
+     "title": "Dolar má nejsilnější rok od roku 2015",
+     "url": "https://www.fxstreet.cz/forex-dolar-letos-vykazuje-nejsilnejsi-rust-za-vice-nez-deset-let.html",
+     "summary": "Dolarový index za rok 2026 přidal asi 9 %, euro k dolaru ztratilo zhruba 10 %. Dolaru pomohly vyšší sazby Fedu, investice do umělé inteligence a zájem o bezpečná aktiva.",
+     "why": "Vyšší sazby v USA drží euro pod tlakem i na začátku roku 2027.",
+     "published": "2026-12-31T18:30"
+    },
+    {
      "source": "investingLive",
      "currency": "USD",
      "title": "Euro je na novém ročním minimu 1,0554 USD",
@@ -168,15 +204,6 @@
      "summary": "Euro po devíti dnech prolomilo pásmo 1,0662–1,0721 směrem dolů. Další technický cíl je 1,0530, tlak by zmírnil až návrat nad 1,0600–1,0616.",
      "why": "Pod 1,0616 mají podle analýzy převahu prodejci, další pokles by otevřel cestu k 1,0530.",
      "published": "2026-12-31T17:41"
-    },
-    {
-     "source": "Yahoo Finance",
-     "currency": "USD",
-     "title": "Wall Street v poslední den roku klesá asi o 1 %",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
-     "summary": "Dow Jones i S&P 500 ztrácely kolem 1 %, Nasdaq asi 1,2 %. Ropa zdražovala zhruba o 6 % po zprávách, že USA zvažují nové údery na Írán.",
-     "why": "Obavy z inflace a dalšího růstu sazeb Fedu drží euro pod tlakem.",
-     "published": "2026-12-31T17:12"
     },
     {
      "source": "Patria / Kurzy.cz",
@@ -195,36 +222,36 @@
      "summary": "Nových žádostí bylo za týden 188 tisíc, o 6 tisíc víc než předtím, ale mírně pod odhadem 190 tisíc. Pokračujících žádostí ubylo na 1,637 milionu.",
      "why": "Odolný trh práce nechává Fedu prostor zvyšovat sazby, a to podporuje dolar vůči euru i koruně.",
      "published": "2026-12-31T14:30"
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Írán varuje USA před novými údery, ropa dál roste",
-     "url": "https://investinglive.com/commodities/oil-prices-surge-as-iran-warns-against-fresh-us-military-strikes/",
-     "summary": "Ministr zahraničí Arakčí uvedl, že nový útok by ohrozil celý region i snahy o ukončení války. Americká ropa WTI přidávala asi 5 % a dostala se nad 80 USD, pohyb může zesilovat nízká likvidita.",
-     "why": "Dražší ropa a nejistota nahrávají dolaru a zhoršují výhled koruny, zlotého i eura.",
-     "published": "2026-12-31T10:15"
-    },
-    {
-     "source": "investingLive",
-     "currency": "EUR",
-     "title": "Euro míří k 1,05 USD, klesá 15. týden ze 17",
-     "url": "https://investinglive.com/technical-analysis/chart-of-the-day-eur-usd-just-can-t-catch-a-break-as-1-0500-looms/",
-     "summary": "Pár prolomil rostoucí trendovou linii vedoucí od minim z roku 2022. Další důležitá hranice je u 1,05, skutečný test ale přijde až s návratem obchodníků v lednu.",
-     "why": "Trvalý pokles pod 1,05 by posílil sázky na slabší euro a zvedl i kurz dolaru ke koruně.",
-     "published": "2026-12-31T09:56"
-    },
-    {
-     "source": "Reuters / Yahoo Finance",
-     "currency": "USD",
-     "title": "Ropa skočila o více než 4 % kvůli možným úderům na Írán",
-     "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html",
-     "summary": "Brent se ráno obchodoval kolem 88 USD za barel poté, co New York Times napsal, že Trump zvažuje nové útoky na Írán; rozhodnuto zatím není. K obavám přispívají útoky Húsíů na saúdskou energetiku.",
-     "why": "Dražší ropa zhoršuje obchodní bilanci zemí, které ji dovážejí, a obvykle škodí koruně, zlotému i euru vůči dolaru.",
-     "published": "2026-12-31T08:41"
     }
    ],
    "PLN/CZK": [
+    {
+     "source": "Reuters / Yahoo Finance",
+     "currency": "USD",
+     "title": "Trump: úder na Írán bezprostředně nehrozí",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-nothing-imminent-iran-025808782.html",
+     "summary": "Americký prezident na Silvestra uvedl, že se nic bezprostředního nechystá, chování Íránu ale kritizoval. Teherán se hlásí jako připravený na válku a zároveň chystá schůzku s ministry zemí regionu.",
+     "why": "Uklidnění by pomohlo oběma měnám, zlotý na geopolitiku obvykle reaguje citlivěji.",
+     "published": "2027-01-01T03:58"
+    },
+    {
+     "source": "FXstreet.cz / ČTK",
+     "currency": "USD",
+     "title": "Americké akcie mají za sebou nejslabší růst od roku 2022",
+     "url": "https://www.fxstreet.cz/akcie-v-usa-letos-posilily-jejich-rust-byl-ale-nejslabsi-od-roku-2022.html",
+     "summary": "Index S&P 500 za rok 2026 přidal 6,1 %, v poslední den ale ztratil 0,9 %. Trh znervózňují výdaje na umělou inteligenci, vyšší sazby a napětí kolem Íránu.",
+     "why": "Horší nálada na trzích škodí zlotému i koruně.",
+     "published": "2026-12-31T22:52"
+    },
+    {
+     "source": "FXstreet.cz / ČTK",
+     "currency": "USD",
+     "title": "Ropa Brent uzavřela rok nad 90 USD za barel",
+     "url": "https://www.fxstreet.cz/komodity-cena-ropy-brent-se-dnes-zvysila-o-sedm-procent-za-rok-stoupla-temer-o-polovinu.html",
+     "summary": "Ve čtvrtek zdražila o 7,1 % na 90,33 USD a za celý rok asi o 48 %, nejvíc od roku 2021. Důvodem byly zprávy, že USA zvažují obnovení útoků na Írán.",
+     "why": "Dražší ropa zatěžuje obě ekonomiky, dopad na vzájemný kurz je omezený.",
+     "published": "2026-12-31T21:30"
+    },
     {
      "source": "investingLive",
      "currency": "USD",
@@ -233,15 +260,6 @@
      "summary": "Dvouletý výnos se blíží 5 % a za rok přidal asi 152 bb, desetiletý kolem 103 bb. Fed letos zvýšil sazby dvakrát na 4,00–4,25 % a pro rok 2027 počítá s dalšími dvěma kroky.",
      "why": "Vyšší americké výnosy škodí zlotému i koruně, na vzájemný kurz je dopad omezený.",
      "published": "2026-12-31T20:10"
-    },
-    {
-     "source": "Yahoo Finance",
-     "currency": "USD",
-     "title": "Wall Street v poslední den roku klesá asi o 1 %",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html",
-     "summary": "Dow Jones i S&P 500 ztrácely kolem 1 %, Nasdaq asi 1,2 %. Ropa zdražovala zhruba o 6 % po zprávách, že USA zvažují nové údery na Írán.",
-     "why": "Horší nálada tlačí na obě měny, zlotý bývá citlivější.",
-     "published": "2026-12-31T17:12"
     },
     {
      "source": "Komerční banka / Kurzy.cz",
@@ -278,24 +296,6 @@
      "summary": "Brent se ráno obchodoval kolem 88 USD za barel poté, co New York Times napsal, že Trump zvažuje nové útoky na Írán; rozhodnuto zatím není. K obavám přispívají útoky Húsíů na saúdskou energetiku.",
      "why": "Dražší ropa zhoršuje obchodní bilanci zemí, které ji dovážejí, a obvykle škodí koruně, zlotému i euru vůči dolaru.",
      "published": "2026-12-31T08:41"
-    },
-    {
-     "source": "FXMAG",
-     "currency": "PLN",
-     "title": "Zlotý ráno slábne k 4,45 za euro",
-     "url": "https://www.fxmag.pl/waluty/kurs-euro-dzis-31-12-2026",
-     "summary": "Euro ráno stálo až 4,447 zlotého, asi o 0,1 % víc než ve středu. mBank čeká polské sazby beze změny, zvýšení ale nevylučuje; v listopadu pro něj hlasovali čtyři členové rady.",
-     "why": "Slabší zlotý vůči euru tlačí kurz PLN/CZK mírně dolů.",
-     "published": "2026-12-31T08:01"
-    },
-    {
-     "source": "XTB / Kurzy.cz",
-     "currency": "USD",
-     "title": "USA zavádějí 15% clo na rafinovanou měď",
-     "url": "https://zpravy.kurzy.cz/887402-cla-na-med-a-eskalace-napeti-v-perskem-zalivu-zenou-ceny-komodit-vzhuru-ranni-prehled/",
-     "summary": "Clo platí od 1. ledna 2027 a v roce 2028 má stoupnout na 30 %; měď v Londýně zdražila asi o 5 %. Index S&P 500 ve středu ztratil 0,84 %.",
-     "why": "Polsko je významný producent mědi, nová cla a horší nálada na trzích proto mohou zvýšit kolísání zlotého.",
-     "published": "2026-12-31T08:00"
     }
    ]
   }
@@ -502,15 +502,15 @@
   ]
  },
  "risk": {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "items": [
    {
     "id": "brent",
     "label": "Brent",
-    "value": 90.11,
+    "value": 90.33,
     "unit": "USD/bbl",
-    "chg1d": 6.87,
-    "chg1m": -4.93,
+    "chg1d": 7.13,
+    "chg1m": -5.24,
     "why": "Dražší ropa zhoršuje obchodní bilanci ČR i eurozóny a zvyšuje inflaci.",
     "date": "2026-12-31"
    },
@@ -556,38 +556,18 @@
    {
     "id": "vix",
     "label": "VIX",
-    "value": 18.15,
+    "value": 17.69,
     "unit": "",
-    "chg1d": 7.9,
+    "chg1d": 5.17,
     "why": "Index strachu na akciích; nad 20–25 obvykle slábnou CZK, PLN a HUF.",
     "date": "2026-12-31"
    }
   ]
  },
  "calendar": {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "note": "Časy jsou pražské. Konsenzus podle veřejných kalendářů, orientačně.",
   "items": [
-   {
-    "at": "2026-12-29T15:00",
-    "country": "US",
-    "event": "Ceny domů S&P Case-Shiller, 20 měst (říjen)",
-    "consensus": "2,4 % r/r",
-    "previous": "2,6 % r/r",
-    "actual": "2,4 % r/r",
-    "importance": 1,
-    "why": ""
-   },
-   {
-    "at": "2026-12-29T15:00",
-    "country": "US",
-    "event": "Ceny domů FHFA (říjen)",
-    "consensus": "+0,1 % m/m",
-    "previous": "+0,1 % m/m",
-    "actual": "−0,6 % m/m",
-    "importance": 1,
-    "why": ""
-   },
    {
     "at": "2026-12-30T10:00",
     "country": "EA",
@@ -649,14 +629,24 @@
     "why": ""
    },
    {
-    "at": "2027-01-04T16:00",
-    "country": "US",
-    "event": "ISM ve zpracovatelském průmyslu (prosinec)",
-    "consensus": "asi 55,0",
-    "previous": "55,4",
+    "at": "2027-01-04T09:00",
+    "country": "PL",
+    "event": "PMI ve zpracovatelském průmyslu (prosinec)",
+    "consensus": "",
+    "previous": "50,5",
+    "actual": "",
+    "importance": 1,
+    "why": ""
+   },
+   {
+    "at": "2027-01-04T09:30",
+    "country": "CZ",
+    "event": "PMI ve zpracovatelském průmyslu (prosinec)",
+    "consensus": "",
+    "previous": "55,7",
     "actual": "",
     "importance": 2,
-    "why": "Silnější průmysl obvykle posiluje dolar."
+    "why": "Silnější průmysl obvykle mírně podporuje korunu."
    },
    {
     "at": "2027-01-05T09:55",
@@ -677,6 +667,16 @@
     "actual": "",
     "importance": 2,
     "why": "Vyšší německá inflace zvyšuje šanci na další krok ECB a podporuje euro."
+   },
+   {
+    "at": "2027-01-05T16:00",
+    "country": "US",
+    "event": "ISM ve zpracovatelském průmyslu (prosinec)",
+    "consensus": "asi 55,0",
+    "previous": "55,4",
+    "actual": "",
+    "importance": 2,
+    "why": "Silnější průmysl obvykle posiluje dolar."
    },
    {
     "at": "2027-01-05T16:00",
@@ -709,6 +709,16 @@
     "why": "Silnější nábor obvykle posiluje dolar před oficiálními daty z trhu práce."
    },
    {
+    "at": "2027-01-07T08:00",
+    "country": "DE",
+    "event": "Maloobchodní tržby (listopad)",
+    "consensus": "asi +0,4 % m/m",
+    "previous": "+0,5 % m/m",
+    "actual": "",
+    "importance": 1,
+    "why": ""
+   },
+   {
     "at": "2027-01-07T09:00",
     "country": "CZ",
     "event": "Inflace (prosinec, předběžný odhad)",
@@ -732,7 +742,7 @@
     "at": "2027-01-08T08:00",
     "country": "DE",
     "event": "Průmyslové zakázky (listopad)",
-    "consensus": "",
+    "consensus": "asi +2,0 % m/m",
     "previous": "−3,1 % m/m",
     "actual": "",
     "importance": 2,
@@ -767,6 +777,16 @@
     "actual": "",
     "importance": 3,
     "why": "Silný trh práce posiluje dolar vůči euru i koruně."
+   },
+   {
+    "at": "2027-01-08T16:00",
+    "country": "US",
+    "event": "Spotřebitelská důvěra Michiganské univerzity (leden, předběžný odhad)",
+    "consensus": "asi 55,8",
+    "previous": "55,7",
+    "actual": "",
+    "importance": 1,
+    "why": ""
    },
    {
     "at": "2027-01-11T08:00",
@@ -852,8 +872,8 @@
   }
  },
  "summary": {
-  "asOf": "2026-12-31",
-  "text": "Koruna uzavřela rok na 24,504 Kč/EUR (fixing ECB), o 1,5 haléře slabší než ve středu. Euro kleslo na roční minimum 1,0554 USD, protože ropa i výnosy v USA rostou; dolar má dál navrch, 7. 1. vyjde česká inflace."
+  "asOf": "2027-01-01",
+  "text": "Koruna vstupuje do roku na 24,504 Kč/EUR (fixing ECB z 31. 12.), za týden o haléř slabší; dnes se nefixuje. Trump mírní obavy z úderu na Írán, což může koruně ulevit; klíčová bude česká inflace 7. 1."
  },
  "outlook": {
   "asOf": "2026-12-28",
