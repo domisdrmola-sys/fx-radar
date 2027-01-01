@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "LBC",
+     "currency": "USD",
+     "title": "Británie stáhla personál ambasády z Íránu",
+     "url": "https://www.lbc.co.uk/article/iran-trump-uk-staff-withdrawn-5HjdqBr_2/",
+     "summary": "Londýn krok označil za dočasný a zdůvodnil ho bezpečnostní situací, ambasáda funguje na dálku. Podobný pokyn vydal v únoru těsně před začátkem amerických úderů.",
+     "why": "Roste obava z nových úderů; dražší ropa a horší nálada by korunu oslabily.",
+     "published": "2027-01-01T19:34"
+    },
+    {
      "source": "Euronews",
      "currency": "USD",
      "title": "Írán hlásí zásahy tankerů minami v Hormuzu, USA údery popírají",
@@ -65,18 +74,18 @@
      "summary": "Poslední den roku koruna k euru o haléř zpevnila a k dolaru osm haléřů ztratila. Rozdíl mezi letošním nejsilnějším a nejslabším kurzem k euru nedosáhl ani 50 haléřů.",
      "why": "Nízká volatilita ukazuje, že koruna k euru drží úzké pásmo i při napětí na trzích.",
      "published": "2026-12-31T17:00"
-    },
-    {
-     "source": "Komerční banka / Kurzy.cz",
-     "currency": "CZK",
-     "title": "KB: koruna může v roce 2027 zpevňovat k 24 za euro",
-     "url": "https://zpravy.kurzy.cz/887482-silny-dolar-vyssi-sazby-a-geopoliticka-rizika-dominovaly-roku-2026-komentar/",
-     "summary": "Podmínkou je zmírnění geopolitických rizik. Sazbu ČNB čeká banka stabilně na 4 % s rizikem dalšího zvýšení, inflace by se v únoru mohla přiblížit 4 %. Letos koruna k euru ztratila asi 1,3 %, zlotý 5,1 %.",
-     "why": "Výhled mluví pro mírně silnější korunu, hlavním rizikem zůstává geopolitika.",
-     "published": "2026-12-31T15:17"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "LBC",
+     "currency": "USD",
+     "title": "Británie stáhla personál ambasády z Íránu",
+     "url": "https://www.lbc.co.uk/article/iran-trump-uk-staff-withdrawn-5HjdqBr_2/",
+     "summary": "Londýn krok označil za dočasný a zdůvodnil ho bezpečnostní situací, ambasáda funguje na dálku. Podobný pokyn vydal v únoru těsně před začátkem amerických úderů.",
+     "why": "Vyšší riziko eskalace nahrává dolaru jako bezpečnému přístavu a tlačí pár vzhůru.",
+     "published": "2027-01-01T19:34"
+    },
     {
      "source": "investingLive",
      "currency": "USD",
@@ -139,18 +148,18 @@
      "summary": "Dvouletý výnos se blíží 5 % a za rok přidal asi 152 bb, desetiletý kolem 103 bb. Fed letos zvýšil sazby dvakrát na 4,00–4,25 % a pro rok 2027 počítá s dalšími dvěma kroky.",
      "why": "Vyšší výnosy podporují dolar, a tlačí tak kurz USD/CZK vzhůru.",
      "published": "2026-12-31T20:10"
-    },
-    {
-     "source": "FXstreet.cz / Reuters",
-     "currency": "USD",
-     "title": "Dolar má nejsilnější rok od roku 2015",
-     "url": "https://www.fxstreet.cz/forex-dolar-letos-vykazuje-nejsilnejsi-rust-za-vice-nez-deset-let.html",
-     "summary": "Dolarový index za rok 2026 přidal asi 9 %, euro k dolaru ztratilo zhruba 10 %. Dolaru pomohly vyšší sazby Fedu, investice do umělé inteligence a zájem o bezpečná aktiva.",
-     "why": "Silný dolar drží kurz USD/CZK vysoko, další směr určí hlavně Fed.",
-     "published": "2026-12-31T18:30"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "LBC",
+     "currency": "USD",
+     "title": "Británie stáhla personál ambasády z Íránu",
+     "url": "https://www.lbc.co.uk/article/iran-trump-uk-staff-withdrawn-5HjdqBr_2/",
+     "summary": "Londýn krok označil za dočasný a zdůvodnil ho bezpečnostní situací, ambasáda funguje na dálku. Podobný pokyn vydal v únoru těsně před začátkem amerických úderů.",
+     "why": "Eskalace by zdražila energie pro eurozónu a podpořila dolar, pro pár je to tlak dolů.",
+     "published": "2027-01-01T19:34"
+    },
     {
      "source": "investingLive",
      "currency": "USD",
@@ -213,15 +222,6 @@
      "summary": "Ve čtvrtek zdražila o 7,1 % na 90,33 USD a za celý rok asi o 48 %, nejvíc od roku 2021. Důvodem byly zprávy, že USA zvažují obnovení útoků na Írán.",
      "why": "Eurozóna energie dováží, dražší ropa proto euro oslabuje.",
      "published": "2026-12-31T21:30"
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Výnosy v USA končí rok prudkým růstem, desetiletý je nad 5,2 %",
-     "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
-     "summary": "Dvouletý výnos se blíží 5 % a za rok přidal asi 152 bb, desetiletý kolem 103 bb. Fed letos zvýšil sazby dvakrát na 4,00–4,25 % a pro rok 2027 počítá s dalšími dvěma kroky.",
-     "why": "Rostoucí výnosový náskok USA hraje proti euru.",
-     "published": "2026-12-31T20:10"
     }
    ],
    "PLN/CZK": [
@@ -233,6 +233,15 @@
      "summary": "Podle Teheránu najely v Hormuzském průlivu na miny další dva tankery; nezávisle to potvrzeno není. Na jihu Íránu a u Isfahánu byly v noci hlášeny výbuchy, americké velení jakoukoli vojenskou akci popřelo.",
      "why": "Dražší ropa obvykle oslabuje zlotý i korunu, dopad na vzájemný kurz bývá malý.",
      "published": "2027-01-01T13:12"
+    },
+    {
+     "source": "Rzeczpospolita",
+     "currency": "PLN",
+     "title": "Pekao: euro může letos stát 4,60–4,70 zlotého",
+     "url": "https://www.rp.pl/banki/art45673611-ernest-pytlarczyk-glowny-ekonomista-banku-pekao-kryzys-fiskalny-nam-nie-grozi",
+     "summary": "Hlavní ekonom Pekao Ernest Pytlarczyk to označil za základní scénář. Zároveň čeká jedno až dvě zvýšení polských sazeb, nejspíš už v 1. čtvrtletí, a fiskální krizi vylučuje.",
+     "why": "Slabší zlotý k euru by kurz PLN/CZK snižoval, zvýšení sazeb by pokles tlumilo.",
+     "published": "2027-01-01T11:04"
     },
     {
      "source": "Reuters / Yahoo Finance",
@@ -287,21 +296,12 @@
      "summary": "Podmínkou je zmírnění geopolitických rizik. Sazbu ČNB čeká banka stabilně na 4 % s rizikem dalšího zvýšení, inflace by se v únoru mohla přiblížit 4 %. Letos koruna k euru ztratila asi 1,3 %, zlotý 5,1 %.",
      "why": "Koruna letos obstála lépe než zlotý a její případné zpevnění by kurz PLN/CZK dál snižovalo.",
      "published": "2026-12-31T15:17"
-    },
-    {
-     "source": "Rzeczpospolita",
-     "currency": "PLN",
-     "title": "Polská inflace v prosinci mírně zrychlila na 3,2 %",
-     "url": "https://www.rp.pl/dane-gospodarcze/art45703621-inflacja-w-grudniu-lekko-w-gore-sa-nowe-dane-gus",
-     "summary": "Listopadová hodnota byla 3,1 % a stejně zněl i průměrný odhad ekonomů oslovených listem. Zdražily hlavně potraviny a energie, jádrová inflace je podle ekonomů stabilní kolem 3,1–3,2 %.",
-     "why": "Inflace zůstává v tolerančním pásmu NBP, takže se v lednu čekají beze změny sazby a dopad na zlotý je malý.",
-     "published": "2026-12-31T09:35"
     }
    ]
   }
  },
  "banks": {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "banks": [
    {
     "id": "CNB",
@@ -340,7 +340,7 @@
     "next": "2027-01-27",
     "bias": "jestřábí; po prosincovém zvýšení dot plot signalizuje další zvýšení v roce 2027",
     "outlook6m": "Fed 9. 12. 2026 jednomyslně (12:0) zvýšil pásmo o 25 bb na 4,00–4,25 %, druhé zvýšení letos po září. Medián projekcí vidí sazbu 4,6 % na konci roku 2027 (asi dvě další zvýšení), jádrovou PCE inflaci 2,7 % a růst HDP 2,5 %.",
-    "expect": "Další zasedání FOMC končí 27. 1. 2027. Předseda Warsh označil trh práce za vyvážený a inflaci za příliš vysokou; 17 z 18 členů čeká sazby na konci roku 2027 výš než dnes. 18. 12. Williams (NY Fed) i Hammacková (Cleveland) uvedli, že sazby bude v roce 2027 nejspíš nutné dál zvýšit. Trh cení lednové zvýšení asi na 85 %, další v březnu asi na 64 % (XTB, 29. 12.) a pro celý rok 2027 dvě zvýšení s možností třetího (XTB, 23. 12.). Spotřebitelská důvěra v prosinci nečekaně klesla na 92,2 bodu (konsenzus 102). Jádrová PCE inflace v listopadu stoupla na 3,4 % r/r podle očekávání, celková byla 3,8 % (konsenzus 3,7 %). Stephen Parker (JPMorgan Private Bank) čeká už jen lednové zvýšení a pak pauzu (Patria, 25. 12.). Goldman Sachs čeká lednové zvýšení a první snížení v listopadu 2027 (investingLive, 29. 12.). Trump 27. 12. označil Fed za nejnebezpečnějšího nepřítele země a znovu žádal nižší sazby (CNBC). Lednové zvýšení cení trh 30. 12. na 83,8 % a na celý rok 2027 asi 56 bb (CNBC). Do poloviny roku 2027 trh počítá se zvýšením asi o 62 bb (XTB, 30. 12.). Chicagský index PMI v prosinci klesl na 53,9 bodu, pod odhady (Investing.com, 30. 12.). Zápis z prosincového zasedání (30. 12.): téměř všichni členové považují další zvyšování za pravděpodobně vhodné, dva připustili i krok nad 25 bb a podle většiny se pokles inflace ke 2 % zastavil. Trh po něm cení lednové zvýšení asi na 85 % a na rok 2027 zhruba 60 bb (Reuters). Barclays čeká zvýšení o 25 bb v lednu i v březnu na 4,50–4,75 % (investingLive, 31. 12.). Nové žádosti o podporu v nezaměstnanosti činily 188 tis., mírně pod odhadem 190 tis. (investingLive, 31. 12.). Bývalý šéf atlantského Fedu Bostic soudí, že jsou potřeba ještě dvě až tři zvýšení (Patria, 31. 12.).",
+    "expect": "Další zasedání FOMC končí 27. 1. 2027. Předseda Warsh označil trh práce za vyvážený a inflaci za příliš vysokou; 17 z 18 členů čeká sazby na konci roku 2027 výš než dnes. 18. 12. Williams (NY Fed) i Hammacková (Cleveland) uvedli, že sazby bude v roce 2027 nejspíš nutné dál zvýšit. Trh cení lednové zvýšení asi na 85 %, další v březnu asi na 64 % (XTB, 29. 12.) a pro celý rok 2027 dvě zvýšení s možností třetího (XTB, 23. 12.). Spotřebitelská důvěra v prosinci nečekaně klesla na 92,2 bodu (konsenzus 102). Jádrová PCE inflace v listopadu stoupla na 3,4 % r/r podle očekávání, celková byla 3,8 % (konsenzus 3,7 %). Stephen Parker (JPMorgan Private Bank) čeká už jen lednové zvýšení a pak pauzu (Patria, 25. 12.). Goldman Sachs čeká lednové zvýšení a první snížení v listopadu 2027 (investingLive, 29. 12.). Trump 27. 12. označil Fed za nejnebezpečnějšího nepřítele země a znovu žádal nižší sazby (CNBC). Lednové zvýšení cení trh 30. 12. na 83,8 % a na celý rok 2027 asi 56 bb (CNBC). Do poloviny roku 2027 trh počítá se zvýšením asi o 62 bb (XTB, 30. 12.). Chicagský index PMI v prosinci klesl na 53,9 bodu, pod odhady (Investing.com, 30. 12.). Zápis z prosincového zasedání (30. 12.): téměř všichni členové považují další zvyšování za pravděpodobně vhodné, dva připustili i krok nad 25 bb a podle většiny se pokles inflace ke 2 % zastavil. Trh po něm cení lednové zvýšení asi na 85 % a na rok 2027 zhruba 60 bb (Reuters). Barclays čeká zvýšení o 25 bb v lednu i v březnu na 4,50–4,75 % (investingLive, 31. 12.). Nové žádosti o podporu v nezaměstnanosti činily 188 tis., mírně pod odhadem 190 tis. (investingLive, 31. 12.). Bývalý šéf atlantského Fedu Bostic soudí, že jsou potřeba ještě dvě až tři zvýšení (Patria, 31. 12.). Po prudkém růstu ropy trh sází na tři zvýšení o 25 bb v 1. pololetí 2027: v lednu, v březnu a stále pravděpodobněji i v červnu (Reuters, 31. 12.).",
     "drivers": "CPI/PCE, trh práce, dlouhé výnosy amerických dluhopisů, ropa, fiskální politika, finanční podmínky a geopolitika.",
     "url": "https://www.federalreserve.gov/monetarypolicy.htm",
     "source": "Fed – rozhodnutí FOMC 9. 12. 2026 (StockAnalysis, CNBC) a zápis ze zasedání (federalreserve.gov)"
@@ -354,7 +354,7 @@
     "next": "2027-01-13",
     "bias": "stabilita; prostor pro zvýšení sazeb se podle analytiků zmenšil",
     "outlook6m": "RPP 2. 12. 2026 ponechala referenční sazbu na 3,75 % (lombardní 4,25 %, depozitní 3,25 %), v souladu s očekáváním všech analytiků v anketě PAP Biznes. Sazby jsou beze změny od 5. 3. 2026. Guvernér Glapiński 3. 12. řekl, že rada je velmi opatrná a připravuje se na případné zvýšení sazeb, o kterém zatím nerozhodla; inflace v 1. pololetí 2027 může při konci programu „Ceny Paliw Niżej“ překročit 3,5 %.",
-    "expect": "Příští rozhodovací zasedání RPP je naplánováno na 13. 1. 2027; komentátoři (Bankier.pl, Bank BPS) čekají sazby beze změny i v nejbližších měsících. Trh FRA ale počítá asi s 1,5 zvýšení o 25 bb během roku 2027 (FXMAG, 22. 12.). BNP Paribas čeká jedno zvýšení o 25 bb v 1. čtvrtletí 2027 a později v roce možný prostor pro snížení (DGP, 24. 12.). XTB v základním scénáři nečeká v roce 2027 žádné zvýšení (Parkiet, 28. 12.). ING vidí jako hlavní riziko pro zlotý rozpočet, deficit má v roce 2027 znovu přesáhnout 7 % HDP (FXMAG, 29. 12.). Prosincová anketa NBP čeká v roce 2027 průměrný kurz asi 4,42 zlotého za euro (FXMAG, 30. 12.). mBank čeká sazby beze změny, zvýšení ale nevylučuje (FXMAG, 31. 12.). Inflace v prosinci podle předběžného odhadu stoupla na 3,2 % (z 3,1 %); ING čeká sazby beze změny po celý rok 2027 (Rzeczpospolita, 31. 12.).",
+    "expect": "Příští rozhodovací zasedání RPP je naplánováno na 13. 1. 2027; komentátoři (Bankier.pl, Bank BPS) čekají sazby beze změny i v nejbližších měsících. Trh FRA ale počítá asi s 1,5 zvýšení o 25 bb během roku 2027 (FXMAG, 22. 12.). BNP Paribas čeká jedno zvýšení o 25 bb v 1. čtvrtletí 2027 a později v roce možný prostor pro snížení (DGP, 24. 12.). XTB v základním scénáři nečeká v roce 2027 žádné zvýšení (Parkiet, 28. 12.). ING vidí jako hlavní riziko pro zlotý rozpočet, deficit má v roce 2027 znovu přesáhnout 7 % HDP (FXMAG, 29. 12.). Prosincová anketa NBP čeká v roce 2027 průměrný kurz asi 4,42 zlotého za euro (FXMAG, 30. 12.). mBank čeká sazby beze změny, zvýšení ale nevylučuje (FXMAG, 31. 12.). Inflace v prosinci podle předběžného odhadu stoupla na 3,2 % (z 3,1 %); ING čeká sazby beze změny po celý rok 2027 (Rzeczpospolita, 31. 12.). Hlavní ekonom Pekao čeká jedno až dvě zvýšení sazeb, nejspíš v 1. čtvrtletí, a euro za 4,60–4,70 zlotého (Rzeczpospolita, 1. 1.).",
     "drivers": "Inflace a její jádrová složka, regulované ceny energií, mzdy, fiskální politika, růst HDP, sentiment vůči CEE a sazební diferenciál vůči ČNB a ECB.",
     "url": "https://nbp.pl/en/monetary-policy/schedule-of-mpc-meetings/",
     "source": "RPP/NBP – rozhodnutí 2. 12. 2026, tisková konference 3. 12. 2026 (finwire.pl, Bankier.pl, Bank BPS, Strefa Inwestorów)"
@@ -883,7 +883,7 @@
  },
  "summary": {
   "asOf": "2027-01-01",
-  "text": "Koruna vstupuje do roku na 24,504 Kč/EUR (fixing ECB z 31. 12.), za týden o haléř slabší; dnes se nefixuje. Írán hlásí další zásahy tankerů v Hormuzu, po svátku to může zdražit ropu a korunu oslabit; 7. 1. vyjde česká inflace."
+  "text": "Koruna je na 24,504 Kč/EUR (fixing ECB z 31. 12.), za týden o haléř slabší; dnes se nefixovalo. Británie stáhla diplomaty z Íránu, obavy z úderů mohou v pondělí zdražit ropu a korunu oslabit; 7. 1. vyjde česká inflace."
  },
  "outlook": {
   "asOf": "2026-12-28",
