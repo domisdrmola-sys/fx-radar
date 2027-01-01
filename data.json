@@ -4,6 +4,15 @@
   "pairs": {
    "EUR/CZK": [
     {
+     "source": "ČTK / České noviny",
+     "currency": "CZK",
+     "title": "Nafta na části čerpacích stanic zdražila asi o 2 Kč",
+     "url": "https://www.ceskenoviny.cz/zpravy/nektere-cerpaci-stanice-zdrazily-naftu-o-zvysenou-dan/2921316",
+     "summary": "S koncem roku skončila cenová opatření státu a spotřební daň z nafty se vrátila z 8,011 na 9,95 Kč za litr. Řada stanic ceny zatím nezměnila; opatření loni stála asi 7 mld. Kč.",
+     "why": "Dražší nafta zvyšuje lednovou inflaci a snižuje prostor pro nižší sazby ČNB, což korunu spíš podporuje.",
+     "published": "2027-01-01T12:29"
+    },
+    {
      "source": "Reuters / Yahoo Finance",
      "currency": "USD",
      "title": "Trump: úder na Írán bezprostředně nehrozí",
@@ -11,6 +20,15 @@
      "summary": "Americký prezident na Silvestra uvedl, že se nic bezprostředního nechystá, chování Íránu ale kritizoval. Teherán se hlásí jako připravený na válku a zároveň chystá schůzku s ministry zemí regionu.",
      "why": "Menší riziko okamžité eskalace může koruně ulevit, nejistota ale trvá.",
      "published": "2027-01-01T03:58"
+    },
+    {
+     "source": "Al Jazeera",
+     "currency": "USD",
+     "title": "Ministři pěti zemí mají v neděli jednat v Teheránu",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+     "summary": "Podle Íránu přijedou šéfové diplomacie Pákistánu, Turecka, Egypta, Saúdské Arábie a Kataru. Íránské námořnictvo zároveň tvrdí, že u Hormuzského průlivu najely na miny čtyři tankery.",
+     "why": "Pokrok v jednání by zlevnil ropu a pomohl koruně, další útoky na tankery by ji oslabily.",
+     "published": "2027-01-01"
     },
     {
      "source": "FXstreet.cz / ČTK",
@@ -56,27 +74,18 @@
      "summary": "Podmínkou je zmírnění geopolitických rizik. Sazbu ČNB čeká banka stabilně na 4 % s rizikem dalšího zvýšení, inflace by se v únoru mohla přiblížit 4 %. Letos koruna k euru ztratila asi 1,3 %, zlotý 5,1 %.",
      "why": "Výhled mluví pro mírně silnější korunu, hlavním rizikem zůstává geopolitika.",
      "published": "2026-12-31T15:17"
-    },
-    {
-     "source": "FXstreet.cz / ČTK",
-     "currency": "CZK",
-     "title": "Dluhy českých domácností u bank dál rostou",
-     "url": "https://www.fxstreet.cz/cnb-dluhy-domacnosti-u-bank-v-cr-v-listopadu-stouply.html",
-     "summary": "Podle předběžných dat ČNB v listopadu stouply o 18,7 mld. Kč na 2,82 bilionu Kč, meziročně o 252 mld. Kč. Úvěry podnikům se meziměsíčně téměř nezměnily.",
-     "why": "Svižné úvěrování je pro ČNB důvodem nespěchat se snižováním sazeb, což koruně mírně pomáhá.",
-     "published": "2026-12-31T12:50"
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Írán varuje USA před novými údery, ropa dál roste",
-     "url": "https://investinglive.com/commodities/oil-prices-surge-as-iran-warns-against-fresh-us-military-strikes/",
-     "summary": "Ministr zahraničí Arakčí uvedl, že nový útok by ohrozil celý region i snahy o ukončení války. Americká ropa WTI přidávala asi 5 % a dostala se nad 80 USD, pohyb může zesilovat nízká likvidita.",
-     "why": "Dražší ropa a nejistota nahrávají dolaru a zhoršují výhled koruny, zlotého i eura.",
-     "published": "2026-12-31T10:15"
     }
    ],
    "USD/CZK": [
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Dolar byl loni nejsilnější z hlavních měn, euro ztratilo 10,3 %",
+     "url": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/",
+     "summary": "Dolarový index uzavřel rok 2026 na 107,00 (+8,9 %), euro na 1,0540 USD, nejníž za 21 měsíců. Dolaru pomohl energetický šok kvůli válce s Íránem a investice do umělé inteligence.",
+     "why": "Silný dolar drží USD/CZK vysoko; obrat by podle autora mohlo přinést uklidnění na Blízkém východě.",
+     "published": "2027-01-01T15:10"
+    },
     {
      "source": "Reuters / Yahoo Finance",
      "currency": "USD",
@@ -85,6 +94,24 @@
      "summary": "Americký prezident na Silvestra uvedl, že se nic bezprostředního nechystá, chování Íránu ale kritizoval. Teherán se hlásí jako připravený na válku a zároveň chystá schůzku s ministry zemí regionu.",
      "why": "Uklidnění by ubralo dolaru část podpory z role bezpečného přístavu.",
      "published": "2027-01-01T03:58"
+    },
+    {
+     "source": "Al Jazeera",
+     "currency": "USD",
+     "title": "Ministři pěti zemí mají v neděli jednat v Teheránu",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+     "summary": "Podle Íránu přijedou šéfové diplomacie Pákistánu, Turecka, Egypta, Saúdské Arábie a Kataru. Íránské námořnictvo zároveň tvrdí, že u Hormuzského průlivu najely na miny čtyři tankery.",
+     "why": "Uklidnění by oslabilo poptávku po dolaru jako bezpečném aktivu, eskalace by USD/CZK zvedla.",
+     "published": "2027-01-01"
+    },
+    {
+     "source": "ČTK / České noviny",
+     "currency": "USD",
+     "title": "USA zvyšují cla na kanadská auta a díly na 35 %",
+     "url": "https://www.ceskenoviny.cz/zpravy/kanadsky-premier-carney-kritizoval-chystana-americka-cla-na-auta-a-soucastky/2921430",
+     "summary": "Dosud platilo 25 %, Trump dříve hrozil až 50 %. Kanadský premiér Carney označil krok za neodůvodněný a zvažuje protiopatření.",
+     "why": "Obchodní napětí zvyšuje nejistotu a může zdražit dovoz do USA, což spíš nahrává vyšším sazbám a dolaru.",
+     "published": "2026-12-31T23:15"
     },
     {
      "source": "FXstreet.cz / ČTK",
@@ -121,36 +148,27 @@
      "summary": "Dolarový index za rok 2026 přidal asi 9 %, euro k dolaru ztratilo zhruba 10 %. Dolaru pomohly vyšší sazby Fedu, investice do umělé inteligence a zájem o bezpečná aktiva.",
      "why": "Silný dolar drží kurz USD/CZK vysoko, další směr určí hlavně Fed.",
      "published": "2026-12-31T18:30"
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Euro je na novém ročním minimu 1,0554 USD",
-     "url": "https://investinglive.com/technical-analysis/eurusd-extends-the-break-lower-sellers-target-levels-from-2024-and-2025/",
-     "summary": "Euro po devíti dnech prolomilo pásmo 1,0662–1,0721 směrem dolů. Další technický cíl je 1,0530, tlak by zmírnil až návrat nad 1,0600–1,0616.",
-     "why": "Slabší euro obvykle znamená dražší dolar i vůči koruně.",
-     "published": "2026-12-31T17:41"
-    },
-    {
-     "source": "FXstreet.cz / ČTK",
-     "currency": "CZK",
-     "title": "Koruna letos ztratila k dolaru asi 11 %, k euru jen 1,3 %",
-     "url": "https://www.fxstreet.cz/forex-koruna-posledni-den-roku-nepatrne-posilila-k-euru-a-oslabila-k-dolaru.html",
-     "summary": "Poslední den roku koruna k euru o haléř zpevnila a k dolaru osm haléřů ztratila. Rozdíl mezi letošním nejsilnějším a nejslabším kurzem k euru nedosáhl ani 50 haléřů.",
-     "why": "Ztráta k dolaru odráží hlavně sílu dolaru, ne slabost koruny.",
-     "published": "2026-12-31T17:00"
-    },
-    {
-     "source": "Patria / Kurzy.cz",
-     "currency": "USD",
-     "title": "Bostic: Fed by měl sazby zvýšit ještě dvakrát až třikrát",
-     "url": "https://zpravy.kurzy.cz/887497-bostic-fed-by-mel-radsi-chybovat-prilisnym-utazenim-video/",
-     "summary": "Bývalý šéf atlantského Fedu v rozhovoru pro Bloomberg uvedl, že inflace přetrvává a trh práce problém nemá. Přílišné utažení měnové politiky je podle něj menší chyba než předčasné uvolnění.",
-     "why": "Vyšší americké sazby by dolar vůči koruně dál podpořily.",
-     "published": "2026-12-31T15:50"
     }
    ],
    "EUR/USD": [
+    {
+     "source": "investingLive",
+     "currency": "USD",
+     "title": "Dolar byl loni nejsilnější z hlavních měn, euro ztratilo 10,3 %",
+     "url": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/",
+     "summary": "Dolarový index uzavřel rok 2026 na 107,00 (+8,9 %), euro na 1,0540 USD, nejníž za 21 měsíců. Dolaru pomohl energetický šok kvůli válce s Íránem a investice do umělé inteligence.",
+     "why": "Pro rok 2027 bude podle autora rozhodovat, zda konflikt skončí a obnoví se toky energií přes Hormuz; to by pomohlo euru.",
+     "published": "2027-01-01T15:10"
+    },
+    {
+     "source": "investingLive",
+     "currency": "EUR",
+     "title": "Euro kleslo ve 14 z posledních 16 týdnů",
+     "url": "https://investinglive.com/forex/this-chart-shows-europe-is-still-in-trouble/",
+     "summary": "Euro od září oslabilo i vůči jenu, libře a franku, nejde tedy jen o silný dolar. Autor zůstává opatrný, odraz by čekal až v pásmu 1,0207–1,0283 USD.",
+     "why": "Trend eura zůstává klesající; zmírnil by ho až týdenní závěr nad 1,0720, pod 1,0500 hrozí další pokles.",
+     "published": "2027-01-01T11:25"
+    },
     {
      "source": "Reuters / Yahoo Finance",
      "currency": "USD",
@@ -159,6 +177,24 @@
      "summary": "Americký prezident na Silvestra uvedl, že se nic bezprostředního nechystá, chování Íránu ale kritizoval. Teherán se hlásí jako připravený na válku a zároveň chystá schůzku s ministry zemí regionu.",
      "why": "Zmírnění obav z dražší ropy by euru pomohlo, eskalace by ho dál oslabila.",
      "published": "2027-01-01T03:58"
+    },
+    {
+     "source": "Al Jazeera",
+     "currency": "USD",
+     "title": "Ministři pěti zemí mají v neděli jednat v Teheránu",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+     "summary": "Podle Íránu přijedou šéfové diplomacie Pákistánu, Turecka, Egypta, Saúdské Arábie a Kataru. Íránské námořnictvo zároveň tvrdí, že u Hormuzského průlivu najely na miny čtyři tankery.",
+     "why": "Uklidnění by pomohlo euru přes levnější energie, eskalace by podpořila dolar.",
+     "published": "2027-01-01"
+    },
+    {
+     "source": "ČTK / České noviny",
+     "currency": "USD",
+     "title": "USA zvyšují cla na kanadská auta a díly na 35 %",
+     "url": "https://www.ceskenoviny.cz/zpravy/kanadsky-premier-carney-kritizoval-chystana-americka-cla-na-auta-a-soucastky/2921430",
+     "summary": "Dosud platilo 25 %, Trump dříve hrozil až 50 %. Kanadský premiér Carney označil krok za neodůvodněný a zvažuje protiopatření.",
+     "why": "Cla mohou v USA zvýšit ceny a podpořit dolar; eura se toto opatření přímo netýká.",
+     "published": "2026-12-31T23:15"
     },
     {
      "source": "FXstreet.cz / ČTK",
@@ -186,42 +222,6 @@
      "summary": "Dvouletý výnos se blíží 5 % a za rok přidal asi 152 bb, desetiletý kolem 103 bb. Fed letos zvýšil sazby dvakrát na 4,00–4,25 % a pro rok 2027 počítá s dalšími dvěma kroky.",
      "why": "Rostoucí výnosový náskok USA hraje proti euru.",
      "published": "2026-12-31T20:10"
-    },
-    {
-     "source": "FXstreet.cz / Reuters",
-     "currency": "USD",
-     "title": "Dolar má nejsilnější rok od roku 2015",
-     "url": "https://www.fxstreet.cz/forex-dolar-letos-vykazuje-nejsilnejsi-rust-za-vice-nez-deset-let.html",
-     "summary": "Dolarový index za rok 2026 přidal asi 9 %, euro k dolaru ztratilo zhruba 10 %. Dolaru pomohly vyšší sazby Fedu, investice do umělé inteligence a zájem o bezpečná aktiva.",
-     "why": "Vyšší sazby v USA drží euro pod tlakem i na začátku roku 2027.",
-     "published": "2026-12-31T18:30"
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Euro je na novém ročním minimu 1,0554 USD",
-     "url": "https://investinglive.com/technical-analysis/eurusd-extends-the-break-lower-sellers-target-levels-from-2024-and-2025/",
-     "summary": "Euro po devíti dnech prolomilo pásmo 1,0662–1,0721 směrem dolů. Další technický cíl je 1,0530, tlak by zmírnil až návrat nad 1,0600–1,0616.",
-     "why": "Pod 1,0616 mají podle analýzy převahu prodejci, další pokles by otevřel cestu k 1,0530.",
-     "published": "2026-12-31T17:41"
-    },
-    {
-     "source": "Patria / Kurzy.cz",
-     "currency": "USD",
-     "title": "Bostic: Fed by měl sazby zvýšit ještě dvakrát až třikrát",
-     "url": "https://zpravy.kurzy.cz/887497-bostic-fed-by-mel-radsi-chybovat-prilisnym-utazenim-video/",
-     "summary": "Bývalý šéf atlantského Fedu v rozhovoru pro Bloomberg uvedl, že inflace přetrvává a trh práce problém nemá. Přílišné utažení měnové politiky je podle něj menší chyba než předčasné uvolnění.",
-     "why": "Volání po vyšších sazbách v USA podporuje dolar proti euru.",
-     "published": "2026-12-31T15:50"
-    },
-    {
-     "source": "investingLive",
-     "currency": "USD",
-     "title": "Americké žádosti o podporu zůstaly nízké",
-     "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
-     "summary": "Nových žádostí bylo za týden 188 tisíc, o 6 tisíc víc než předtím, ale mírně pod odhadem 190 tisíc. Pokračujících žádostí ubylo na 1,637 milionu.",
-     "why": "Odolný trh práce nechává Fedu prostor zvyšovat sazby, a to podporuje dolar vůči euru i koruně.",
-     "published": "2026-12-31T14:30"
     }
    ],
    "PLN/CZK": [
@@ -233,6 +233,15 @@
      "summary": "Americký prezident na Silvestra uvedl, že se nic bezprostředního nechystá, chování Íránu ale kritizoval. Teherán se hlásí jako připravený na válku a zároveň chystá schůzku s ministry zemí regionu.",
      "why": "Uklidnění by pomohlo oběma měnám, zlotý na geopolitiku obvykle reaguje citlivěji.",
      "published": "2027-01-01T03:58"
+    },
+    {
+     "source": "Al Jazeera",
+     "currency": "USD",
+     "title": "Ministři pěti zemí mají v neděli jednat v Teheránu",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
+     "summary": "Podle Íránu přijedou šéfové diplomacie Pákistánu, Turecka, Egypta, Saúdské Arábie a Kataru. Íránské námořnictvo zároveň tvrdí, že u Hormuzského průlivu najely na miny čtyři tankery.",
+     "why": "Zlotý i koruna jsou na ceny energií citlivé podobně, dopad na pár proto bývá omezený.",
+     "published": "2027-01-01"
     },
     {
      "source": "FXstreet.cz / ČTK",
@@ -287,15 +296,6 @@
      "summary": "Listopadová hodnota byla 3,1 % a stejně zněl i průměrný odhad ekonomů oslovených listem. Zdražily hlavně potraviny a energie, jádrová inflace je podle ekonomů stabilní kolem 3,1–3,2 %.",
      "why": "Inflace zůstává v tolerančním pásmu NBP, takže se v lednu čekají beze změny sazby a dopad na zlotý je malý.",
      "published": "2026-12-31T09:35"
-    },
-    {
-     "source": "Reuters / Yahoo Finance",
-     "currency": "USD",
-     "title": "Ropa skočila o více než 4 % kvůli možným úderům na Írán",
-     "url": "https://finance.yahoo.com/news/oil-prices-rise-more-2-015302131.html",
-     "summary": "Brent se ráno obchodoval kolem 88 USD za barel poté, co New York Times napsal, že Trump zvažuje nové útoky na Írán; rozhodnuto zatím není. K obavám přispívají útoky Húsíů na saúdskou energetiku.",
-     "why": "Dražší ropa zhoršuje obchodní bilanci zemí, které ji dovážejí, a obvykle škodí koruně, zlotému i euru vůči dolaru.",
-     "published": "2026-12-31T08:41"
     }
    ]
   }
@@ -372,7 +372,7 @@
   }
  },
  "mm": {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "note": "Mezibankovní sazby p.a. v %, pro orientační výpočet forwardů. WIBOR 12M je z 10. 12.",
   "CZK": {
    "src": "PRIBOR",
@@ -387,13 +387,13 @@
   },
   "EUR": {
    "src": "EURIBOR",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "basis": 360,
    "r": {
-    "1M": 2.718,
-    "3M": 2.962,
-    "6M": 3.185,
-    "12M": 3.366
+    "1M": 2.723,
+    "3M": 2.98,
+    "6M": 3.183,
+    "12M": 3.338
    }
   },
   "USD": {
@@ -829,6 +829,16 @@
     "why": "Silná spotřeba posiluje dolar."
    },
    {
+    "at": "2027-01-19T11:00",
+    "country": "EA",
+    "event": "Inflace HICP (prosinec, konečný odhad)",
+    "consensus": "",
+    "previous": "",
+    "actual": "",
+    "importance": 1,
+    "why": ""
+   },
+   {
     "at": "2027-01-19T11:05",
     "country": "DE",
     "event": "Index ekonomického očekávání ZEW (leden)",
@@ -873,7 +883,7 @@
  },
  "summary": {
   "asOf": "2027-01-01",
-  "text": "Koruna vstupuje do roku na 24,504 Kč/EUR (fixing ECB z 31. 12.), za týden o haléř slabší; dnes se nefixuje. Trump mírní obavy z úderu na Írán, což může koruně ulevit; klíčová bude česká inflace 7. 1."
+  "text": "Koruna vstupuje do roku na 24,504 Kč/EUR (fixing ECB z 31. 12.), za týden o haléř slabší; dnes se nefixuje. Dolar drží sílu, euro skončilo rok na 1,054 USD; pro korunu bude klíčová česká inflace 7. 1. a vývoj kolem Íránu."
  },
  "outlook": {
   "asOf": "2026-12-28",
